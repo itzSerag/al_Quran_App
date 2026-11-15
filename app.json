@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "Quran",
-    "slug": "quran-offline",
+    "name": "Al Quran - القرآن",
+    "slug": "al-quran",
     "version": "1.0.0",
-    "scheme": "quran",
+    "scheme": "alquran",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
     "icon": "./assets/images/icon.png",
     "android": {
-      "package": "com.example.quran",
+      "package": "com.serag.alquran",
       "adaptiveIcon": {
         "backgroundColor": "#0F4C3A",
         "foregroundImage": "./assets/images/android-icon-foreground.png"
