@@ -9,6 +9,11 @@
     "web": "expo start --web",
     "db:build": "tsx scripts/build-db.ts",
     "db:verify": "tsx scripts/verify-db.ts",
+    "navigation:build": "tsx scripts/build-navigation.ts",
+    "navigation:verify": "python scripts/verify-navigation.py",
+    "mushaf:download": "python scripts/download-mushaf.py",
+    "mushaf:render": "python scripts/render-mushaf.py && python scripts/package-mushaf.py",
+    "mushaf:verify": "python scripts/verify-mushaf.py",
     "test": "jest",
     "typecheck": "tsc --noEmit"
   },
@@ -30,7 +35,8 @@
     "react-native": "0.88.1",
     "react-native-safe-area-context": "~5.11.1",
     "react-native-screens": "~4.30.1",
-    "react-native-svg": "15.16.0"
+    "react-native-svg": "15.16.0",
+    "react-native-web": "^0.21.4"
   },
   "devDependencies": {
     "@testing-library/react-native": "^14.1.0",

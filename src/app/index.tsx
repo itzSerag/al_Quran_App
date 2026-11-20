@@ -1,194 +1,172 @@
-import React, { useState } from 'react';
-import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import React, { useMemo, useState } from 'react';
+import { FlatList, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { palette, ThemeColors } from '../theme/colors';
-import {
-  AyahBlock,
-  JuzRow,
-  ListHeader,
-  OrnamentDivider,
-  StarBadge,
-  SurahBanner,
-  SurahRow,
-} from '../components';
-import { Ayah, JuzListItem, Surah } from '../db/types';
+import { useRouter } from 'expo-router';
+import navigation from '../constants/navigation.json';
+import { toArabicDigits as digits } from '../utils/digits';
+import { parsePageNumber } from '../utils/pages';
+import { ReaderTheme, useReaderTheme } from '../theme/reader';
+import { useReadingPreferences } from '../state/ReadingPreferences';
+import { AppearanceIcon, AppearancePicker, BookmarkIcon, BookmarksPanel, StorageNotice } from '../components/ReadingTools';
 
-export default function ComponentPreviewScreen() {
-  const [isDarkPreview, setIsDarkPreview] = useState(false);
-  const currentTheme: ThemeColors = isDarkPreview ? palette.dark : palette.light;
+type Tab = 'surahs' | 'juz' | 'pages';
+const tabs: { key: Tab; label: string; english: string }[] = [
+  { key: 'surahs', label: 'السور', english: 'Surahs' },
+  { key: 'juz', label: 'الأجزاء', english: 'Juz' },
+  { key: 'pages', label: 'الصفحات', english: 'Pages' },
+];
 
-  const sampleSurah1: Surah = {
-    id: 1,
-    name_ar: 'ٱلْفَاتِحَةِ',
-    name_en: 'Al-Fatihah',
-    name_en_translation: 'The Opening',
-    revelation_type: 'Meccan',
-    ayah_count: 7,
+export default function IndexScreen() {
+  const { theme: ui } = useReaderTheme();
+  const styles = useMemo(() => createStyles(ui), [ui]);
+  const { preferences } = useReadingPreferences();
+  const [appearanceOpen, setAppearanceOpen] = useState(false);
+  const [bookmarksOpen, setBookmarksOpen] = useState(false);
+  const router = useRouter();
+  const [tab, setTab] = useState<Tab>('surahs');
+  const [pageInput, setPageInput] = useState('');
+  const [error, setError] = useState('');
+  const openPage = (page: number) => router.push({ pathname: './reader', params: { page } });
+  const jump = () => {
+    const page = parsePageNumber(pageInput);
+    if (page === null) { setError('أدخل رقم صفحة من ١ إلى ٦٠٤'); return; }
+    setError(''); openPage(page);
   };
-
-  const sampleSurah2: Surah = {
-    id: 2,
-    name_ar: 'البَقَرَةِ',
-    name_en: 'Al-Baqarah',
-    name_en_translation: 'The Cow',
-    revelation_type: 'Medinan',
-    ayah_count: 286,
-  };
-
-  const sampleJuz: JuzListItem = {
-    id: 1,
-    start_surah_id: 1,
-    start_ayah: 1,
-    end_surah_id: 2,
-    end_ayah: 141,
-    ayah_count: 148,
-    start_name_ar: 'ٱلْفَاتِحَةِ',
-    start_name_en: 'Al-Fatihah',
-    first_text_ar: 'بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ',
-  };
-
-  const sampleAyah: Ayah = {
-    id: 262,
-    surah_id: 2,
-    number: 255,
-    juz: 3,
-    page: 42,
-    text_ar:
-      'ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌۭ وَلَا نَوْمٌۭ ۚ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍۢ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ',
-    text_en:
-      'Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] existence...',
-  };
-
   return (
-    <SafeAreaView style={[styles.safeArea, { backgroundColor: currentTheme.bg }]}>
-      {/* Mode toggle bar */}
-      <View style={[styles.modeBar, { borderBottomColor: currentTheme.line }]}>
-        <Text style={[styles.modeLabel, { color: currentTheme.ink }]}>
-          Component Preview ({isDarkPreview ? 'Dark Mode' : 'Light Mode'})
-        </Text>
-        <TouchableOpacity
-          onPress={() => setIsDarkPreview(!isDarkPreview)}
-          style={[styles.toggleBtn, { backgroundColor: currentTheme.primary }]}
-        >
-          <Text style={[styles.toggleBtnText, { color: currentTheme.onPrimary }]}>
-            Toggle {isDarkPreview ? 'Light' : 'Dark'}
-          </Text>
-        </TouchableOpacity>
-      </View>
-
-      <ScrollView contentContainerStyle={styles.scrollContent}>
-        {/* 1. ListHeader */}
-        <ListHeader onAboutPress={() => console.log('About pressed')} />
-
-        {/* 2. StarBadge preview */}
-        <View style={styles.section}>
-          <Text style={[styles.sectionTitle, { color: currentTheme.inkMuted }]}>
-            1. StarBadge (Rub el Hizb)
-          </Text>
-          <View style={styles.badgeRow}>
-            <StarBadge number={1} size={42} useArabicDigits={true} />
-            <StarBadge number={255} size={36} useArabicDigits={true} />
-            <StarBadge number={6236} size={28} useArabicDigits={true} />
-            <StarBadge number={114} size={42} useArabicDigits={false} />
+    <SafeAreaView style={styles.safe}>
+      <View style={styles.container}>
+        <View style={styles.header}>
+          <View style={styles.topBar}>
+          <Pressable accessibilityRole="button" accessibilityLabel="About the Quran edition and sources"
+            onPress={() => router.push('./about')} style={styles.info}>
+            <Text style={styles.infoText}>i</Text>
+          </Pressable>
+          <View style={styles.tools}>
+            <Pressable accessibilityRole="button" accessibilityLabel="Appearance" onPress={() => setAppearanceOpen(true)} style={styles.info}>
+              <AppearanceIcon color={ui.green} />
+            </Pressable>
+            <Pressable accessibilityRole="button" accessibilityLabel={`Bookmarks, ${preferences.bookmarks.length} saved pages`}
+              onPress={() => setBookmarksOpen(true)} style={styles.info}>
+              <BookmarkIcon color={ui.green} filled={preferences.bookmarks.length > 0} />
+            </Pressable>
           </View>
+          </View>
+          <Text style={styles.title}>القرآن الكريم</Text>
+          <Text style={styles.subtitle}>رواية حفص عن عاصم · مصحف المدينة</Text>
         </View>
-
-        {/* 3. OrnamentDivider */}
-        <View style={styles.section}>
-          <Text style={[styles.sectionTitle, { color: currentTheme.inkMuted }]}>
-            2. OrnamentDivider
-          </Text>
-          <OrnamentDivider />
+        <StorageNotice />
+        {preferences.lastPage !== null && <Pressable accessibilityRole="button"
+          accessibilityLabel={`Continue reading page ${preferences.lastPage}`}
+          onPress={() => openPage(preferences.lastPage!)} style={styles.continueCard}>
+          <Text style={styles.continuePage}>الصفحة {digits(preferences.lastPage)}</Text>
+          <View style={styles.continueDetails}>
+            <Text style={styles.continueLabel}>متابعة القراءة</Text>
+            <Text style={styles.continueSurah}>{navigation.surahs[navigation.pages[preferences.lastPage - 1].surah - 1].nameAr}</Text>
+          </View>
+        </Pressable>}
+        <View accessibilityRole="tablist" style={styles.tabs}>
+          {tabs.map(item => (
+            <Pressable key={item.key} accessibilityRole="tab" accessibilityState={{ selected: tab === item.key }} aria-selected={tab === item.key}
+              accessibilityLabel={item.english} onPress={() => setTab(item.key)}
+              style={[styles.tab, tab === item.key && styles.activeTab]}>
+              <Text style={[styles.tabArabic, tab === item.key && styles.activeText]}>{item.label}</Text>
+              <Text style={[styles.tabEnglish, tab === item.key && styles.activeText]}>{item.english}</Text>
+            </Pressable>
+          ))}
         </View>
-
-        {/* 4. SurahBanner (Surah 1: No separate Bismillah line) */}
-        <View style={styles.section}>
-          <Text style={[styles.sectionTitle, { color: currentTheme.inkMuted }]}>
-            3. SurahBanner (Surah 1: Al-Fatihah)
-          </Text>
-          <SurahBanner surah={sampleSurah1} />
-        </View>
-
-        {/* 5. SurahBanner (Surah 2: With Bismillah line) */}
-        <View style={styles.section}>
-          <Text style={[styles.sectionTitle, { color: currentTheme.inkMuted }]}>
-            4. SurahBanner (Surah 2: Al-Baqarah)
-          </Text>
-          <SurahBanner surah={sampleSurah2} />
-        </View>
-
-        {/* 6. SurahRow */}
-        <View style={styles.section}>
-          <Text style={[styles.sectionTitle, { color: currentTheme.inkMuted }]}>
-            5. SurahRow
-          </Text>
-          <SurahRow surah={sampleSurah1} onPress={() => console.log('Surah 1 pressed')} />
-          <SurahRow surah={sampleSurah2} onPress={() => console.log('Surah 2 pressed')} />
-        </View>
-
-        {/* 7. JuzRow */}
-        <View style={styles.section}>
-          <Text style={[styles.sectionTitle, { color: currentTheme.inkMuted }]}>
-            6. JuzRow
-          </Text>
-          <JuzRow juz={sampleJuz} onPress={() => console.log('Juz 1 pressed')} />
-        </View>
-
-        {/* 8. AyahBlock (Pure Arabic Mushaf) */}
-        <View style={styles.section}>
-          <Text style={[styles.sectionTitle, { color: currentTheme.inkMuted }]}>
-            7. AyahBlock (Pure Arabic Mushaf)
-          </Text>
-          <AyahBlock ayah={sampleAyah} />
-        </View>
-      </ScrollView>
+        {tab === 'surahs' && (
+          <FlatList data={navigation.surahs} keyExtractor={s => String(s.id)} contentContainerStyle={styles.list}
+            renderItem={({ item }) => (
+              <Pressable accessibilityRole="button" accessibilityLabel={`${item.nameEn}, page ${item.page}`}
+                onPress={() => openPage(item.page)} style={({ pressed }) => [styles.row, pressed && styles.pressed]}>
+                <Text style={styles.pageNumber}>{digits(item.page)}</Text>
+                <View style={styles.rowName}>
+                  <Text style={styles.arabicName}>{item.nameAr}</Text>
+                  <Text style={styles.rowMeta}>{item.nameEn} · {item.ayahCount} ayahs</Text>
+                </View>
+                <View style={styles.number}><Text style={styles.numberText}>{digits(item.id)}</Text></View>
+              </Pressable>
+            )} />
+        )}
+        {tab === 'juz' && (
+          <FlatList data={navigation.juz} keyExtractor={j => String(j.id)} contentContainerStyle={styles.list}
+            renderItem={({ item }) => (
+              <Pressable accessibilityRole="button" accessibilityLabel={`Juz ${item.id}, page ${item.page}`}
+                onPress={() => openPage(item.page)} style={({ pressed }) => [styles.row, pressed && styles.pressed]}>
+                <Text style={styles.pageNumber}>{digits(item.page)}</Text>
+                <View style={styles.rowName}>
+                  <Text style={styles.arabicName}>الجزء {digits(item.id)}</Text>
+                  <Text style={styles.juzMeta}>{navigation.surahs[item.surah - 1].nameAr} · الآية {digits(item.ayah)}</Text>
+                </View>
+                <View style={styles.number}><Text style={styles.numberText}>{digits(item.id)}</Text></View>
+              </Pressable>
+            )} />
+        )}
+        {tab === 'pages' && (
+          <View style={styles.pages}>
+            <View style={styles.jump}>
+              <Pressable accessibilityRole="button" onPress={jump} style={styles.goButton}><Text style={styles.goText}>انتقال</Text></Pressable>
+              <TextInput accessibilityLabel="Page number, 1 to 604" placeholder="رقم الصفحة · ١–٦٠٤"
+                placeholderTextColor={ui.muted} keyboardType="number-pad" returnKeyType="go" value={pageInput}
+                onChangeText={value => { setPageInput(value); setError(''); }} onSubmitEditing={jump} style={styles.input} maxLength={6} />
+            </View>
+            {!!error && <Text accessibilityRole="alert" style={styles.error}>{error}</Text>}
+            <FlatList data={navigation.pages} numColumns={4} columnWrapperStyle={{ flexDirection: 'row-reverse' }} keyExtractor={p => String(p.page)} contentContainerStyle={styles.grid}
+              renderItem={({ item }) => (
+                <Pressable accessibilityRole="button" accessibilityLabel={`Page ${item.page}`}
+                  onPress={() => openPage(item.page)} style={({ pressed }) => [styles.pageCell, pressed && styles.pressed]}>
+                  <Text style={styles.cellNumber}>{digits(item.page)}</Text>
+                  <Text style={styles.cellMeta}>جزء {digits(item.juz)}{item.endJuz !== item.juz ? `–${digits(item.endJuz)}` : ''}</Text>
+                </Pressable>
+              )} />
+          </View>
+        )}
+      </View>
+      <AppearancePicker visible={appearanceOpen} onClose={() => setAppearanceOpen(false)} />
+      <BookmarksPanel visible={bookmarksOpen} onClose={() => setBookmarksOpen(false)} onOpenPage={openPage} />
     </SafeAreaView>
   );
 }
 
-const styles = StyleSheet.create({
-  safeArea: {
-    flex: 1,
-  },
-  modeBar: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    paddingHorizontal: 16,
-    paddingVertical: 10,
-    borderBottomWidth: 1,
-  },
-  modeLabel: {
-    fontSize: 13,
-    fontWeight: '600',
-  },
-  toggleBtn: {
-    paddingHorizontal: 12,
-    paddingVertical: 6,
-    borderRadius: 4,
-  },
-  toggleBtnText: {
-    fontSize: 12,
-    fontWeight: 'bold',
-  },
-  scrollContent: {
-    paddingBottom: 40,
-  },
-  section: {
-    marginVertical: 8,
-  },
-  sectionTitle: {
-    fontSize: 11,
-    letterSpacing: 0.5,
-    textTransform: 'uppercase',
-    paddingHorizontal: 16,
-    marginBottom: 4,
-  },
-  badgeRow: {
-    flexDirection: 'row',
-    gap: 16,
-    paddingHorizontal: 16,
-    alignItems: 'center',
-    marginVertical: 8,
-  },
+const createStyles = (ui: ReaderTheme) => StyleSheet.create({
+  safe: { flex: 1, backgroundColor: ui.background },
+  container: { flex: 1, width: '100%', maxWidth: 680, alignSelf: 'center' },
+  header: { paddingTop: 4, paddingBottom: 12, paddingHorizontal: 20, alignItems: 'center' },
+  topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', width: '100%' },
+  tools: { flexDirection: 'row', gap: 4 },
+  info: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
+  continueCard: { flexDirection: 'row', alignItems: 'center', gap: 12, marginHorizontal: 20, marginBottom: 12, paddingHorizontal: 16, paddingVertical: 8, borderRadius: 8, backgroundColor: ui.selected },
+  continueDetails: { flex: 1, alignItems: 'flex-end' },
+  continueLabel: { fontFamily: ui.arabic, fontSize: 20, lineHeight: 32, color: ui.green },
+  continueSurah: { fontFamily: ui.arabic, fontSize: 16, lineHeight: 26, color: ui.muted },
+  continuePage: { fontFamily: ui.arabic, fontSize: 18, lineHeight: 30, color: ui.green },
+  infoText: { fontSize: 18, color: ui.muted, borderColor: ui.border, borderWidth: 1, borderRadius: 12, width: 24, height: 24, textAlign: 'center' },
+  title: { fontFamily: ui.arabic, color: ui.green, fontSize: 36, lineHeight: 58 },
+  subtitle: { fontFamily: ui.arabic, fontSize: 16, lineHeight: 30, color: ui.muted, writingDirection: 'rtl' },
+  tabs: { flexDirection: 'row-reverse', marginHorizontal: 20, borderBottomWidth: 1, borderColor: ui.border },
+  tab: { flex: 1, alignItems: 'center', paddingVertical: 10, borderBottomWidth: 2, borderColor: 'transparent' },
+  activeTab: { borderColor: ui.green },
+  tabArabic: { fontFamily: ui.arabic, fontSize: 21, lineHeight: 32, color: ui.muted },
+  tabEnglish: { fontSize: 11, lineHeight: 18, color: ui.muted },
+  activeText: { color: ui.green },
+  list: { paddingHorizontal: 20, paddingBottom: 24 },
+  row: { flexDirection: 'row', minHeight: 92, paddingVertical: 12, paddingHorizontal: 6, alignItems: 'center', gap: 16, borderBottomWidth: StyleSheet.hairlineWidth, borderColor: ui.border },
+  pressed: { backgroundColor: ui.selected },
+  pageNumber: { fontFamily: ui.arabic, fontSize: 19, color: ui.muted, minWidth: 35, textAlign: 'center' },
+  rowName: { flex: 1, alignItems: 'flex-end' },
+  arabicName: { fontFamily: ui.arabic, fontSize: 25, lineHeight: 42, color: ui.ink, writingDirection: 'rtl', textAlign: 'right' },
+  rowMeta: { color: ui.muted, fontSize: 12, lineHeight: 20, textAlign: 'right' },
+  juzMeta: { fontFamily: ui.arabic, color: ui.muted, fontSize: 16, lineHeight: 28, textAlign: 'right', writingDirection: 'rtl' },
+  number: { width: 36, height: 36, borderRadius: 18, alignItems: 'center', justifyContent: 'center', backgroundColor: ui.selected },
+  numberText: { fontFamily: ui.arabic, fontSize: 18, lineHeight: 30, color: ui.green },
+  pages: { flex: 1 },
+  jump: { flexDirection: 'row', margin: 20, gap: 10 },
+  input: { flex: 1, borderWidth: 1, borderColor: ui.border, borderRadius: 6, paddingHorizontal: 14, paddingVertical: 8, fontFamily: ui.arabic, fontSize: 18, textAlign: 'right', color: ui.ink },
+  goButton: { justifyContent: 'center', paddingHorizontal: 22, minHeight: 48, borderRadius: 6, backgroundColor: ui.green },
+  goText: { fontFamily: ui.arabic, fontSize: 19, color: ui.onAccent },
+  error: { fontFamily: ui.arabic, textAlign: 'right', color: ui.danger, marginHorizontal: 20, marginBottom: 12 },
+  grid: { paddingHorizontal: 14, paddingBottom: 20 },
+  pageCell: { flex: 1, alignItems: 'center', justifyContent: 'center', minHeight: 84, margin: 5, borderWidth: 1, borderColor: ui.border, borderRadius: 5 },
+  cellNumber: { fontFamily: ui.arabic, fontSize: 24, lineHeight: 38, color: ui.ink },
+  cellMeta: { fontFamily: ui.arabic, fontSize: 14, lineHeight: 24, color: ui.muted },
 });

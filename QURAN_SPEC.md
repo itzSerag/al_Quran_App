@@ -1,4 +1,9 @@
-# Offline Quran App — MVP Implementation Spec
+# Offline Quran App — Original Implementation Spec (superseded)
+
+> The owner's instructions on 2026-11-20 replace this plan's scope and rendering approach.
+> See `CURRENT_PLAN.md`: Arabic-only, three indexes (surahs, juz, pages), all opening
+> the same 604-page Madani Hafs artwork reader. The old translation reader,
+> component-preview phases, and exclusion of mushaf pages no longer apply.
 
 **Audience:** AI coding agent (Antigravity). Implement phases in order (Section 9). After each phase, run its acceptance checks, report results, and **stop** until told "next".
 

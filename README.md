@@ -1,56 +1,79 @@
-# Welcome to your Expo app 👋
+# Quran
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Offline Android-first Quran app. Three tabs—Surahs, Juz, Pages—open one 604-page
+Madani Hafs reader. Arabic-only reading with official page artwork, previous/next
+controls, rightward swipe to advance, and an enlarge button. No runtime Quran font
+shaping or manual verse transcription.
 
-## Get started
+The reader opens full-screen on a light beige background. Tap the page to show or
+hide reading controls. Native horizontal paging provides smooth page turns; the
+full artwork fits the available area without cropping or stretching.
 
-1. Install dependencies
+Use **متابعة القراءة** on the home screen to resume the last page. The bookmark
+icon in the home header opens saved pages; while reading, tap the page and choose
+**حفظ علامة** to save it or **إزالة العلامة** to remove it. The appearance button
+offers beige, white, and dark interfaces. These preferences persist locally across
+restarts (SQLite on Android; localStorage in browser previews). Quran artwork keeps
+its original colors in every appearance.
 
-   ```bash
-   npm install
-   ```
+The current scope and publication checks are in [CURRENT_PLAN.md](CURRENT_PLAN.md).
+The earlier `QURAN_SPEC.md` is retained as a superseded reference.
 
-2. Start the app
+## Run
 
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```sh
+npm install
+npm start
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+Open with an Android development build or compatible Expo Go. `npm run web` starts
+a browser preview. The browser preview is useful for UI review; Android devices
+remain the release target.
 
-### Other setup steps
+## Validate
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+```sh
+npm run typecheck
+npm test -- --runInBand
+npm run navigation:verify
+npm run mushaf:verify
+npx expo export --platform android --output-dir .cache/android-export
+```
 
-## Learn more
+Python 3 with Pillow is needed for image verification; the app itself needs neither
+Python nor Poppler. `navigation:verify` independently compares the generated indexes
+against bundled Tanzil metadata. `mushaf:verify` checks all 604 WebPs, dimensions,
+asset references, and hashes; if the original archive is cached it also checks
+the archive's official SHA-256 and each embedded source file.
 
-To learn more about developing your project with Expo, look at the following resources:
+## Rebuild source assets
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+The committed WebP images and navigation JSON let app builds work without downloading
+content. To regenerate them, use Python 3, Pillow, and `pdftoppm` (Poppler) on PATH:
 
-## Join the community
+```sh
+npm run mushaf:download
+npm run mushaf:render
+npm run mushaf:verify
+npm run navigation:build
+npm run navigation:verify
+```
 
-Join our community of developers creating universal apps.
+The original official archive is about 423 MiB. The downloader resumes verified-size
+chunks and checks the complete archive against the publisher's checksum before use.
+It never accepts a partial archive. Conversion preserves original calligraphy and
+colors, trims blank outer paper, and writes lossless WebPs and an asset manifest.
+Content source and font attribution are in `assets/licenses/` and the About screen.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Release status
+
+This is a development version, not a certified or store-ready Quran edition.
+Checksums and automated tests establish technical consistency, not religious
+certification. Before publication, arrange a qualified review of every converted
+page and navigation entry, test an installed release offline on Android devices,
+inspect the final permissions and download size, replace the starter icons/splash,
+and finish signing and Play Console materials. No release APK/AAB or Play upload
+is implied by a successful JavaScript export.
+
+The previous SQLite data and components are retained for reference. Active reader
+screens display official artwork and do not load that text database or translation.

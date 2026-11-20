@@ -20,7 +20,7 @@ export const ListHeader: React.FC<ListHeaderProps> = ({ onAboutPress }) => {
     if (onAboutPress) {
       onAboutPress();
     } else {
-      router.push('/about');
+      router.push('./about');
     }
   };
 
