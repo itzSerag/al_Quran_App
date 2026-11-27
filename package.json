@@ -7,20 +7,24 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "db:build": "tsx scripts/build-db.ts",
-    "db:verify": "tsx scripts/verify-db.ts",
     "navigation:build": "tsx scripts/build-navigation.ts",
     "navigation:verify": "python scripts/verify-navigation.py",
     "mushaf:download": "python scripts/download-mushaf.py",
-    "mushaf:render": "python scripts/render-mushaf.py && python scripts/package-mushaf.py",
-    "mushaf:verify": "python scripts/verify-mushaf.py",
+    "lines:download": "python scripts/download-line-fonts.py",
+    "lines:build": "python scripts/build-line-pages.py && python scripts/build-ayah-spans.py",
+    "lines:verify": "python scripts/verify-line-pages.py",
+    "brand:build": "python scripts/build-brand-assets.py",
     "test": "jest",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "tafsir:spans": "python scripts/build-ayah-spans.py",
+    "tafsir:verify": "python scripts/verify-tafsir.py && python scripts/build-ayah-spans.py --verify",
+    "release:check": "python scripts/verify-release.py",
+    "release:gate": "python scripts/verify-release.py --publish",
+    "tafsir:build": "python scripts/build-tafsir.py",
+    "tafsir:download": "python scripts/download-tafsir.py"
   },
   "dependencies": {
     "@expo-google-fonts/amiri": "^0.4.1",
-    "@expo-google-fonts/amiri-quran": "^0.4.1",
-    "@expo-google-fonts/lora": "^0.4.2",
     "expo": "~58.0.25",
     "expo-asset": "~58.0.21",
     "expo-build-properties": "~58.0.12",
@@ -40,13 +44,12 @@
   },
   "devDependencies": {
     "@testing-library/react-native": "^14.1.0",
-    "@types/better-sqlite3": "^9.6.0",
     "@types/jest": "^30.0.0",
     "@types/react": "~19.3.0",
-    "better-sqlite3": "^13.2.0",
     "jest-expo": "^58.0.14",
     "tsx": "^4.23.15",
-    "typescript": "~6.0.3"
+    "typescript": "~6.0.3",
+    "@types/node": "^26.6.6"
   },
   "private": true
 }

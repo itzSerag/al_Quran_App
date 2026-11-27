@@ -93,7 +93,7 @@
     },
     {
       "id": 14,
-      "nameAr": "ابراهيم",
+      "nameAr": "إبراهيم",
       "nameEn": "Ibrahim",
       "ayahCount": 52,
       "page": 255
@@ -233,7 +233,7 @@
     },
     {
       "id": 34,
-      "nameAr": "سبإ",
+      "nameAr": "سبأ",
       "nameEn": "Saba",
       "ayahCount": 54,
       "page": 428
@@ -527,7 +527,7 @@
     },
     {
       "id": 76,
-      "nameAr": "الانسان",
+      "nameAr": "الإنسان",
       "nameEn": "Al-Insan",
       "ayahCount": 31,
       "page": 578
@@ -541,7 +541,7 @@
     },
     {
       "id": 78,
-      "nameAr": "النبإ",
+      "nameAr": "النبأ",
       "nameEn": "An-Naba",
       "ayahCount": 40,
       "page": 582
@@ -569,7 +569,7 @@
     },
     {
       "id": 82,
-      "nameAr": "الإنفطار",
+      "nameAr": "الانفطار",
       "nameEn": "Al-Infitar",
       "ayahCount": 19,
       "page": 587
@@ -583,7 +583,7 @@
     },
     {
       "id": 84,
-      "nameAr": "الإنشقاق",
+      "nameAr": "الانشقاق",
       "nameEn": "Al-Inshiqaq",
       "ayahCount": 25,
       "page": 589

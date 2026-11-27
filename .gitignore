@@ -43,3 +43,10 @@ example
 # generated native folders
 /ios
 /android
+
+# Release credentials and local environment
+.env
+credentials.json
+service-account*.json
+*.aab
+*.apk

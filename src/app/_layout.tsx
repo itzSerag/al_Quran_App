@@ -7,12 +7,16 @@ import { StatusBar } from 'expo-status-bar';
 import { Text, View } from 'react-native';
 import { useReaderTheme } from '../theme/reader';
 import { ReadingPreferencesProvider } from '../state/ReadingPreferences';
+import { LaunchOverlay } from '../components/LaunchOverlay';
+import { useReducedMotion } from '../utils/useReducedMotion';
 
 SplashScreen.preventAutoHideAsync();
+SplashScreen.setOptions({ duration: 300, fade: true });
 
 export default function RootLayout() {
   const [loaded, error] = useFonts({
     Amiri_400Regular,
+    NotoNaskhArabic: require('../../assets/fonts/NotoNaskhArabic-Regular.ttf'),
   });
 
   useEffect(() => {
@@ -36,15 +40,19 @@ export default function RootLayout() {
 
 function ThemedNavigator() {
   const { theme: ui, isDark } = useReaderTheme();
+  const reduced = useReducedMotion();
   return (
     <>
       <StatusBar style={isDark ? 'light' : 'dark'} />
       <Stack
         screenOptions={{
           headerShown: false,
+          animation: reduced === false ? 'fade' : 'none',
+          animationDuration: 260,
           contentStyle: { backgroundColor: ui.background },
         }}
       />
+      <LaunchOverlay />
     </>
   );
 }

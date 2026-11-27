@@ -1,0 +1,15 @@
+{
+  "edition": "arabic_moyassar",
+  "version": "1.0.1",
+  "sourceUrl": "https://quranenc.com/ar/browse/arabic_moyassar",
+  "verification": "Exact correspondence with 114 unchanged QuranEnc responses; not scholarly certification",
+  "files": {
+    "data/raw/quranenc-muyassar/manifest.json": "9e0a8bf553b823dd42efef7ce71844fc6f07c089bc1d4861caec9502747d4e8d",
+    "data/reference/quranenc-muyassar-terms.txt": "433a1cdbe2de8fa2171aeac416515407fcd26d5f90b8e2335065985db97441c9",
+    "data/reference/quranenc-muyassar-version.json": "6772e286f1cb2a630358af52a0db07ddfdd0c7e11923d8a5ca416b4faaf9b50b",
+    "data/raw/quran-uthmani.json": "1f88c48a918994216641fc67a3596562791adcf95b234507ce1211e0ee78e0c8",
+    "src/constants/tafsir-muyassar.json": "49542d5f46ac05ab7d7b73cb1e358261e82759d0ae1cf2868b0a31024e786821",
+    "src/constants/ayah-text-ar.json": "e4ce118f09a95bbb0dc984d6d6412670e84b73a15a3e10689da9926c00e614e8",
+    "src/constants/tafsir-edition.json": "5aeed213712d649e0ed2f76bc617b8dc048a9298ea6050bd7adbcfa35f874b49"
+  }
+}

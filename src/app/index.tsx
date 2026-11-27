@@ -1,5 +1,5 @@
-import React, { useMemo, useState } from 'react';
-import { FlatList, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { Animated, Easing, FlatList, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import navigation from '../constants/navigation.json';
@@ -8,6 +8,9 @@ import { parsePageNumber } from '../utils/pages';
 import { ReaderTheme, useReaderTheme } from '../theme/reader';
 import { useReadingPreferences } from '../state/ReadingPreferences';
 import { AppearanceIcon, AppearancePicker, BookmarkIcon, BookmarksPanel, StorageNotice } from '../components/ReadingTools';
+import { BrandMark } from '../components/BrandMark';
+import { ScreenTransition } from '../components/ScreenTransition';
+import { useReducedMotion } from '../utils/useReducedMotion';
 
 type Tab = 'surahs' | 'juz' | 'pages';
 const tabs: { key: Tab; label: string; english: string }[] = [
@@ -24,6 +27,21 @@ export default function IndexScreen() {
   const [bookmarksOpen, setBookmarksOpen] = useState(false);
   const router = useRouter();
   const [tab, setTab] = useState<Tab>('surahs');
+  const reduced = useReducedMotion();
+  const tabOpacity = useRef(new Animated.Value(1)).current;
+  const changingTab = useRef(false);
+  useEffect(() => {
+    const animation = Animated.timing(tabOpacity, { toValue: 1, duration: reduced === false ? 180 : 0,
+      easing: Easing.out(Easing.cubic), useNativeDriver: true });
+    animation.start(() => { changingTab.current = false; });
+    return () => animation.stop();
+  }, [tab, reduced, tabOpacity]);
+  const selectTab = (next: Tab) => {
+    if (tab === next || changingTab.current) return;
+    changingTab.current = true;
+    Animated.timing(tabOpacity, { toValue: 0, duration: reduced === false ? 90 : 0, useNativeDriver: true })
+      .start(({ finished }) => { if (finished) setTab(next); else changingTab.current = false; });
+  };
   const [pageInput, setPageInput] = useState('');
   const [error, setError] = useState('');
   const openPage = (page: number) => router.push({ pathname: './reader', params: { page } });
@@ -33,7 +51,7 @@ export default function IndexScreen() {
     setError(''); openPage(page);
   };
   return (
-    <SafeAreaView style={styles.safe}>
+    <ScreenTransition><SafeAreaView style={styles.safe}>
       <View style={styles.container}>
         <View style={styles.header}>
           <View style={styles.topBar}>
@@ -51,8 +69,13 @@ export default function IndexScreen() {
             </Pressable>
           </View>
           </View>
-          <Text style={styles.title}>القرآن الكريم</Text>
-          <Text style={styles.subtitle}>رواية حفص عن عاصم · مصحف المدينة</Text>
+          <View style={styles.brandRow}>
+            <View style={styles.brandCopy}>
+              <Text style={styles.title}>القرآن الكريم</Text>
+              <Text style={styles.subtitle}>رواية حفص عن عاصم · مصحف المدينة</Text>
+            </View>
+            <BrandMark size={62} />
+          </View>
         </View>
         <StorageNotice />
         {preferences.lastPage !== null && <Pressable accessibilityRole="button"
@@ -67,13 +90,14 @@ export default function IndexScreen() {
         <View accessibilityRole="tablist" style={styles.tabs}>
           {tabs.map(item => (
             <Pressable key={item.key} accessibilityRole="tab" accessibilityState={{ selected: tab === item.key }} aria-selected={tab === item.key}
-              accessibilityLabel={item.english} onPress={() => setTab(item.key)}
+              accessibilityLabel={item.english} onPress={() => selectTab(item.key)}
               style={[styles.tab, tab === item.key && styles.activeTab]}>
               <Text style={[styles.tabArabic, tab === item.key && styles.activeText]}>{item.label}</Text>
               <Text style={[styles.tabEnglish, tab === item.key && styles.activeText]}>{item.english}</Text>
             </Pressable>
           ))}
         </View>
+        <Animated.View style={{ flex: 1, opacity: tabOpacity }}>
         {tab === 'surahs' && (
           <FlatList data={navigation.surahs} keyExtractor={s => String(s.id)} contentContainerStyle={styles.list}
             renderItem={({ item }) => (
@@ -121,10 +145,11 @@ export default function IndexScreen() {
               )} />
           </View>
         )}
+        </Animated.View>
       </View>
       <AppearancePicker visible={appearanceOpen} onClose={() => setAppearanceOpen(false)} />
       <BookmarksPanel visible={bookmarksOpen} onClose={() => setBookmarksOpen(false)} onOpenPage={openPage} />
-    </SafeAreaView>
+    </SafeAreaView></ScreenTransition>
   );
 }
 
@@ -134,15 +159,17 @@ const createStyles = (ui: ReaderTheme) => StyleSheet.create({
   header: { paddingTop: 4, paddingBottom: 12, paddingHorizontal: 20, alignItems: 'center' },
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', width: '100%' },
   tools: { flexDirection: 'row', gap: 4 },
+  brandRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 16, paddingVertical: 10 },
+  brandCopy: { alignItems: 'flex-end' },
   info: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
   continueCard: { flexDirection: 'row', alignItems: 'center', gap: 12, marginHorizontal: 20, marginBottom: 12, paddingHorizontal: 16, paddingVertical: 8, borderRadius: 8, backgroundColor: ui.selected },
   continueDetails: { flex: 1, alignItems: 'flex-end' },
   continueLabel: { fontFamily: ui.arabic, fontSize: 20, lineHeight: 32, color: ui.green },
-  continueSurah: { fontFamily: ui.arabic, fontSize: 16, lineHeight: 26, color: ui.muted },
+  continueSurah: { fontFamily: ui.surahArabic, fontSize: 16, lineHeight: 30, color: ui.muted },
   continuePage: { fontFamily: ui.arabic, fontSize: 18, lineHeight: 30, color: ui.green },
   infoText: { fontSize: 18, color: ui.muted, borderColor: ui.border, borderWidth: 1, borderRadius: 12, width: 24, height: 24, textAlign: 'center' },
-  title: { fontFamily: ui.arabic, color: ui.green, fontSize: 36, lineHeight: 58 },
-  subtitle: { fontFamily: ui.arabic, fontSize: 16, lineHeight: 30, color: ui.muted, writingDirection: 'rtl' },
+  title: { fontFamily: ui.arabic, color: ui.green, fontSize: 32, lineHeight: 48 },
+  subtitle: { fontFamily: ui.arabic, fontSize: 14, lineHeight: 26, color: ui.muted, writingDirection: 'rtl' },
   tabs: { flexDirection: 'row-reverse', marginHorizontal: 20, borderBottomWidth: 1, borderColor: ui.border },
   tab: { flex: 1, alignItems: 'center', paddingVertical: 10, borderBottomWidth: 2, borderColor: 'transparent' },
   activeTab: { borderColor: ui.green },
@@ -154,9 +181,9 @@ const createStyles = (ui: ReaderTheme) => StyleSheet.create({
   pressed: { backgroundColor: ui.selected },
   pageNumber: { fontFamily: ui.arabic, fontSize: 19, color: ui.muted, minWidth: 35, textAlign: 'center' },
   rowName: { flex: 1, alignItems: 'flex-end' },
-  arabicName: { fontFamily: ui.arabic, fontSize: 25, lineHeight: 42, color: ui.ink, writingDirection: 'rtl', textAlign: 'right' },
+  arabicName: { fontFamily: ui.surahArabic, fontSize: 25, lineHeight: 46, includeFontPadding: true, color: ui.ink, writingDirection: 'rtl', textAlign: 'right' },
   rowMeta: { color: ui.muted, fontSize: 12, lineHeight: 20, textAlign: 'right' },
-  juzMeta: { fontFamily: ui.arabic, color: ui.muted, fontSize: 16, lineHeight: 28, textAlign: 'right', writingDirection: 'rtl' },
+  juzMeta: { fontFamily: ui.surahArabic, color: ui.muted, fontSize: 16, lineHeight: 30, textAlign: 'right', writingDirection: 'rtl' },
   number: { width: 36, height: 36, borderRadius: 18, alignItems: 'center', justifyContent: 'center', backgroundColor: ui.selected },
   numberText: { fontFamily: ui.arabic, fontSize: 18, lineHeight: 30, color: ui.green },
   pages: { flex: 1 },

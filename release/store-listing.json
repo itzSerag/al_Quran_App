@@ -1,0 +1,17 @@
+{
+  "developer": "Serag Eldien Mahmoud",
+  "supportEmail": "serag.eldien.mahmoud@gmail.com",
+  "package": "com.serag.alquran",
+  "locales": {
+    "en-US": {
+      "title": "Al Quran — Offline Mushaf",
+      "shortDescription": "Read the 604-page Hafs Quran with offline tafsir, bookmarks and paper themes.",
+      "fullDescription": "Read the Quran in the familiar 604-page Madani layout, Hafs narration.\n\nBrowse all 114 surahs, jump to any of the 30 juz beginnings, or open a page directly. Swipe through the mushaf, enlarge a page, save page bookmarks and return to your last reading position.\n\nLong-press a verse to open Tafsir Al-Muyassar offline. Choose beige, white or dark paper.\n\nAll Quran pages, tafsir and fonts are included. No accounts, advertisements, analytics or internet connection are needed. Reading preferences stay on your device.\n\nTafsir Al-Muyassar: King Fahd Glorious Quran Printing Complex, provided by QuranEnc.com, version 1.0.1. Sources are credited inside the app.\n\nDeveloper: Serag Eldien Mahmoud\nSupport: serag.eldien.mahmoud@gmail.com"
+    },
+    "ar": {
+      "title": "القرآن الكريم — مصحف وتفسير",
+      "shortDescription": "مصحف حفص في ٦٠٤ صفحات، مع التفسير الميسر والعلامات والمظهر الليلي بلا اتصال.",
+      "fullDescription": "اقرأ القرآن الكريم برواية حفص في ترتيب المصحف المدني ذي ٦٠٤ صفحات.\n\nتصفح السور والأجزاء والصفحات، وانتقل بين الصفحات بالسحب. يمكنك تكبير الصفحة وحفظ علامات للقراءة والعودة إلى آخر صفحة قرأتها.\n\nاضغط مطولًا على الآية لعرض التفسير الميسر، مع التنقل بين الآيات. اختر خلفية بيج أو بيضاء أو داكنة.\n\nتعمل صفحات المصحف والتفسير والخطوط دون اتصال بالإنترنت. لا توجد حسابات أو إعلانات أو أدوات تتبع، وتُحفظ تفضيلات القراءة على جهازك.\n\nالتفسير الميسر: مجمع الملك فهد لطباعة المصحف الشريف، عبر QuranEnc.com، الإصدار 1.0.1. مصادر المصحف والتفسير مذكورة داخل التطبيق.\n\nالمطور: Serag Eldien Mahmoud\nللتواصل: serag.eldien.mahmoud@gmail.com"
+    }
+  }
+}

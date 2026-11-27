@@ -1,54 +1,25 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
-  AccessibilityInfo, FlatList, Image, NativeScrollEvent, NativeSyntheticEvent,
-  Pressable, ScrollView, StyleSheet, Text, View,
+  Animated, BackHandler, Easing, FlatList, NativeScrollEvent, NativeSyntheticEvent,
+  Pressable, StyleSheet, Text, View,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { StatusBar } from 'expo-status-bar';
-import { useLocalSearchParams, useRouter } from 'expo-router';
+import { useFocusEffect, useLocalSearchParams, useRouter } from 'expo-router';
 import navigation from '../constants/navigation.json';
-import { mushafPages } from '../constants/mushaf-pages';
+import { readingPages } from '../constants/line-pages';
+import type { ReadingArtworkPage as ReadingPage } from '../types/reading-artwork';
 import { PAGE_COUNT, parsePageNumber } from '../utils/pages';
 import { toArabicDigits as digits } from '../utils/digits';
 import { ReaderTheme, useReaderTheme } from '../theme/reader';
 import { useReadingPreferences } from '../state/ReadingPreferences';
 import { AppearancePicker, BookmarkIcon, StorageNotice } from '../components/ReadingTools';
-
-type Artwork = (typeof mushafPages)[number];
-
-function PageArtwork({ artwork, page, size, zoom, onTap }: {
-  artwork: Artwork; page: number; size: { width: number; height: number };
-  zoom: boolean; onTap: () => void;
-}) {
-  const { theme: ui } = useReaderTheme();
-  const styles = useMemo(() => createStyles(ui), [ui]);
-  const [failed, setFailed] = useState(false);
-  const [attempt, setAttempt] = useState(0);
-  const width = Math.min(size.width, size.height * artwork.width / artwork.height);
-  const imageWidth = zoom ? Math.max(width, size.width) * 1.6 : width;
-  const image = <Image key={attempt} source={artwork.source} resizeMode="contain" fadeDuration={0}
-    accessibilityLabel={`Mushaf page ${page}`}
-    onError={() => setFailed(true)}
-    style={{ width: imageWidth, height: imageWidth * artwork.height / artwork.width }} />;
-
-  if (failed) return <View style={[styles.page, size]}>
-    <Text style={styles.label}>تعذر عرض الصفحة</Text>
-    <Pressable accessibilityRole="button" style={styles.button}
-      onPress={() => { setFailed(false); setAttempt(n => n + 1); }}>
-      <Text style={styles.label}>إعادة المحاولة</Text>
-    </Pressable>
-  </View>;
-
-  return <View style={[styles.page, size]}>
-    {zoom ? <ScrollView contentContainerStyle={styles.zoomVertical}>
-      <ScrollView horizontal contentContainerStyle={styles.zoomHorizontal}>
-        <Pressable onPress={onTap} accessibilityRole="button" accessibilityLabel="Show or hide reading controls">{image}</Pressable>
-      </ScrollView>
-    </ScrollView> : <Pressable onPress={onTap} accessibilityRole="button"
-      accessibilityLabel={`Mushaf page ${page}. Tap to show or hide reading controls.`}
-      style={styles.page}>{image}</Pressable>}
-  </View>;
-}
+import { AyahActionMenu } from '../components/AyahActionMenu';
+import { ReadingPageArtwork } from '../components/ReadingPageArtwork';
+import { TafsirSheet } from '../components/TafsirSheet';
+import { ScreenTransition } from '../components/ScreenTransition';
+import { useReducedMotion } from '../utils/useReducedMotion';
+import type { AyahRef } from '../utils/ayah-hit-test';
 
 export default function ReaderScreen() {
   const { theme: ui, isDark } = useReaderTheme();
@@ -60,42 +31,68 @@ export default function ReaderScreen() {
   const initial = parsePageNumber(params.page);
   const [page, setPage] = useState(initial ?? 1);
   const [controls, setControls] = useState(false);
-  const [hint, setHint] = useState(true);
   const [zoom, setZoom] = useState(false);
-  const [reduceMotion, setReduceMotion] = useState(true);
+  const [selectedAyah, setSelectedAyah] = useState<AyahRef | null>(null);
+  const [tafsirOpen, setTafsirOpen] = useState(false);
+  const reduced = useReducedMotion();
+  const controlsOpacity = useRef(new Animated.Value(0)).current;
   const [size, setSize] = useState({ width: 0, height: 0 });
-  const pager = useRef<FlatList<Artwork>>(null);
+  const pager = useRef<FlatList<ReadingPage>>(null);
   const pageRef = useRef(page);
+  const pendingPage = useRef<number | null>(null);
+  const [turning, setTurning] = useState(false);
 
   useEffect(() => { if (initial !== null && canSave) store.setLastPage(page); }, [page, initial, store, canSave]);
 
   useEffect(() => {
-    let mounted = true;
-    AccessibilityInfo.isReduceMotionEnabled().then(value => { if (mounted) setReduceMotion(value); });
-    const subscription = AccessibilityInfo.addEventListener('reduceMotionChanged', setReduceMotion);
-    const timer = setTimeout(() => setHint(false), 3500);
-    return () => { mounted = false; subscription.remove(); clearTimeout(timer); };
-  }, []);
+    const animation = Animated.timing(controlsOpacity, { toValue: controls ? 1 : 0,
+      duration: reduced === false ? 220 : 0, easing: Easing.out(Easing.cubic), useNativeDriver: true });
+    animation.start();
+    return () => animation.stop();
+  }, [controls, reduced, controlsOpacity]);
 
   useEffect(() => {
     if (initial !== null) {
-      pageRef.current = initial; setPage(initial); setZoom(false);
+      pendingPage.current = null; setTurning(false);
+      pageRef.current = initial; setPage(initial); setZoom(false); setSelectedAyah(null); setTafsirOpen(false);
       pager.current?.scrollToIndex({ index: initial - 1, animated: false });
     }
   }, [initial]);
 
-  const toggleControls = useCallback(() => { setHint(false); setControls(value => !value); }, []);
+  const toggleControls = useCallback(() => {
+    if (selectedAyah) { setSelectedAyah(null); setTafsirOpen(false); }
+    else setControls(value => !value);
+  }, [selectedAyah]);
+  useFocusEffect(useCallback(() => {
+    const listener = BackHandler.addEventListener('hardwareBackPress', () => {
+      if (selectedAyah) { setSelectedAyah(null); setTafsirOpen(false); return true; }
+      if (zoom) { setZoom(false); return true; }
+      if (controls) { setControls(false); return true; }
+      return false;
+    });
+    return () => listener.remove();
+  }, [selectedAyah, zoom, controls]));
+  const handleSelectAyah = useCallback((ayah: AyahRef) => {
+    setControls(false);
+    setTafsirOpen(false);
+    setSelectedAyah(ayah);
+  }, []);
   const move = (delta: number) => {
+    if (pendingPage.current !== null) return;
     const next = Math.max(1, Math.min(PAGE_COUNT, pageRef.current + delta));
     if (next === pageRef.current) return;
-    setZoom(false); setHint(false); pageRef.current = next; setPage(next);
-    pager.current?.scrollToIndex({ index: next - 1, animated: !reduceMotion });
+    setZoom(false); setSelectedAyah(null); setTafsirOpen(false);
+    if (reduced === false) { pendingPage.current = next; setTurning(true); }
+    else { pageRef.current = next; setPage(next); }
+    pager.current?.scrollToIndex({ index: next - 1, animated: reduced === false });
   };
   const settlePage = (event: NativeSyntheticEvent<NativeScrollEvent>) => {
     if (!size.width) return;
     const next = Math.max(1, Math.min(PAGE_COUNT,
       Math.round(Math.abs(event.nativeEvent.contentOffset.x) / size.width) + 1));
-    pageRef.current = next; setPage(next); setZoom(false); setHint(false);
+    if (pendingPage.current !== null && next !== pendingPage.current) return;
+    pendingPage.current = null; setTurning(false);
+    pageRef.current = next; setPage(next); setZoom(false); setSelectedAyah(null); setTafsirOpen(false);
   };
 
   if (initial === null) return <SafeAreaView style={styles.safe}>
@@ -108,9 +105,39 @@ export default function ReaderScreen() {
   </SafeAreaView>;
 
   const metadata = navigation.pages[page - 1];
-  return <SafeAreaView style={styles.safe} edges={controls ? undefined : ['left', 'right', 'bottom']}>
-    <StatusBar hidden={!controls} style={isDark ? 'light' : 'dark'} />
-    {controls && <View style={styles.toolbar}>
+  return <ScreenTransition><SafeAreaView style={styles.safe} edges={['left', 'right', 'top', 'bottom']}>
+    <StatusBar hidden style={isDark ? 'light' : 'dark'} />
+    <View testID="reader-safe-viewport" style={styles.viewport} onLayout={event => {
+      const { width, height } = event.nativeEvent.layout;
+      setSize(previous => previous.width === width && previous.height === height ? previous : { width, height });
+    }}>
+      {size.width > 0 && size.height > 0 && <FlatList
+        // Remount on width changes so the native pager's offsets stay aligned.
+        key={size.width} ref={pager} data={readingPages} horizontal inverted pagingEnabled
+        scrollEnabled={!zoom} showsHorizontalScrollIndicator={false}
+        initialScrollIndex={pageRef.current - 1}
+        initialNumToRender={1} maxToRenderPerBatch={3} windowSize={3}
+        extraData={{ size, zoom, page, selectedAyah }}
+        keyExtractor={(_, index) => String(index + 1)}
+        getItemLayout={(_, index) => ({ length: size.width, offset: size.width * index, index })}
+        onMomentumScrollEnd={settlePage}
+        scrollEventThrottle={16}
+        onScroll={event => {
+          if (pendingPage.current !== null && Math.abs(Math.abs(event.nativeEvent.contentOffset.x)
+            - (pendingPage.current-1)*size.width) < 1) settlePage(event);
+        }}
+        onScrollBeginDrag={() => { pendingPage.current = null; setTurning(false); setSelectedAyah(null); setTafsirOpen(false); }}
+        renderItem={({ item, index }) => <ReadingPageArtwork artwork={item} page={index + 1}
+          size={size} zoom={zoom && index + 1 === page}
+          selectedAyah={index + 1 === page ? selectedAyah : null}
+          onTap={toggleControls} onSelectAyah={handleSelectAyah} />}
+      />}
+      {/* Absolute overlays must be children of the inset viewport. Positioning
+          them on SafeAreaView itself puts top/bottom: 0 inside system cutouts. */}
+    <Animated.View pointerEvents={controls ? 'auto' : 'none'} accessibilityElementsHidden={!controls} aria-hidden={!controls}
+      importantForAccessibility={controls ? 'auto' : 'no-hide-descendants'}
+      style={[styles.toolbar, { opacity: controlsOpacity,
+        transform: [{ translateY: controlsOpacity.interpolate({ inputRange: [0, 1], outputRange: [-14, 0] }) }] }]}>
       <Pressable accessibilityRole="button" accessibilityLabel="Return to index"
         onPress={() => router.canGoBack() ? router.back() : router.replace('/')} style={styles.button}>
         <Text style={styles.label}>الفهرس</Text>
@@ -123,37 +150,18 @@ export default function ReaderScreen() {
       </View>
       <Pressable accessibilityRole="button" accessibilityLabel="Hide reading controls"
         onPress={toggleControls} style={styles.button}><Text style={styles.label}>إخفاء</Text></Pressable>
-    </View>}
-    <View style={styles.viewport} onLayout={event => {
-      const { width, height } = event.nativeEvent.layout;
-      setSize(previous => previous.width === width && previous.height === height ? previous : { width, height });
-    }}>
-      {size.width > 0 && size.height > 0 && <FlatList
-        // Remount on width changes so the native pager's offsets stay aligned.
-        key={size.width} ref={pager} data={mushafPages} horizontal inverted pagingEnabled
-        scrollEnabled={!zoom} showsHorizontalScrollIndicator={false}
-        initialScrollIndex={pageRef.current - 1}
-        initialNumToRender={1} maxToRenderPerBatch={3} windowSize={3}
-        extraData={{ size, zoom, page }}
-        keyExtractor={(_, index) => String(index + 1)}
-        getItemLayout={(_, index) => ({ length: size.width, offset: size.width * index, index })}
-        onMomentumScrollEnd={settlePage}
-        onScrollBeginDrag={() => setHint(false)}
-        renderItem={({ item, index }) => <PageArtwork artwork={item} page={index + 1}
-          size={size} zoom={zoom && index + 1 === page} onTap={toggleControls} />}
-      />}
-      {hint && !controls && <View pointerEvents="none" style={styles.hint}>
-        <Text style={styles.hintText}>اضغط لإظهار الأدوات</Text>
-      </View>}
-    </View>
-    {controls && <View style={styles.footer}>
+    </Animated.View>
+    <Animated.View pointerEvents={controls ? 'auto' : 'none'} accessibilityElementsHidden={!controls} aria-hidden={!controls}
+      importantForAccessibility={controls ? 'auto' : 'no-hide-descendants'}
+      style={[styles.footer, { opacity: controlsOpacity,
+        transform: [{ translateY: controlsOpacity.interpolate({ inputRange: [0, 1], outputRange: [14, 0] }) }] }]}>
       <View style={styles.navigation}>
-        <Pressable accessibilityRole="button" accessibilityLabel="Next page" disabled={page === PAGE_COUNT}
+        <Pressable accessibilityRole="button" accessibilityLabel="Next page" disabled={page === PAGE_COUNT || turning}
           onPress={() => move(1)} style={[styles.pageButton, page === PAGE_COUNT && styles.disabled]}>
           <Text style={styles.label}>‹ التالية</Text>
         </Pressable>
         <Text accessibilityLiveRegion="polite" style={styles.pageNumber}>{digits(page)} / {digits(PAGE_COUNT)}</Text>
-        <Pressable accessibilityRole="button" accessibilityLabel="Previous page" disabled={page === 1}
+        <Pressable accessibilityRole="button" accessibilityLabel="Previous page" disabled={page === 1 || turning}
           onPress={() => move(-1)} style={[styles.pageButton, page === 1 && styles.disabled]}>
           <Text style={styles.label}>السابقة ›</Text>
         </Pressable>
@@ -165,42 +173,51 @@ export default function ReaderScreen() {
       </Pressable>
       <Pressable accessibilityRole="button"
         accessibilityLabel={preferences.bookmarks.includes(page) ? `Remove bookmark for page ${page}` : `Bookmark page ${page}`}
-        accessibilityState={{ selected: preferences.bookmarks.includes(page) }} disabled={!canSave}
+        accessibilityState={{ selected: preferences.bookmarks.includes(page) }} disabled={!canSave || turning}
         onPress={() => store.toggleBookmark(page)} style={styles.bookmarkButton}>
         <BookmarkIcon color={ui.green} filled={preferences.bookmarks.includes(page)} />
         <Text style={styles.zoomLabel}>{preferences.bookmarks.includes(page) ? 'إزالة العلامة' : 'حفظ علامة'}</Text>
       </Pressable>
-      <Pressable accessibilityRole="button" accessibilityLabel={zoom ? 'Fit full page' : 'Enlarge page'}
+      <Pressable accessibilityRole="button" accessibilityLabel={zoom ? 'Fit full page' : 'Enlarge page'} disabled={turning}
         onPress={() => setZoom(value => !value)} style={styles.zoomButton}>
         <Text style={styles.zoomLabel}>{zoom ? 'تصغير' : 'تكبير'}</Text>
       </Pressable>
       </View>
-    </View>}
+    </Animated.View>
+    <AyahActionMenu
+      ayah={tafsirOpen ? null : selectedAyah}
+      onOpenTafsir={() => setTafsirOpen(true)}
+      onClose={() => { setTafsirOpen(false); setSelectedAyah(null); }}
+    />
+    <TafsirSheet
+      ayah={tafsirOpen ? selectedAyah : null}
+      viewportHeight={size.height}
+      onClose={() => { setTafsirOpen(false); setSelectedAyah(null); }}
+      onSelectAyah={(next) => { setSelectedAyah(next); setTafsirOpen(true); }}
+    />
+    </View>
     <AppearancePicker visible={appearanceOpen} onClose={() => setAppearanceOpen(false)} />
-  </SafeAreaView>;
+  </SafeAreaView></ScreenTransition>;
 }
 
 const createStyles = (ui: ReaderTheme) => StyleSheet.create({
   safe: { flex: 1, backgroundColor: ui.paper },
-  toolbar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 6, borderBottomWidth: StyleSheet.hairlineWidth, borderColor: ui.border },
+  toolbar: { position: 'absolute', top: 0, left: 0, right: 0, backgroundColor: ui.background, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 6, borderBottomWidth: StyleSheet.hairlineWidth, borderColor: ui.border },
   button: { minWidth: 64, minHeight: 48, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 8 },
   label: { fontFamily: ui.arabic, fontSize: 19, color: ui.green, lineHeight: 34 },
   heading: { flex: 1, alignItems: 'center', paddingVertical: 2 },
-  surah: { fontFamily: ui.arabic, fontSize: 20, lineHeight: 32, color: ui.ink, textAlign: 'center', writingDirection: 'rtl' },
+  surah: { fontFamily: ui.surahArabic, fontSize: 20, lineHeight: 38, color: ui.ink, textAlign: 'center', writingDirection: 'rtl' },
   meta: { fontFamily: ui.arabic, fontSize: 14, color: ui.muted, lineHeight: 22 },
-  viewport: { flex: 1 },
+  viewport: { flex: 1, overflow: 'hidden' },
   page: { flex: 1, justifyContent: 'center', alignItems: 'center' },
-  zoomVertical: { flexGrow: 1, justifyContent: 'center' },
-  zoomHorizontal: { flexGrow: 1, justifyContent: 'center', alignItems: 'center' },
-  footer: { borderTopWidth: StyleSheet.hairlineWidth, borderColor: ui.border, paddingHorizontal: 8 },
+  footer: { position: 'absolute', bottom: 0, left: 0, right: 0, backgroundColor: ui.background, borderTopWidth: StyleSheet.hairlineWidth, borderColor: ui.border, paddingHorizontal: 8 },
   navigation: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', minHeight: 48 },
   pageButton: { minWidth: 90, minHeight: 48, alignItems: 'center', justifyContent: 'center' },
-  zoomButton: { alignSelf: 'center', minHeight: 44, minWidth: 80, alignItems: 'center', justifyContent: 'center' },
-  readingTools: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingBottom: 4 },
-  bookmarkButton: { minHeight: 48, flexDirection: 'row-reverse', gap: 6, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 6 },
-  zoomLabel: { fontFamily: ui.arabic, fontSize: 17, lineHeight: 28, color: ui.green },
+  zoomButton: { flex: 1, minHeight: 56, minWidth: 0, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 6, paddingVertical: 4 },
+  readingTools: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'stretch', gap: 4, paddingVertical: 6 },
+  bookmarkButton: { flex: 1, minWidth: 0, minHeight: 56, flexDirection: 'row-reverse', gap: 6, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 4, paddingVertical: 4 },
+  zoomLabel: { fontFamily: ui.surahArabic, fontSize: 18, lineHeight: 36, includeFontPadding: true,
+    paddingVertical: 2, flexShrink: 1, textAlign: 'center', writingDirection: 'rtl', color: ui.green },
   disabled: { opacity: 0.3 },
   pageNumber: { fontFamily: ui.arabic, fontSize: 18, color: ui.muted, writingDirection: 'ltr' },
-  hint: { position: 'absolute', bottom: 20, alignSelf: 'center', paddingHorizontal: 18, paddingVertical: 4, borderRadius: 20, backgroundColor: ui.selected },
-  hintText: { fontFamily: ui.arabic, fontSize: 16, lineHeight: 30, color: ui.green },
 });

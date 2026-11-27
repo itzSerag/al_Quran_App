@@ -1,24 +1,26 @@
-# Mushaf source
+# Retained title and bismillah artwork
 
-King Fahd Glorious Quran Printing Complex, Madani Hafs digital mushaf.
+Source: King Fahd Glorious Quran Printing Complex, official Madani Hafs 1441 archive.
 
-Source and usage terms: https://qurancomplex.gov.sa/mushaf-printing
+- Source/terms: https://qurancomplex.gov.sa/mushaf-printing
+- Archive: https://qurancomplex.gov.sa/files/downloads/1441-mushaf-hafs-ai.zip
+- Published SHA-256: c2fa8d93a7c4f689b58eb32756e1ae56cd1b7ce4826f63e09723be8b092224fb
 
-Official archive: https://qurancomplex.gov.sa/files/downloads/1441-mushaf-hafs-ai.zip
+Only 114 complete surah-title masks and one complete bismillah mask remain as build
+inputs, in `data/reference/decorations/`. Its manifest retains alpha hashes, source
+pages and extraction crops. Reviewed title regions remain in
+`data/reference/surah-title-regions.json`. The verified archive is an optional
+ignored cache. Obsolete full-page atlases and packing scripts were removed.
 
-Published SHA-256: C2FA8D93A7C4F689B58EB32756E1AE56CD1B7CE4826F63E09723BE8B092224FB
+Active Quran words use the separate source described in `QPC-LINE-SOURCE.md`.
+The retained masks are scaled uniformly, never retyped or stretched. Blue floral
+frames are interface decoration.
 
-The source page permits free use of the digital edition in computer programs and
-other stated contexts. It distinguishes errors introduced by technical use from the
-original edition. Review the linked source terms for the intended distribution.
+Review the publisher's terms for intended distribution. Availability and checksums
+alone do not establish permission for every source in this app. Rights confirmation
+and qualified comparison of all 604 pages remain publication requirements.
 
-The app rasterizes the original artwork to RGB PNG and trims blank outer paper margins.
-It packages the images as lossless WebP, comparing every decoded RGB pixel against
-the original PNG before accepting the conversion. No Quran text, verse markers,
-calligraphy, or source colors are replaced. The page manifest records hashes for
-the original embedded files, intermediate PNGs, and bundled WebP images.
-
-Navigation metadata: Al-Quran Cloud and Tanzil Project.
+Navigation references:
 https://api.alquran.cloud/v1/quran/quran-uthmani
 https://tanzil.net/res/text/metadata/quran-data.xml
-Tanzil metadata carries its original copyright and cc-by notice in the bundled XML.
+Tanzil's copyright/CC-BY notice remains in the bundled metadata XML.

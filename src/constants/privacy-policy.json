@@ -1,0 +1,14 @@
+{
+  "title": "Privacy Policy — Al Quran",
+  "updated": "2026-11-27",
+  "developer": "Serag Eldien Mahmoud",
+  "email": "serag.eldien.mahmoud@gmail.com",
+  "sections": [
+    { "title": "Your reading stays on your device", "body": "The Android app does not collect or share personal data. Quran pages, Tafsir Al-Muyassar and fonts are bundled for offline use. There are no accounts, advertisements, analytics or tracking SDKs." },
+    { "title": "Local preferences", "body": "The app stores your last page, page bookmarks and appearance preference in its private device storage. This information is not sent to the developer. Android automatic backup is disabled for this release." },
+    { "title": "Deleting your information", "body": "Remove individual bookmarks in the app. To erase all saved preferences, clear the app storage in Android Settings or uninstall the app. There is no online account or server record to delete." },
+    { "title": "Children", "body": "The app provides Quran reading and tafsir without collecting personal information from children or other users." },
+    { "title": "Support", "body": "If you choose to email support, your email provider sends your message and address to the developer, who uses them to answer your request. Please avoid sending unnecessary personal information." },
+    { "title": "Changes", "body": "This policy will be updated when the app's data practices change. The date above identifies this version." }
+  ]
+}

@@ -1,34 +1,30 @@
-# Quran
+# Al Quran
 
-Offline Android-first Quran app. Three tabs—Surahs, Juz, Pages—open one 604-page
-Madani Hafs reader. Arabic-only reading with official page artwork, previous/next
-controls, rightward swipe to advance, and an enlarge button. No runtime Quran font
-shaping or manual verse transcription.
+Offline Android-first Quran app using Expo SDK 58, React Native and TypeScript.
+Three tabs (Surahs, Juz, Pages) open one 604-page Madani Hafs reader.
 
-The reader opens full-screen on a light beige background. Tap the page to show or
-hide reading controls. Native horizontal paging provides smooth page turns; the
-full artwork fits the available area without cropping or stretching.
+Complete lines span the reading height. Native page swipes, fading controls,
+safe-area toolbars, enlargement, bookmarks and beige/white/dark appearances
+preserve Quran glyph shapes. Uniform blue circles contain separately fitted
+Arabic-Indic verse numbers.
 
-Use **متابعة القراءة** on the home screen to resume the last page. The bookmark
-icon in the home header opens saved pages; while reading, tap the page and choose
-**حفظ علامة** to save it or **إزالة العلامة** to remove it. The appearance button
-offers beige, white, and dark interfaces. These preferences persist locally across
-restarts (SQLite on Android; localStorage in browser previews). Quran artwork keeps
-its original colors in every appearance.
-
-The current scope and publication checks are in [CURRENT_PLAN.md](CURRENT_PLAN.md).
-The earlier `QURAN_SPEC.md` is retained as a superseded reference.
+Long-press an ayah to open offline Tafsir Al-Muyassar, with verse navigation,
+scrolling, dismissal and Android Back. The commentary is preserved verbatim from QuranEnc version 1.0.1, with visible
+source/version credits. This replaces the earlier dataset containing a typo at
+3:31. Full editorial review remains required; see `assets/licenses/TAFSIR-SOURCE.md`.
 
 ## Run
 
 ```sh
-npm install
+npm ci
 npm start
 ```
 
-Open with an Android development build or compatible Expo Go. `npm run web` starts
-a browser preview. The browser preview is useful for UI review; Android devices
-remain the release target.
+Use SDK 58-compatible Expo Go or a development build. `npm run web` opens a browser
+preview. Final native launcher/splash changes require a rebuild. Missing ExpoSQLite
+means the host binary lacks a compatible module. Storage probes availability,
+shows a retryable notice and prevents writes until existing data is recovered.
+The preference database filename/key remain unchanged.
 
 ## Validate
 
@@ -36,44 +32,57 @@ remain the release target.
 npm run typecheck
 npm test -- --runInBand
 npm run navigation:verify
-npm run mushaf:verify
+npm run lines:verify
+npm run tafsir:verify
+npm run release:check
 npx expo export --platform android --output-dir .cache/android-export
 ```
 
-Python 3 with Pillow is needed for image verification; the app itself needs neither
-Python nor Poppler. `navigation:verify` independently compares the generated indexes
-against bundled Tanzil metadata. `mushaf:verify` checks all 604 WebPs, dimensions,
-asset references, and hashes; if the original archive is cached it also checks
-the archive's official SHA-256 and each embedded source file.
+An Android export is a bundle check, **not a signed APK/AAB**.
+Navigation checks use independent frozen Tanzil metadata and reviewed surah names.
+Line verification reconstructs every Quran word bitmap from its paired source font
+and checks all 6,236 verse markers, 114 headings, 112 basmalas and circle clearance.
+Tafsir verification checks all entries/quotations against pinned source data and
+selection geometry against the page manifest. Tests cover all 604 selection maps.
+Source correspondence does not certify correctness or grant redistribution rights.
 
-## Rebuild source assets
+## Artwork and rebuilds
 
-The committed WebP images and navigation JSON let app builds work without downloading
-content. To regenerate them, use Python 3, Pillow, and `pdftoppm` (Poppler) on PATH:
+Active artwork: `assets/line-pages/`, from frozen QUL KFGQPC 1405H layout and paired
+QPC V1 page fonts. HarfBuzz/FreeType run at build time only. No AI-generated Quran
+text, runtime Quran shaping or glyph stretching is used. The 115 complete official
+title/bismillah masks are retained with hashes in `data/reference/decorations/`.
+Obsolete full-page atlases and the SQL Quran reader were removed. Original source
+references remain in `assets/licenses/`; the verified archive is an optional cache.
 
 ```sh
-npm run mushaf:download
-npm run mushaf:render
-npm run mushaf:verify
+python -m pip install --target .cache/reading-build-libs -r scripts/requirements-reading.txt
+npm run lines:download
+npm run lines:build
+npm run lines:verify
 npm run navigation:build
 npm run navigation:verify
+npm run tafsir:download
+npm run tafsir:build
+npm run tafsir:verify
+npm run brand:build
 ```
 
-The original official archive is about 423 MiB. The downloader resumes verified-size
-chunks and checks the complete archive against the publisher's checksum before use.
-It never accepts a partial archive. Conversion preserves original calligraphy and
-colors, trims blank outer paper, and writes lossless WebPs and an asset manifest.
-Content source and font attribution are in `assets/licenses/` and the About screen.
+`lines:build` also rebuilds selection spans. Fonts are downloaded unmodified and
+checked against frozen hashes. The original vector brand is `assets/brand/mark.json`;
+React SVG, launcher, adaptive/monochrome icons, splash and store graphics share it.
 
-## Release status
+## Release
 
-This is a development version, not a certified or store-ready Quran edition.
-Checksums and automated tests establish technical consistency, not religious
-certification. Before publication, arrange a qualified review of every converted
-page and navigation entry, test an installed release offline on Android devices,
-inspect the final permissions and download size, replace the starter icons/splash,
-and finish signing and Play Console materials. No release APK/AAB or Play upload
-is implied by a successful JavaScript export.
+Developer: **Serag Eldien Mahmoud**
 
-The previous SQLite data and components are retained for reference. Active reader
-screens display official artwork and do not load that text database or translation.
+Support: **serag.eldien.mahmoud@gmail.com**
+
+See [release/README.md](release/README.md) for listing drafts, graphics, privacy
+policy, build steps and outstanding evidence. `npm run release:gate` intentionally
+fails until actual publication evidence is recorded. Content rights, full Quran
+and Tafsir review, native release testing, 16 KB verification, hosted policy,
+phone screenshots and signed AAB remain required. Nothing was uploaded to Play.
+
+`CURRENT_PLAN.md` records direction and `VALIDATION.md` records checks.
+`QURAN_SPEC.md` and `study/` are retained historical planning references.

@@ -1,0 +1,1386 @@
+{
+  "source": "Official King Fahd Complex 1441 Hafs artwork; retained complete source title/bismillah masks",
+  "archiveSha256": "c2fa8d93a7c4f689b58eb32756e1ae56cd1b7ce4826f63e09723be8b092224fb",
+  "images": [
+    {
+      "file": "surah-001.png",
+      "surah": 1,
+      "page": 1,
+      "crop": [
+        0,
+        24,
+        762,
+        90
+      ],
+      "alphaSha256": "b0c7fdbaeb065a374b0f85bb4b2ca19bdfef91801e97e955bfe778889a79ef4c"
+    },
+    {
+      "file": "surah-002.png",
+      "surah": 2,
+      "page": 2,
+      "crop": [
+        0,
+        24,
+        762,
+        91
+      ],
+      "alphaSha256": "89a2330218920f600a4fbd03886138048c76556b64bdf8bcd769834d542bf2a8"
+    },
+    {
+      "file": "surah-003.png",
+      "surah": 3,
+      "page": 50,
+      "crop": [
+        0,
+        24,
+        1180,
+        124
+      ],
+      "alphaSha256": "3148b3c095b9f57dd629fee5b26c953fec978c6dc778b02b1b87b6711365f543"
+    },
+    {
+      "file": "surah-004.png",
+      "surah": 4,
+      "page": 77,
+      "crop": [
+        0,
+        24,
+        1175,
+        113
+      ],
+      "alphaSha256": "74c091cb123d8ce1278789a2ca02674e66b45ab6b01da191b8dff9ac19aa11f1"
+    },
+    {
+      "file": "surah-005.png",
+      "surah": 5,
+      "page": 106,
+      "crop": [
+        0,
+        656,
+        1162,
+        739
+      ],
+      "alphaSha256": "c0ef331db4da8d8e888805576549c30cb29d93023360df7fc1772cfe4ee18d5f"
+    },
+    {
+      "file": "surah-006.png",
+      "surah": 6,
+      "page": 128,
+      "crop": [
+        0,
+        24,
+        1165,
+        119
+      ],
+      "alphaSha256": "aa6f509510893db649d4ebf286adbd62967372b2f9a773a9c98a621ece1e65ea"
+    },
+    {
+      "file": "surah-007.png",
+      "surah": 7,
+      "page": 151,
+      "crop": [
+        0,
+        24,
+        1167,
+        116
+      ],
+      "alphaSha256": "2232da08228887fb2697411e1c2284504553de232d9b4c1dda6ee5825434184c"
+    },
+    {
+      "file": "surah-008.png",
+      "surah": 8,
+      "page": 177,
+      "crop": [
+        0,
+        24,
+        1167,
+        121
+      ],
+      "alphaSha256": "879b65d808195ef3cb7eadc0c42575b62614088ca9c75c723ef21df9dd8e730f"
+    },
+    {
+      "file": "surah-009.png",
+      "surah": 9,
+      "page": 187,
+      "crop": [
+        0,
+        24,
+        1161,
+        110
+      ],
+      "alphaSha256": "788767915a2737e98c6f481aef02c83b5744db51d049f0aec523e88882390b86"
+    },
+    {
+      "file": "surah-010.png",
+      "surah": 10,
+      "page": 208,
+      "crop": [
+        0,
+        24,
+        1164,
+        108
+      ],
+      "alphaSha256": "db5072722d3782d7844de6716b31a192801d0be68f2c03b0e0a10a1471c91fdb"
+    },
+    {
+      "file": "surah-011.png",
+      "surah": 11,
+      "page": 221,
+      "crop": [
+        0,
+        785,
+        1170,
+        873
+      ],
+      "alphaSha256": "48dcd0ecc95b484138424c1f1126f9ca5dd6221ea9ae621be90e51848bd1ca64"
+    },
+    {
+      "file": "surah-012.png",
+      "surah": 12,
+      "page": 235,
+      "crop": [
+        0,
+        986,
+        1166,
+        1069
+      ],
+      "alphaSha256": "e2f53ac74f0f61631cc3c6bba9494c5b09f545182c1f1cb171f783b1810a2ad5"
+    },
+    {
+      "file": "surah-013.png",
+      "surah": 13,
+      "page": 249,
+      "crop": [
+        0,
+        24,
+        1170,
+        112
+      ],
+      "alphaSha256": "c2cb854ec20cdb6c09bfd8abd21f8e0c68be3454d4406d83219d0ebd4d73543d"
+    },
+    {
+      "file": "surah-014.png",
+      "surah": 14,
+      "page": 255,
+      "crop": [
+        0,
+        253,
+        1146,
+        341
+      ],
+      "alphaSha256": "fcd937523d48ae84d136f8e3df202fa04aefd309717c6931eff6e81cadede3ce"
+    },
+    {
+      "file": "surah-015.png",
+      "surah": 15,
+      "page": 262,
+      "crop": [
+        0,
+        24,
+        1156,
+        109
+      ],
+      "alphaSha256": "8339d12b8d9cfe5efab1b4d6101bdbf4669f35e7b842eeab69d3a9c4e7dd192e"
+    },
+    {
+      "file": "surah-016.png",
+      "surah": 16,
+      "page": 267,
+      "crop": [
+        0,
+        761,
+        1152,
+        856
+      ],
+      "alphaSha256": "62fd521513970264e3da91b60cf8336a4a70ef3669bc4ebd2cca5a35fdbe3eb7"
+    },
+    {
+      "file": "surah-017.png",
+      "surah": 17,
+      "page": 282,
+      "crop": [
+        0,
+        24,
+        1146,
+        117
+      ],
+      "alphaSha256": "880d22c6d6e4fddb768395b7afbd5e9dec7f4bc8a02d3d373ae9fe4d70a2f9e7"
+    },
+    {
+      "file": "surah-018.png",
+      "surah": 18,
+      "page": 293,
+      "crop": [
+        0,
+        1159,
+        1156,
+        1247
+      ],
+      "alphaSha256": "41652d7e3982fa54f8e43811174e6975fb5d6a1b8140bf8fa07ff53241e8fa4a"
+    },
+    {
+      "file": "surah-019.png",
+      "surah": 19,
+      "page": 305,
+      "crop": [
+        0,
+        24,
+        1156,
+        111
+      ],
+      "alphaSha256": "ef133ea673f03e10956a9962a59776c272c4351c81075b523e00e50befc24ce3"
+    },
+    {
+      "file": "surah-020.png",
+      "surah": 20,
+      "page": 312,
+      "crop": [
+        0,
+        504,
+        1161,
+        590
+      ],
+      "alphaSha256": "c29572f8a5e43a1b8b4781b543ff98efd84881dbdacbaeabc096676c7bf27f18"
+    },
+    {
+      "file": "surah-021.png",
+      "surah": 21,
+      "page": 322,
+      "crop": [
+        0,
+        24,
+        1154,
+        123
+      ],
+      "alphaSha256": "16a79d5a65c6251e125c89407ca095235d7994d9c6357bbc51576fd76dd34f8f"
+    },
+    {
+      "file": "surah-022.png",
+      "surah": 22,
+      "page": 332,
+      "crop": [
+        0,
+        24,
+        1163,
+        112
+      ],
+      "alphaSha256": "4e1729819807f2b965025f86e5be948cda1024626ce9b9a451042d2993d7bf8e"
+    },
+    {
+      "file": "surah-023.png",
+      "surah": 23,
+      "page": 342,
+      "crop": [
+        0,
+        24,
+        1169,
+        107
+      ],
+      "alphaSha256": "e069d29ac64a1f40ae7a08442b2b43c7f27ef00eb72179776b97c5f5e3276576"
+    },
+    {
+      "file": "surah-024.png",
+      "surah": 24,
+      "page": 350,
+      "crop": [
+        0,
+        24,
+        1168,
+        109
+      ],
+      "alphaSha256": "a30bc44fac428ae11169c1e60b3aa6044967c2b3aa79fab49f2847ae11ea8153"
+    },
+    {
+      "file": "surah-025.png",
+      "surah": 25,
+      "page": 359,
+      "crop": [
+        0,
+        1268,
+        1169,
+        1353
+      ],
+      "alphaSha256": "8235e1016e06972fd2b2c554b4ffe583dbc1c23a840984210369c51a040ea296"
+    },
+    {
+      "file": "surah-026.png",
+      "surah": 26,
+      "page": 367,
+      "crop": [
+        0,
+        24,
+        1170,
+        109
+      ],
+      "alphaSha256": "50c909cfe9c80bdeb2efd9ff6ed2ca19c56370a6561bcda524558509a96aa712"
+    },
+    {
+      "file": "surah-027.png",
+      "surah": 27,
+      "page": 377,
+      "crop": [
+        0,
+        24,
+        1175,
+        111
+      ],
+      "alphaSha256": "b2f406ad20f1a9b4415482c020c26f150ca0f4fd249d3d5b7f81c9876a462885"
+    },
+    {
+      "file": "surah-028.png",
+      "surah": 28,
+      "page": 385,
+      "crop": [
+        0,
+        884,
+        1160,
+        971
+      ],
+      "alphaSha256": "61efa6e3c53d074e7e3dd19efb1772a49faee2aee2406386b5411eb7a50d560f"
+    },
+    {
+      "file": "surah-029.png",
+      "surah": 29,
+      "page": 396,
+      "crop": [
+        0,
+        895,
+        1170,
+        979
+      ],
+      "alphaSha256": "6e777661e204765990136142505a82d95d8353dc701297f9bc50d64aa0df560c"
+    },
+    {
+      "file": "surah-030.png",
+      "surah": 30,
+      "page": 404,
+      "crop": [
+        0,
+        1129,
+        1162,
+        1216
+      ],
+      "alphaSha256": "dbc457e0c7e79acef154dee50eedee014e305982fc62dd78e1269796382c90b0"
+    },
+    {
+      "file": "surah-031.png",
+      "surah": 31,
+      "page": 411,
+      "crop": [
+        0,
+        24,
+        1158,
+        119
+      ],
+      "alphaSha256": "fc7c5dc8e8ec889c4ed93843fe98c11fcd74a77b7c6ea45f7d372c9fbfa3b3c0"
+    },
+    {
+      "file": "surah-032.png",
+      "surah": 32,
+      "page": 415,
+      "crop": [
+        0,
+        24,
+        1165,
+        108
+      ],
+      "alphaSha256": "46bde46bc748e7e5e1c58cb83d717b2f40e76df6269e1b903d81c9f1e5a65a68"
+    },
+    {
+      "file": "surah-033.png",
+      "surah": 33,
+      "page": 418,
+      "crop": [
+        0,
+        24,
+        1164,
+        124
+      ],
+      "alphaSha256": "9ea9dce21984da866df09d6433a1fe2b26cb61f56538affb1534d8b80e081bb3"
+    },
+    {
+      "file": "surah-034.png",
+      "surah": 34,
+      "page": 428,
+      "crop": [
+        0,
+        24,
+        1155,
+        113
+      ],
+      "alphaSha256": "6ce4fe8b8e781589143f95562388eb349ad998a87a800f8bf28d61a4df153252"
+    },
+    {
+      "file": "surah-035.png",
+      "surah": 35,
+      "page": 434,
+      "crop": [
+        0,
+        916,
+        1156,
+        1002
+      ],
+      "alphaSha256": "90f508e2de1293d8a557a529c5597a6191b74a8f7054a740278aa2411e21034c"
+    },
+    {
+      "file": "surah-036.png",
+      "surah": 36,
+      "page": 440,
+      "crop": [
+        0,
+        387,
+        1147,
+        470
+      ],
+      "alphaSha256": "e26b932fe19a4ce5af15d3313070266dbfa5bc09f12f42bd8179133934ff7016"
+    },
+    {
+      "file": "surah-037.png",
+      "surah": 37,
+      "page": 446,
+      "crop": [
+        0,
+        24,
+        1172,
+        108
+      ],
+      "alphaSha256": "a866216ad07ee6eb334a545bdcd678e7186841968163be0ed2cf79d575c00c14"
+    },
+    {
+      "file": "surah-038.png",
+      "surah": 38,
+      "page": 453,
+      "crop": [
+        0,
+        24,
+        1170,
+        110
+      ],
+      "alphaSha256": "d2f4b1df5e4ab7771bf5e8f0480e7582164bd5c6d1ac89bd1f46ba5dc06f31fc"
+    },
+    {
+      "file": "surah-039.png",
+      "surah": 39,
+      "page": 458,
+      "crop": [
+        0,
+        400,
+        1170,
+        486
+      ],
+      "alphaSha256": "87a114868cdd87c3ae55f0186c8e56ffe5db479dd2f9f8dc8a8ad3360d83717c"
+    },
+    {
+      "file": "surah-040.png",
+      "surah": 40,
+      "page": 467,
+      "crop": [
+        0,
+        273,
+        1164,
+        357
+      ],
+      "alphaSha256": "20f4b07e5db3e3524e915e66b90ba7442972750c5e334fb05f4d4946a2045f1d"
+    },
+    {
+      "file": "surah-041.png",
+      "surah": 41,
+      "page": 477,
+      "crop": [
+        0,
+        24,
+        1163,
+        113
+      ],
+      "alphaSha256": "a27652f561b263d9d68e322660cffa69d0be0a082e77c7c0ca778c8eef8273ca"
+    },
+    {
+      "file": "surah-042.png",
+      "surah": 42,
+      "page": 483,
+      "crop": [
+        0,
+        24,
+        1156,
+        108
+      ],
+      "alphaSha256": "1979664729c6abab86da8f1abf18cc47e966b4afebd262523be8b1ace50e8068"
+    },
+    {
+      "file": "surah-043.png",
+      "surah": 43,
+      "page": 489,
+      "crop": [
+        0,
+        530,
+        1156,
+        617
+      ],
+      "alphaSha256": "3900d0e85e48feb137e233adc1e0d3458a44fc6fa97958a4f30e105bedafc2ac"
+    },
+    {
+      "file": "surah-044.png",
+      "surah": 44,
+      "page": 496,
+      "crop": [
+        0,
+        24,
+        1163,
+        112
+      ],
+      "alphaSha256": "13b787c3af5bcc36f9e77849155089e75f032dc43485880e0780d302b6d76f19"
+    },
+    {
+      "file": "surah-045.png",
+      "surah": 45,
+      "page": 499,
+      "crop": [
+        0,
+        24,
+        1178,
+        108
+      ],
+      "alphaSha256": "da8694b5ae43991b2d22fd0d1535583c4091cd3f36d5f686904e86996d86bebc"
+    },
+    {
+      "file": "surah-046.png",
+      "surah": 46,
+      "page": 502,
+      "crop": [
+        0,
+        734,
+        1163,
+        823
+      ],
+      "alphaSha256": "561972085f0f39384e76baba76896b3a6cf1aaa9eb7e63e0e456a408544ab07d"
+    },
+    {
+      "file": "surah-047.png",
+      "surah": 47,
+      "page": 507,
+      "crop": [
+        0,
+        24,
+        1174,
+        113
+      ],
+      "alphaSha256": "d83b10f4c2d608d600191648b4e704f980123fe8d7010ddda66cd9db0fbda2f7"
+    },
+    {
+      "file": "surah-048.png",
+      "surah": 48,
+      "page": 511,
+      "crop": [
+        0,
+        24,
+        1156,
+        117
+      ],
+      "alphaSha256": "a588cffe92df968fa0b7121d5651832eee6b41373c828ff76b36ffedf0d251fb"
+    },
+    {
+      "file": "surah-049.png",
+      "surah": 49,
+      "page": 515,
+      "crop": [
+        0,
+        771,
+        1155,
+        858
+      ],
+      "alphaSha256": "ff390255c0fedf905bce0ee0657d23d79b9f361205b5e815453f8f50038479c1"
+    },
+    {
+      "file": "surah-050.png",
+      "surah": 50,
+      "page": 518,
+      "crop": [
+        0,
+        24,
+        1172,
+        107
+      ],
+      "alphaSha256": "41a8cb2cc0869a33bde1d8f709652a0335837b0a748ed649891170a441a347dc"
+    },
+    {
+      "file": "surah-051.png",
+      "surah": 51,
+      "page": 520,
+      "crop": [
+        0,
+        1399,
+        1160,
+        1491
+      ],
+      "alphaSha256": "7065b6f91ee60b369597a3a582fc719730de633d8312d6de57ee0c0995e19312"
+    },
+    {
+      "file": "surah-052.png",
+      "surah": 52,
+      "page": 523,
+      "crop": [
+        0,
+        889,
+        1160,
+        973
+      ],
+      "alphaSha256": "ea1e325af2de82b96cc07574a574ac0841522ce9bd001e01ae1bb0e1fa6f76ee"
+    },
+    {
+      "file": "surah-053.png",
+      "surah": 53,
+      "page": 526,
+      "crop": [
+        0,
+        24,
+        1174,
+        108
+      ],
+      "alphaSha256": "f431edc767bf684b95e5306095f0f77cdb80c30580abf75608989e049b15ad23"
+    },
+    {
+      "file": "surah-054.png",
+      "surah": 54,
+      "page": 528,
+      "crop": [
+        0,
+        1086,
+        1164,
+        1169
+      ],
+      "alphaSha256": "ab07a1f601be01a775a6a3f80ef2050f5e53b766248491727224aec8f35674a3"
+    },
+    {
+      "file": "surah-055.png",
+      "surah": 55,
+      "page": 531,
+      "crop": [
+        0,
+        533,
+        1157,
+        617
+      ],
+      "alphaSha256": "b8ee690f05dadfc9a2e2a1d53c928e5e85b6d166209be9fa5b32a0c894e9c910"
+    },
+    {
+      "file": "surah-056.png",
+      "surah": 56,
+      "page": 534,
+      "crop": [
+        0,
+        744,
+        1170,
+        828
+      ],
+      "alphaSha256": "ac419ee8018c8aa436cd16f680dc175c7240b47cc8df4273d8c2f6793a18ae33"
+    },
+    {
+      "file": "surah-057.png",
+      "surah": 57,
+      "page": 537,
+      "crop": [
+        0,
+        1257,
+        1157,
+        1343
+      ],
+      "alphaSha256": "cb7fa753293a72d692a9f2b0aebca9cac4b11660493d81654f0639868ef1229c"
+    },
+    {
+      "file": "surah-058.png",
+      "surah": 58,
+      "page": 542,
+      "crop": [
+        0,
+        24,
+        1171,
+        115
+      ],
+      "alphaSha256": "ccf376130787af1963f2cbdc425d178d3a995f8ad7d9bed59c4a78f664b1106d"
+    },
+    {
+      "file": "surah-059.png",
+      "surah": 59,
+      "page": 545,
+      "crop": [
+        0,
+        759,
+        1158,
+        842
+      ],
+      "alphaSha256": "b73c4c9e6e5e28aac5833f843cb3b368f763cbec6a7b9c81debc336b7b539583"
+    },
+    {
+      "file": "surah-060.png",
+      "surah": 60,
+      "page": 549,
+      "crop": [
+        0,
+        24,
+        1176,
+        109
+      ],
+      "alphaSha256": "d6243b19451b01388feaeae88655a931bf8adab5bb230da6e0f12636d11e380e"
+    },
+    {
+      "file": "surah-061.png",
+      "surah": 61,
+      "page": 551,
+      "crop": [
+        0,
+        777,
+        1171,
+        862
+      ],
+      "alphaSha256": "6b1b8e8eeeaa30729c746cf2312adc911a9d7893c8f9cc1f94a6f0c15ab4bd0e"
+    },
+    {
+      "file": "surah-062.png",
+      "surah": 62,
+      "page": 553,
+      "crop": [
+        0,
+        24,
+        1168,
+        107
+      ],
+      "alphaSha256": "3d4a3dbeab2ecd71a0e8f116b9fc949b946f26efc9e95c9013ddcbb76a9d51ce"
+    },
+    {
+      "file": "surah-063.png",
+      "surah": 63,
+      "page": 554,
+      "crop": [
+        0,
+        760,
+        1162,
+        846
+      ],
+      "alphaSha256": "0e0592f3c936108e0c44086447402d5fbbb5b339d378bb60a26d15a15699e26e"
+    },
+    {
+      "file": "surah-064.png",
+      "surah": 64,
+      "page": 556,
+      "crop": [
+        0,
+        24,
+        1168,
+        110
+      ],
+      "alphaSha256": "ad2550ab39d75155cf51f5909f09690c1f6f8fd371903b81a5316906a8bf6e9d"
+    },
+    {
+      "file": "surah-065.png",
+      "surah": 65,
+      "page": 558,
+      "crop": [
+        0,
+        24,
+        1166,
+        112
+      ],
+      "alphaSha256": "a43039f66a2292639d1abac7c36976dd18d30ce82dd915b6e6ed03f2c2254e31"
+    },
+    {
+      "file": "surah-066.png",
+      "surah": 66,
+      "page": 560,
+      "crop": [
+        0,
+        24,
+        1170,
+        111
+      ],
+      "alphaSha256": "89a43f8029c5f1d619f4485f2a5ff287e890b14d6fc2766634e4c0faf6577567"
+    },
+    {
+      "file": "surah-067.png",
+      "surah": 67,
+      "page": 562,
+      "crop": [
+        0,
+        24,
+        1166,
+        117
+      ],
+      "alphaSha256": "0d728ce3eb43545d2a526d8f6b91f6f55cdd793df87f26051eff7d52938aadea"
+    },
+    {
+      "file": "surah-068.png",
+      "surah": 68,
+      "page": 564,
+      "crop": [
+        0,
+        662,
+        1160,
+        756
+      ],
+      "alphaSha256": "8da81621773206e0875827eb817ac73fed9ee0c6327602cc9985d7a078613ad1"
+    },
+    {
+      "file": "surah-069.png",
+      "surah": 69,
+      "page": 566,
+      "crop": [
+        0,
+        1127,
+        1170,
+        1211
+      ],
+      "alphaSha256": "db56852d54afc0278a80da5906722888cda61ed8d69f946256966876dcdd339a"
+    },
+    {
+      "file": "surah-070.png",
+      "surah": 70,
+      "page": 568,
+      "crop": [
+        0,
+        1012,
+        1171,
+        1096
+      ],
+      "alphaSha256": "a89cb2c1d3e46267fb85dd63caa5d78d7238126941c3c3869b3a1d181169d21e"
+    },
+    {
+      "file": "surah-071.png",
+      "surah": 71,
+      "page": 570,
+      "crop": [
+        0,
+        499,
+        1157,
+        584
+      ],
+      "alphaSha256": "b5986303b3d09c4b080aa7e81455819fb3fff42a67b9179d39947d3ceb7fb41f"
+    },
+    {
+      "file": "surah-072.png",
+      "surah": 72,
+      "page": 572,
+      "crop": [
+        0,
+        24,
+        1161,
+        117
+      ],
+      "alphaSha256": "577634fdea200c831ec24a8b33857abac3a5c516094391eed8844dba189a4b67"
+    },
+    {
+      "file": "surah-073.png",
+      "surah": 73,
+      "page": 574,
+      "crop": [
+        0,
+        24,
+        1153,
+        119
+      ],
+      "alphaSha256": "8c2ab9bf0eef2108ba26e781d8a1d2516a9b5aac182a4cd55e1d02c4e08cdf3f"
+    },
+    {
+      "file": "surah-074.png",
+      "surah": 74,
+      "page": 575,
+      "crop": [
+        0,
+        878,
+        1157,
+        963
+      ],
+      "alphaSha256": "cb61aae405a2a042fb6131bc8d5e1c780f607f5cdee3dba25b38e51a7f36d3c3"
+    },
+    {
+      "file": "surah-075.png",
+      "surah": 75,
+      "page": 577,
+      "crop": [
+        0,
+        631,
+        1173,
+        717
+      ],
+      "alphaSha256": "9e32e64df322c526acf90e82e8b8e3e7fc750912e36640f53955fc193d0568a5"
+    },
+    {
+      "file": "surah-076.png",
+      "surah": 76,
+      "page": 578,
+      "crop": [
+        0,
+        1106,
+        1167,
+        1195
+      ],
+      "alphaSha256": "68b051943872be9224028e0de56494379638e8b6a4fd253ef64b152f94b93f6f"
+    },
+    {
+      "file": "surah-077.png",
+      "surah": 77,
+      "page": 580,
+      "crop": [
+        0,
+        764,
+        1161,
+        853
+      ],
+      "alphaSha256": "9399d89271803cc3892c7970b31d190678ebf0b6a7f7bb0cf234c1a86fa47c05"
+    },
+    {
+      "file": "surah-078.png",
+      "surah": 78,
+      "page": 582,
+      "crop": [
+        0,
+        24,
+        1159,
+        113
+      ],
+      "alphaSha256": "e151a391436f96e66b133494a2d82a46e910d7675a4d4ff6f4d6242b8302695f"
+    },
+    {
+      "file": "surah-079.png",
+      "surah": 79,
+      "page": 583,
+      "crop": [
+        0,
+        889,
+        1168,
+        973
+      ],
+      "alphaSha256": "31e06f57746b1ec33ad685dd8263897ffebcecf435023a58b198751d236dd84a"
+    },
+    {
+      "file": "surah-080.png",
+      "surah": 80,
+      "page": 585,
+      "crop": [
+        0,
+        24,
+        1173,
+        107
+      ],
+      "alphaSha256": "a8fc5a8e9a8decd5345a098a0229e10795b94cecca0b0d2675b5fe792f7c2649"
+    },
+    {
+      "file": "surah-081.png",
+      "surah": 81,
+      "page": 586,
+      "crop": [
+        0,
+        146,
+        1169,
+        241
+      ],
+      "alphaSha256": "9f6afeaf21a67f19ec147bfa97a86b930f0fa06adaf5b35c9c95dc2aeb8d6efe"
+    },
+    {
+      "file": "surah-082.png",
+      "surah": 82,
+      "page": 587,
+      "crop": [
+        0,
+        24,
+        1158,
+        112
+      ],
+      "alphaSha256": "4d1045900ecf0dba998c9cd1ad837fc6231823e59682bd5ad00bb6c8a8ed9b38"
+    },
+    {
+      "file": "surah-083.png",
+      "surah": 83,
+      "page": 587,
+      "crop": [
+        0,
+        1350,
+        1158,
+        1434
+      ],
+      "alphaSha256": "6baf1e9e02a631820200e9bb5222cde7b6a2f8cf0c5d538842572b8e5dd179e8"
+    },
+    {
+      "file": "surah-084.png",
+      "surah": 84,
+      "page": 589,
+      "crop": [
+        0,
+        264,
+        1170,
+        347
+      ],
+      "alphaSha256": "c6b5fed30fbe03719eecbe9415b3c6af4277d96314bf4f956172361d8b50179b"
+    },
+    {
+      "file": "surah-085.png",
+      "surah": 85,
+      "page": 590,
+      "crop": [
+        0,
+        160,
+        1176,
+        244
+      ],
+      "alphaSha256": "473f30b6be2d72873f4dec30478806a81031627d2928d120a61a845ebb8602c8"
+    },
+    {
+      "file": "surah-086.png",
+      "surah": 86,
+      "page": 591,
+      "crop": [
+        0,
+        24,
+        1171,
+        110
+      ],
+      "alphaSha256": "e4806731c8012305e54d8416bad897009d0ae64c8bbff860222626aa335ea08a"
+    },
+    {
+      "file": "surah-087.png",
+      "surah": 87,
+      "page": 591,
+      "crop": [
+        0,
+        1124,
+        1171,
+        1218
+      ],
+      "alphaSha256": "4a5bcf63d921b35a8ab67050dbdda1aa8ff35bd8fa61b2dc72d9f86105a4ab9e"
+    },
+    {
+      "file": "surah-088.png",
+      "surah": 88,
+      "page": 592,
+      "crop": [
+        0,
+        523,
+        1172,
+        607
+      ],
+      "alphaSha256": "fb1558039e4e197c0fa11bb799f15c32f1998a02732575b895cea694c327a88a"
+    },
+    {
+      "file": "surah-089.png",
+      "surah": 89,
+      "page": 593,
+      "crop": [
+        0,
+        247,
+        1169,
+        331
+      ],
+      "alphaSha256": "3d3d4ec6b1ad8ac0c865501e29496e618ae01459a8f4d01a5f83a50b79ba18fc"
+    },
+    {
+      "file": "surah-090.png",
+      "surah": 90,
+      "page": 594,
+      "crop": [
+        0,
+        620,
+        1158,
+        712
+      ],
+      "alphaSha256": "b44a16eb6434e0bed50c0474b4f519c323f6a0b87ed06adac1efbb56488d0f1c"
+    },
+    {
+      "file": "surah-091.png",
+      "surah": 91,
+      "page": 595,
+      "crop": [
+        0,
+        146,
+        1168,
+        230
+      ],
+      "alphaSha256": "aef094cbbaf8ec02e40a2634452ed62cd2a0beb5ed1b308ec55ee6112919247a"
+    },
+    {
+      "file": "bismillah.png",
+      "surah": null,
+      "page": 595,
+      "crop": [
+        0,
+        256,
+        1168,
+        344
+      ],
+      "alphaSha256": "6bf9a2f132139bafb617b604b142609fc0cb4b7ee89d6a48f72ed86c34ca3be4"
+    },
+    {
+      "file": "surah-092.png",
+      "surah": 92,
+      "page": 595,
+      "crop": [
+        0,
+        1204,
+        1168,
+        1308
+      ],
+      "alphaSha256": "608c700fd7fd61926ffd23650429d4f83b9a93755a96f7c5498d50f4a9a7e0ed"
+    },
+    {
+      "file": "surah-093.png",
+      "surah": 93,
+      "page": 596,
+      "crop": [
+        0,
+        625,
+        1165,
+        713
+      ],
+      "alphaSha256": "9e131556223cc8db6bd161b6f86959718a98274d0c19bd4858d335b2a7aede06"
+    },
+    {
+      "file": "surah-094.png",
+      "surah": 94,
+      "page": 596,
+      "crop": [
+        0,
+        1458,
+        1165,
+        1542
+      ],
+      "alphaSha256": "8d37fa3bbc328bba512a18a341ce8e0a6320b274f955bf4b34975fd65f364d40"
+    },
+    {
+      "file": "surah-095.png",
+      "surah": 95,
+      "page": 597,
+      "crop": [
+        0,
+        268,
+        1165,
+        355
+      ],
+      "alphaSha256": "587adb53473e9c6f636850d733cae7ef0f70b3ad3ea2f97241ecd6be4bd0ec27"
+    },
+    {
+      "file": "surah-096.png",
+      "surah": 96,
+      "page": 597,
+      "crop": [
+        0,
+        980,
+        1165,
+        1073
+      ],
+      "alphaSha256": "163031c1882a906a463e4be9ea663ce5c2b7f1ef5aff966aa1c56992597f8bd7"
+    },
+    {
+      "file": "surah-097.png",
+      "surah": 97,
+      "page": 598,
+      "crop": [
+        0,
+        395,
+        1165,
+        480
+      ],
+      "alphaSha256": "aa742047e9f3cd15685b4e0683d777b7157873c02c96f7b4a5a9d1c54db1f584"
+    },
+    {
+      "file": "surah-098.png",
+      "surah": 98,
+      "page": 598,
+      "crop": [
+        0,
+        1000,
+        1165,
+        1092
+      ],
+      "alphaSha256": "f9f3763c8854d00dd44c294175443b591c1df4b681996286158b92b4fdf67cdc"
+    },
+    {
+      "file": "surah-099.png",
+      "surah": 99,
+      "page": 599,
+      "crop": [
+        0,
+        651,
+        1166,
+        749
+      ],
+      "alphaSha256": "3b3a56d8bec7c8ea8675ec7a9b5ed648431373e540cebf5a51ec0aacdb786f56"
+    },
+    {
+      "file": "surah-100.png",
+      "surah": 100,
+      "page": 599,
+      "crop": [
+        0,
+        1355,
+        1166,
+        1438
+      ],
+      "alphaSha256": "b28c5bce933a99312744769f87a9293d2eede22ef3aadc336f8c0d87e3a06fdc"
+    },
+    {
+      "file": "surah-101.png",
+      "surah": 101,
+      "page": 600,
+      "crop": [
+        0,
+        385,
+        1173,
+        468
+      ],
+      "alphaSha256": "74b2ed531164c602222cae64e46548f79f2de00b936f53cc36b75d6e7628da51"
+    },
+    {
+      "file": "surah-102.png",
+      "surah": 102,
+      "page": 600,
+      "crop": [
+        0,
+        1220,
+        1173,
+        1304
+      ],
+      "alphaSha256": "26badd2361148645168a1eb8f063e3114f043b470f941a8f9cd774f23d0574e9"
+    },
+    {
+      "file": "surah-103.png",
+      "surah": 103,
+      "page": 601,
+      "crop": [
+        0,
+        24,
+        1158,
+        108
+      ],
+      "alphaSha256": "873dc7949b325033fc4d9439409970eb6671a235fdfab894bcbf5ee5031350d0"
+    },
+    {
+      "file": "surah-104.png",
+      "surah": 104,
+      "page": 601,
+      "crop": [
+        0,
+        498,
+        1158,
+        582
+      ],
+      "alphaSha256": "17481cb4105fe21cb1e78e1da462926b943cec146085336a040a3821a7ff0c1b"
+    },
+    {
+      "file": "surah-105.png",
+      "surah": 105,
+      "page": 601,
+      "crop": [
+        0,
+        1240,
+        1158,
+        1324
+      ],
+      "alphaSha256": "4d0cd11347deefcf03df2505423182f5549c425f20e76ab2082b51a61fd26821"
+    },
+    {
+      "file": "surah-106.png",
+      "surah": 106,
+      "page": 602,
+      "crop": [
+        0,
+        24,
+        1156,
+        110
+      ],
+      "alphaSha256": "c999e9d92b8fc1d613ce5400316c7e0ae4b02abcbae0ca58378d2a6418c49f91"
+    },
+    {
+      "file": "surah-107.png",
+      "surah": 107,
+      "page": 602,
+      "crop": [
+        0,
+        601,
+        1156,
+        688
+      ],
+      "alphaSha256": "5fca61447823b51763a57a82011f892b8c965403db226016232ee7516ab9a024"
+    },
+    {
+      "file": "surah-108.png",
+      "surah": 108,
+      "page": 602,
+      "crop": [
+        0,
+        1335,
+        1156,
+        1424
+      ],
+      "alphaSha256": "9057ee9bc8297df8656f571015ed402efdf6c461efce57b4fd1ee24946f45517"
+    },
+    {
+      "file": "surah-109.png",
+      "surah": 109,
+      "page": 603,
+      "crop": [
+        0,
+        24,
+        1160,
+        115
+      ],
+      "alphaSha256": "855d41ae8bf34f95a0fc80b434e4d0d7e5d3a9bfc8fe05303de3241da4ceacc3"
+    },
+    {
+      "file": "surah-110.png",
+      "surah": 110,
+      "page": 603,
+      "crop": [
+        0,
+        622,
+        1160,
+        709
+      ],
+      "alphaSha256": "ae139fcbeb11ce3ad796c6550c85431f72cb35683c726894593a04538cf0455d"
+    },
+    {
+      "file": "surah-111.png",
+      "surah": 111,
+      "page": 603,
+      "crop": [
+        0,
+        1221,
+        1160,
+        1306
+      ],
+      "alphaSha256": "4de9fb9a41c25a629c481c824be24eb40961c95311681697745d0046636ed959"
+    },
+    {
+      "file": "surah-112.png",
+      "surah": 112,
+      "page": 604,
+      "crop": [
+        0,
+        24,
+        1143,
+        122
+      ],
+      "alphaSha256": "868ffc96277e2dd1ed253b3ca3070d94b9f41464f06c5de60c43f50fd052bd8d"
+    },
+    {
+      "file": "surah-113.png",
+      "surah": 113,
+      "page": 604,
+      "crop": [
+        0,
+        500,
+        1143,
+        597
+      ],
+      "alphaSha256": "11a84c4e409ee56780cb81d617083c3f7de2d79582bdfb55969657b70a681d1b"
+    },
+    {
+      "file": "surah-114.png",
+      "surah": 114,
+      "page": 604,
+      "crop": [
+        0,
+        1084,
+        1143,
+        1167
+      ],
+      "alphaSha256": "d988506bab79f47ad9b4cf47c4ab0ba02ebc5ebf2718040b3336f679b883ee75"
+    }
+  ]
+}

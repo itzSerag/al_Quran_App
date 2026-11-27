@@ -33,17 +33,20 @@ def verify():
             following = data['pages'][actual['page']]
             assert (actual['surah'], actual['ayah']) < (following['surah'], following['ayah'])
     suras = source.find('suras').findall('sura')
+    names = json.loads((ROOT / 'data/reference/surah-names-quran-com.json').read_text(encoding='utf-8'))['chapters']
     assert len(data['surahs']) == len(suras) == 114
-    for actual, expected in zip(data['surahs'], suras):
+    assert len(names) == 114
+    for actual, expected, reviewed in zip(data['surahs'], suras, names):
         assert actual['id'] == int(expected.get('index'))
-        assert actual['nameAr'] == expected.get('name')
+        assert actual['id'] == reviewed['id']
+        assert actual['nameAr'] == reviewed['name_arabic'], f'Surah name mismatch: {actual}'
         assert actual['ayahCount'] == int(expected.get('ayas'))
         boundary = data['pages'][actual['page'] - 1]
         assert (boundary['surah'], boundary['ayah']) <= (actual['id'], 1)
         if actual['page'] < 604:
             following = data['pages'][actual['page']]
             assert (actual['id'], 1) < (following['surah'], following['ayah'])
-    print('Verified 604 page boundaries, 30 juz starts, 114 surah names/counts/start pages against Tanzil metadata.')
+    print('Verified 604 page boundaries, 30 juz starts, 114 surah counts/start pages against Tanzil; names against the frozen reviewed reference.')
 
 if __name__ == '__main__':
     verify()

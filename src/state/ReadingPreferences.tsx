@@ -12,5 +12,14 @@ export function useReadingPreferences() {
   const store = useContext(Context);
   if (!store) throw new Error('ReadingPreferencesProvider is required');
   const snapshot = useSyncExternalStore(store.subscribe, store.getSnapshot, store.getSnapshot);
-  return { ...snapshot, store, canSave: snapshot.error !== 'load' };
+  return { ...snapshot, store, canSave: snapshot.error !== 'load' && snapshot.error !== 'unavailable' };
+}
+
+// Reading progress changes frequently. Theme-only consumers should not redraw
+// page artwork whenever a page/bookmark is saved.
+export function useReadingAppearance() {
+  const store = useContext(Context);
+  if (!store) throw new Error('ReadingPreferencesProvider is required');
+  const appearance = () => store.getSnapshot().preferences.appearance;
+  return useSyncExternalStore(store.subscribe, appearance, appearance);
 }

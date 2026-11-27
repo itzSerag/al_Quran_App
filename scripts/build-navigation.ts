@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { SURAH_NAMES_EN } from '../src/constants/surah-names-en';
+import { SURAH_NAME_SPELLINGS } from '../src/constants/surah-name-spellings';
 
 // Navigation only: no Quran verse text is copied into the UI dataset.
 const root = path.resolve(__dirname, '..');
@@ -9,7 +10,7 @@ const metadata = fs.readFileSync(path.join(root, 'data/raw/tanzil-quran-data.xml
 const names = [...metadata.matchAll(/<sura\s[^>]*?\sname="([^"]+)"/g)].map(match => match[1]);
 if (names.length !== 114) throw new Error('Expected 114 source surah names');
 const surahs = raw.data.surahs.map((s: any, i: number) => ({
-  id: s.number, nameAr: names[i], nameEn: SURAH_NAMES_EN[i],
+  id: s.number, nameAr: SURAH_NAME_SPELLINGS[s.number] ?? names[i], nameEn: SURAH_NAMES_EN[i],
   ayahCount: s.ayahs.length, page: s.ayahs[0].page,
 }));
 const verses = raw.data.surahs.flatMap((s: any) => s.ayahs.map((a: any) => ({

@@ -1,0 +1,3629 @@
+{
+  "source": "https://qul.tarteel.ai/resources/font/238",
+  "files": [
+    {
+      "page": 1,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p1.ttf",
+      "sha256": "b01e2771a5544d01d14b67b62835389c14ba8deeee1996248005e5875b94100b",
+      "bytes": 48824
+    },
+    {
+      "page": 2,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p2.ttf",
+      "sha256": "63566657bbcab8c0eaf891fd7ade891e8244a4ccb1399d2fbfda4f9d292c8305",
+      "bytes": 41980
+    },
+    {
+      "page": 3,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p3.ttf",
+      "sha256": "5515ee6f1a9c5dc8c9de4be3a67455c1859e23713b77c86eb4778f1b5e7f6f59",
+      "bytes": 111868
+    },
+    {
+      "page": 4,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p4.ttf",
+      "sha256": "fc7faa5c903d4a18ef6baac2873f79b188e0e91af4254a5618642d3a262e186e",
+      "bytes": 114780
+    },
+    {
+      "page": 5,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p5.ttf",
+      "sha256": "ca7959f789094da56f48907584de2aef160410baf18d0c1fb134df2dff061539",
+      "bytes": 104012
+    },
+    {
+      "page": 6,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p6.ttf",
+      "sha256": "49260b3eb0b682fb68f44fe8bdb9efa0bb278899c6a858a4c3a6b3fceaef9ab7",
+      "bytes": 115640
+    },
+    {
+      "page": 7,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p7.ttf",
+      "sha256": "c7da44e228b57444b213f04639005a4cc73ec17f94d413a52f86a9811775cec4",
+      "bytes": 118360
+    },
+    {
+      "page": 8,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p8.ttf",
+      "sha256": "75f1e3bd4524b6300b5bc265d78fbb99ca03c2fee62a6ceae26c7c7d983da02b",
+      "bytes": 112332
+    },
+    {
+      "page": 9,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p9.ttf",
+      "sha256": "152a22ee0b750fddb29b7816a82970ea37a949d84e707ab7681cd31edcb9813a",
+      "bytes": 105132
+    },
+    {
+      "page": 10,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p10.ttf",
+      "sha256": "613bcc935c184126c1ae136dcae1f138e350755ce34680bb852b0c27a279c81f",
+      "bytes": 112660
+    },
+    {
+      "page": 11,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p11.ttf",
+      "sha256": "af384584fb7afc1c644a1f742c51af1ce302053944ae70e4b17cefa6631da052",
+      "bytes": 115692
+    },
+    {
+      "page": 12,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p12.ttf",
+      "sha256": "7e17731e7283dd5e69046e6f0efd04c208e81cc172f85eaedd1188acd00471e4",
+      "bytes": 106652
+    },
+    {
+      "page": 13,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p13.ttf",
+      "sha256": "6e40521c294577ce2965f2c7717484ae997358cf711337bf0cdb7ec58d7805a5",
+      "bytes": 110820
+    },
+    {
+      "page": 14,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p14.ttf",
+      "sha256": "1eb8563b7b4391d8e5ae954a3b573ab591b503b74cdbaad27cbe534c3f40a9e3",
+      "bytes": 106156
+    },
+    {
+      "page": 15,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p15.ttf",
+      "sha256": "c0d79847d3b91c7051cb4604524a188486744443ebacb2b633a51388a2eb69f7",
+      "bytes": 106032
+    },
+    {
+      "page": 16,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p16.ttf",
+      "sha256": "e2e9b4b723f70589e0a44106b5bd9da86df0c27e3c3fe604842f89e8b10da31d",
+      "bytes": 104688
+    },
+    {
+      "page": 17,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p17.ttf",
+      "sha256": "973599b569b8bd871cbabeb6a99b535d4ede22a199e76c18de23d222915388ef",
+      "bytes": 108132
+    },
+    {
+      "page": 18,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p18.ttf",
+      "sha256": "7ae346501bcfd9898cb435cc139d0363cc18e06807aa800e9b07a4925eeda6e0",
+      "bytes": 112280
+    },
+    {
+      "page": 19,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p19.ttf",
+      "sha256": "edcbf7568053fd2633bf59447a6713cd664e651896ba54a7f19189b5646cc7e7",
+      "bytes": 118428
+    },
+    {
+      "page": 20,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p20.ttf",
+      "sha256": "d75651e0c61f5cbacbcbeea9506daae23fd4ec05aeb0dbf054563de2e69aac8c",
+      "bytes": 112416
+    },
+    {
+      "page": 21,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p21.ttf",
+      "sha256": "e69282fba42259304ff7754edf48e21756728a4dd86390d857b6614bf645b554",
+      "bytes": 109320
+    },
+    {
+      "page": 22,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p22.ttf",
+      "sha256": "efc0bdcf5efeaa4264a919e0000ad825489e9da12819872f15e219b8f1d942a9",
+      "bytes": 110188
+    },
+    {
+      "page": 23,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p23.ttf",
+      "sha256": "2f4319dca0d65199f9b38998417938ee9ddd35bb4bf1dc913ea264945a0750b0",
+      "bytes": 113584
+    },
+    {
+      "page": 24,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p24.ttf",
+      "sha256": "baff6402a7aa2fe59c7136e077d7cf39f3e7db222249989481abf517fb39e3ad",
+      "bytes": 113116
+    },
+    {
+      "page": 25,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p25.ttf",
+      "sha256": "91e556d4fc4d8236b579fd8ba425c8342c7704c97b43b8cfd46decae4a4257fd",
+      "bytes": 105444
+    },
+    {
+      "page": 26,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p26.ttf",
+      "sha256": "c9a3cf9c20e42dda60c0ea64744d57efef615476a29e894f225557adadc53aba",
+      "bytes": 108796
+    },
+    {
+      "page": 27,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p27.ttf",
+      "sha256": "04d3a17beb58725b1116a38f0a7887882c6fde4e5849b1ac43827e09dd1c5bc5",
+      "bytes": 117444
+    },
+    {
+      "page": 28,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p28.ttf",
+      "sha256": "069e43b6621f0b48c951023b672f4ee47ef1b5715e1a8179e01cae851b519e87",
+      "bytes": 103788
+    },
+    {
+      "page": 29,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p29.ttf",
+      "sha256": "b0f886a37d1f2304c06d72c9c8915f089df4e4b507d18983c75bbc8ffc14e8d2",
+      "bytes": 111084
+    },
+    {
+      "page": 30,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p30.ttf",
+      "sha256": "c39dbc8f5a878565e6274a7199aeb5b12ab16420e5e34b23603c11f1fffafb7b",
+      "bytes": 128248
+    },
+    {
+      "page": 31,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p31.ttf",
+      "sha256": "99b26033bad8ea00e6bfedeef6c36e6dd147242a3ac51894d0510c33dceb2eb5",
+      "bytes": 98756
+    },
+    {
+      "page": 32,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p32.ttf",
+      "sha256": "b43ba6891ee88fc46142d675dd0bbb03dbd266922f9b71e6e58b20b88af0b44c",
+      "bytes": 108372
+    },
+    {
+      "page": 33,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p33.ttf",
+      "sha256": "25e5199ff880059517a19b3709ecc98541f5e92993dbc28abc3537e3d442425b",
+      "bytes": 117800
+    },
+    {
+      "page": 34,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p34.ttf",
+      "sha256": "533f4ee8613ca22fb527d6a8a722008ca84b993ff857b62c342a94f5f0c1b6a5",
+      "bytes": 110140
+    },
+    {
+      "page": 35,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p35.ttf",
+      "sha256": "7aaa1feaa1334d433d8059c93a7cadb2eb0bbdb838743dcdcae36478c13eefc6",
+      "bytes": 119436
+    },
+    {
+      "page": 36,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p36.ttf",
+      "sha256": "d218cf8e6a91be6243754e8090e4e9b9028124f275db27527d5cee52113ea53b",
+      "bytes": 123168
+    },
+    {
+      "page": 37,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p37.ttf",
+      "sha256": "09b8a59d444dcef47152cab2a581b1e20e05fd5e9fb94e9108639bcc22785fe5",
+      "bytes": 121612
+    },
+    {
+      "page": 38,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p38.ttf",
+      "sha256": "1f753b7e21ff077ca6458701002f08ac626d99e9ce67dcee22f8667d1cb9d91b",
+      "bytes": 115020
+    },
+    {
+      "page": 39,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p39.ttf",
+      "sha256": "00feb8541ff5af80e1fb6010807cf929ba4410cf48c37a9afbb4a33729aee9cc",
+      "bytes": 106236
+    },
+    {
+      "page": 40,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p40.ttf",
+      "sha256": "bf6eef20ab754bb6a6f0574a30b6b0288a0715af8535bce9c6afdc34c0d1b2cd",
+      "bytes": 101724
+    },
+    {
+      "page": 41,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p41.ttf",
+      "sha256": "a722c0475f26c71caa5a71b81edffcd09365cae5e8e082a3b377dc4384002b86",
+      "bytes": 99272
+    },
+    {
+      "page": 42,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p42.ttf",
+      "sha256": "b6b999f17161906f59c97eb743035e7f77bda2a9f0cff96e87fe79c370ed9704",
+      "bytes": 117664
+    },
+    {
+      "page": 43,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p43.ttf",
+      "sha256": "67e731513bce430b39f272d9df584ae8a7b36d49735d9b817be7c31c73a6f074",
+      "bytes": 107228
+    },
+    {
+      "page": 44,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p44.ttf",
+      "sha256": "b88e6d1bed62a5e67734d7fb86a9b4bbf4f09168f5517982656900a0162a3cc1",
+      "bytes": 113272
+    },
+    {
+      "page": 45,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p45.ttf",
+      "sha256": "a46134cc0445b403969b7612c43746b0ff2705992fc0080adafc53425f22d94e",
+      "bytes": 110772
+    },
+    {
+      "page": 46,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p46.ttf",
+      "sha256": "f3ad942a4f9b3c0aa3bfd38cdb3430d3b6952b44df45656c3e96c2341047ea35",
+      "bytes": 100568
+    },
+    {
+      "page": 47,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p47.ttf",
+      "sha256": "cc15ee6fe4e0f02e7a0a8c7f75c515200062279a69ff522f535508430d4d2347",
+      "bytes": 114536
+    },
+    {
+      "page": 48,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p48.ttf",
+      "sha256": "1a25dd779a3696cc0965e0757d3fba7920636e1a053b4a9928d26993dd508a23",
+      "bytes": 112704
+    },
+    {
+      "page": 49,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p49.ttf",
+      "sha256": "c987a011866137d6fefdc4f64b30ee591a6dbacb01fc27b9eeb08dc7d4e83009",
+      "bytes": 112748
+    },
+    {
+      "page": 50,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p50.ttf",
+      "sha256": "69b24042355a867b8602fe48ebc3818139445e6217387ff5e9f32fb47f33375c",
+      "bytes": 110016
+    },
+    {
+      "page": 51,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p51.ttf",
+      "sha256": "646a7286a739e2ea536f3a11a25d3c8af2afd64fe9c1677bc0227bcbf57c2f4b",
+      "bytes": 111208
+    },
+    {
+      "page": 52,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p52.ttf",
+      "sha256": "a8c79700415662f24474f455182a54fd3dff498b31f2ecc8de53363287d98781",
+      "bytes": 111040
+    },
+    {
+      "page": 53,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p53.ttf",
+      "sha256": "d5c3c3a0bad695ecb627d3d1a3bbdbc0a210d95531bcfa85e6bf911fba141787",
+      "bytes": 116848
+    },
+    {
+      "page": 54,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p54.ttf",
+      "sha256": "cbff72aea6853ed2ca8ecbabeff8643b42aaae9a8ec3d2ad864ac2c106527c65",
+      "bytes": 120652
+    },
+    {
+      "page": 55,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p55.ttf",
+      "sha256": "b06a8b7781d3e9da60d42e6ec649ac6588632098bcd3754b89c12bdfdcf0d778",
+      "bytes": 114508
+    },
+    {
+      "page": 56,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p56.ttf",
+      "sha256": "2cee255ac2c908633c7b5d30bcb8b94a2a56ac094e09738bccf2f4c6943616b2",
+      "bytes": 112144
+    },
+    {
+      "page": 57,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p57.ttf",
+      "sha256": "af571bbc7fb72759de4132115376059fdb6939e55000b1fc6f4cb8fdeb029af3",
+      "bytes": 113692
+    },
+    {
+      "page": 58,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p58.ttf",
+      "sha256": "aa0dd7835c658c7af58d9a398a3361b4477bf3d6a4864ab4725971dafdc092a4",
+      "bytes": 116868
+    },
+    {
+      "page": 59,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p59.ttf",
+      "sha256": "5a429db552b203136b09bf45cafe7a84245f2ae84c4287811b3fc6ae22e1f4e7",
+      "bytes": 119424
+    },
+    {
+      "page": 60,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p60.ttf",
+      "sha256": "137e3db04a8bb7ffd332d201ea3b9be51da11d5b3b0f5d25a4d971c69b35cf1a",
+      "bytes": 110976
+    },
+    {
+      "page": 61,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p61.ttf",
+      "sha256": "993e086af9e3d4a8d79363da4822b13b5caa23305a0d66cb5151dc5b19ee1d2a",
+      "bytes": 113948
+    },
+    {
+      "page": 62,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p62.ttf",
+      "sha256": "7d55202f3bbfe677fd9e5291c37dc593e9f7bbee7683f89c57aa626515060411",
+      "bytes": 118000
+    },
+    {
+      "page": 63,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p63.ttf",
+      "sha256": "00c879902926aa55d6321014f22d39550665420e4531604d583091e62c0ec602",
+      "bytes": 122720
+    },
+    {
+      "page": 64,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p64.ttf",
+      "sha256": "18390e5d99674828526dc08617018b08266129f7ec92f7373195f4a812df2871",
+      "bytes": 115012
+    },
+    {
+      "page": 65,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p65.ttf",
+      "sha256": "c7670dd4c67f410e3141c64ec2f2078c1da000f8935f5aeb2e4c75e1848766f8",
+      "bytes": 118268
+    },
+    {
+      "page": 66,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p66.ttf",
+      "sha256": "32026ace1b23ed1a3d09970b66746f769e9b4d78066f928448687bcf57332fc5",
+      "bytes": 123992
+    },
+    {
+      "page": 67,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p67.ttf",
+      "sha256": "7fb5a3bc640061da8483d5a5e03d56c2b2c2cb82603d7d6ea1057d2849f35f59",
+      "bytes": 114924
+    },
+    {
+      "page": 68,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p68.ttf",
+      "sha256": "374073068500337c254bd44bb50f9dbc2df2bdee875d8dac5bf70f229f16a647",
+      "bytes": 115968
+    },
+    {
+      "page": 69,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p69.ttf",
+      "sha256": "12d746b55af16996ded4c5ad320e710140fcbe5c9f895a17e741c1e3c79b252b",
+      "bytes": 100116
+    },
+    {
+      "page": 70,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p70.ttf",
+      "sha256": "0b7fb9bd7ac4a72a1062fc9abf3c27ce47b571bc5ad8b390efb5d26b76cab3c2",
+      "bytes": 120664
+    },
+    {
+      "page": 71,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p71.ttf",
+      "sha256": "56bacf60602e6742b101930e9aacd070c77f14763e75efc6437942c9fed798c4",
+      "bytes": 118032
+    },
+    {
+      "page": 72,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p72.ttf",
+      "sha256": "2add2dc0e318d2a100c2e726fd7f64e6510ea52d886433ef2032c73da1b8aae3",
+      "bytes": 121516
+    },
+    {
+      "page": 73,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p73.ttf",
+      "sha256": "e317d7257fa22cb53c3da88be82085de5d90ff2b24daaf6106caa23fab435a77",
+      "bytes": 124612
+    },
+    {
+      "page": 74,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p74.ttf",
+      "sha256": "267819aa3cd35697e119f3ad75bead40e0937b1d8db22b78ffcebc9352cbd436",
+      "bytes": 112412
+    },
+    {
+      "page": 75,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p75.ttf",
+      "sha256": "a928a0e57f7972e20035972a3f7d01485c3ab7f924f6e816f29d133ba7ff805e",
+      "bytes": 116148
+    },
+    {
+      "page": 76,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p76.ttf",
+      "sha256": "5fa7709faab9daa972275abdc07c207205ab0a6a9fa5f8c871fe752942415294",
+      "bytes": 106680
+    },
+    {
+      "page": 77,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p77.ttf",
+      "sha256": "51db14180150a37cb8fccf805404f43e867dffeb877922cad23a11c4a6bbdb9f",
+      "bytes": 123952
+    },
+    {
+      "page": 78,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p78.ttf",
+      "sha256": "43976889d82650eb8ebd7ba80b4d8abfc6398d78901f18d19b4849d82366021e",
+      "bytes": 116640
+    },
+    {
+      "page": 79,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p79.ttf",
+      "sha256": "0fb71c9757f9438cfded3716be6f517cb3f95259cf69d82c9a59c1b39d45a0d6",
+      "bytes": 98440
+    },
+    {
+      "page": 80,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p80.ttf",
+      "sha256": "f333463ecd6c08e417f1fc7088c730d19fdee5012e30f7661bc2e0bd77d11a89",
+      "bytes": 111532
+    },
+    {
+      "page": 81,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p81.ttf",
+      "sha256": "0fb693a9ee50aa2d726b91b2969bfe57cb4346c932cf0d749c93e0a795d6ed4d",
+      "bytes": 100804
+    },
+    {
+      "page": 82,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p82.ttf",
+      "sha256": "e9f9099da5b650374e8187aa6800ff5ae1e65a9e1d015ab0a4b7969e9188e218",
+      "bytes": 106160
+    },
+    {
+      "page": 83,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p83.ttf",
+      "sha256": "adc8ed8a12c2e4ffedd04911921ca7b1caaaf5e2da9d3ac3b0da62cb4824207c",
+      "bytes": 104868
+    },
+    {
+      "page": 84,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p84.ttf",
+      "sha256": "516c1059101758509787a0ce491002dd8dc97940a3960ad56b70d1a6bf64e99c",
+      "bytes": 104904
+    },
+    {
+      "page": 85,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p85.ttf",
+      "sha256": "b772c1a0845971c77ac5485c3ed47e27634f6b699dd6d8f4ea46bac365ddae7c",
+      "bytes": 115700
+    },
+    {
+      "page": 86,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p86.ttf",
+      "sha256": "a02de5ad0a832b7d5cd7db9816fc8d0da1dfc12a3af71b6def430bd53bb770f0",
+      "bytes": 118084
+    },
+    {
+      "page": 87,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p87.ttf",
+      "sha256": "e07b9b0d0919ed2affb2273b2211c483bc41c6e60a6df485cd33644be6ad588e",
+      "bytes": 122672
+    },
+    {
+      "page": 88,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p88.ttf",
+      "sha256": "7240f42d1b21e1a99a47db66a3a56b8348163cefde7c4b195db206363e01a275",
+      "bytes": 109784
+    },
+    {
+      "page": 89,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p89.ttf",
+      "sha256": "f35f79e97e08bd1bf9df213e76a07f8780aa01e274741ddc80d92d7f70191d08",
+      "bytes": 115760
+    },
+    {
+      "page": 90,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p90.ttf",
+      "sha256": "3812a74a276884836621a6fad36646cc83ad4635b9509d4070801bc37ed64454",
+      "bytes": 127772
+    },
+    {
+      "page": 91,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p91.ttf",
+      "sha256": "8bc8408b1320c04731a0dfb962871e8828515351edee3588adc062b9bbf19e21",
+      "bytes": 118692
+    },
+    {
+      "page": 92,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p92.ttf",
+      "sha256": "5dac18f0f35f5976299db08c55bdc8cd6418a4024e22fc50bf68cc14f0b23ef8",
+      "bytes": 122588
+    },
+    {
+      "page": 93,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p93.ttf",
+      "sha256": "31b3b5fbe94f7c6da9217fed58805dff8e4b1c6736ad4eca13069e0f37d12e00",
+      "bytes": 103704
+    },
+    {
+      "page": 94,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p94.ttf",
+      "sha256": "049d1e32dd80a613674978601bfbb7b44bae179a6222b0c0b8ece7408141f35d",
+      "bytes": 128168
+    },
+    {
+      "page": 95,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p95.ttf",
+      "sha256": "ddda7b4efd87a94ec868ee4cb76a9f798291adbe33c7529e4e9d5ec1571edf27",
+      "bytes": 112556
+    },
+    {
+      "page": 96,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p96.ttf",
+      "sha256": "ce5c1790ae52dad933bfdddf5e1d556d801064a3158267ba962028f2fc4a6486",
+      "bytes": 110136
+    },
+    {
+      "page": 97,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p97.ttf",
+      "sha256": "082e1dbc1628c866dd40192e10aca8b4fe6a890069964dc62aecc1f8e6837316",
+      "bytes": 109740
+    },
+    {
+      "page": 98,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p98.ttf",
+      "sha256": "253025a119bbede45c657d2b1d2c464e1bc85c0a86b4a3c301a770217b84326c",
+      "bytes": 108280
+    },
+    {
+      "page": 99,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p99.ttf",
+      "sha256": "9f859994b4a9041c9ff16c27adea08e90bbf96949171c3b4fb341879f7fb2a7d",
+      "bytes": 111584
+    },
+    {
+      "page": 100,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p100.ttf",
+      "sha256": "c86452f71dd161ebfbe0600ad964de308a4471308a43fc55e9c8eec703c2afb4",
+      "bytes": 120892
+    },
+    {
+      "page": 101,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p101.ttf",
+      "sha256": "eefe3dd6b1a520c8d4dce72923b504db128ffe1f0a7a8639960f5e03775ed79a",
+      "bytes": 117508
+    },
+    {
+      "page": 102,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p102.ttf",
+      "sha256": "09bb293a6ac87ae0590304f5cbec45d92f244e7ac748fda43e7d5093e5ee2a93",
+      "bytes": 117264
+    },
+    {
+      "page": 103,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p103.ttf",
+      "sha256": "19fbdc6074ce891cabc2888e88c9d971f32741d0a182fe3f56044b5c46735a27",
+      "bytes": 121480
+    },
+    {
+      "page": 104,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p104.ttf",
+      "sha256": "7f02e9229a3b83950bac6fb351c91e57c244a8228010ebb3f748cc71b327f398",
+      "bytes": 115156
+    },
+    {
+      "page": 105,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p105.ttf",
+      "sha256": "e0ff125197d5e4733c6a217220c6afab119a29d5eb3f20643f904ffcaa724ad8",
+      "bytes": 109856
+    },
+    {
+      "page": 106,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p106.ttf",
+      "sha256": "c19ae56e527c4cad9fc6e037efce1efc528ed6df08eaba1014dfb86172787fd1",
+      "bytes": 105744
+    },
+    {
+      "page": 107,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p107.ttf",
+      "sha256": "aac656cca6c72346c81c3f59c2fc77cea46ea8a39c75163e71cf1ffc98b0b0c3",
+      "bytes": 123036
+    },
+    {
+      "page": 108,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p108.ttf",
+      "sha256": "e78a99df570308a2d2d422a97c2f37aa68c266d7f0879435a0bc60fd117f899a",
+      "bytes": 109656
+    },
+    {
+      "page": 109,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p109.ttf",
+      "sha256": "bb767c8a7cfdbecd385970be9879ae3ea511dd1f2a9d3b6403b9ccf53ff0c0dd",
+      "bytes": 105512
+    },
+    {
+      "page": 110,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p110.ttf",
+      "sha256": "78754ec19e3dd144f1fb6abf360c9cb89fb78abe40e1caa9625e380fb83aa163",
+      "bytes": 97948
+    },
+    {
+      "page": 111,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p111.ttf",
+      "sha256": "6347a34ffaadbce971cc826b2f3a9e26f14d11310a2da893df17400ab2c52151",
+      "bytes": 115460
+    },
+    {
+      "page": 112,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p112.ttf",
+      "sha256": "a63a0816a6e5e7a7ae5f2b526df68e4b4725d2db5eeaddab7319426651ea2e4a",
+      "bytes": 114996
+    },
+    {
+      "page": 113,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p113.ttf",
+      "sha256": "132170bc39984194466b28e5bd1258d7b5d451ae567bc69650b6bec1f835e7a3",
+      "bytes": 107816
+    },
+    {
+      "page": 114,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p114.ttf",
+      "sha256": "66ffc8c0ff681a4a018340f7d95cd05791a6bae58bd40866e0c98bf8610bf9ec",
+      "bytes": 110928
+    },
+    {
+      "page": 115,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p115.ttf",
+      "sha256": "6850695a79709df5989ab2d1ee76cd85b0eb7f2d14e8f95b069bf2302dabe0e6",
+      "bytes": 108220
+    },
+    {
+      "page": 116,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p116.ttf",
+      "sha256": "b685c8e2e619fb2d50ae068e4820dce1768221a887bf6b746ce2c83b02640438",
+      "bytes": 116984
+    },
+    {
+      "page": 117,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p117.ttf",
+      "sha256": "bc1c3b3203c3afd1ce30ff59b5e5beb14f47b31c3aa4af371a68d43c68bdf171",
+      "bytes": 131512
+    },
+    {
+      "page": 118,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p118.ttf",
+      "sha256": "728b8ade6d7c031494b41fe28badc84688103bd0511dd9192c501cd38fcc364e",
+      "bytes": 127804
+    },
+    {
+      "page": 119,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p119.ttf",
+      "sha256": "d02fd29a134edfe2680582b6569f4099963c0df0d97f0f1cfc33ac7cb09cdb28",
+      "bytes": 116492
+    },
+    {
+      "page": 120,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p120.ttf",
+      "sha256": "93e50d8e5651dfefd4c2dddc7d9ae0884f97a106ca2034b342543f9516741d4d",
+      "bytes": 108668
+    },
+    {
+      "page": 121,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p121.ttf",
+      "sha256": "f018f1ef41a4251130aba55707887d9c22a6cb630ed40bddc485c86115afc18e",
+      "bytes": 101640
+    },
+    {
+      "page": 122,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p122.ttf",
+      "sha256": "df201c5b2d591f5bfb20999f77564d2048931684133854b42cdcd86466586002",
+      "bytes": 118076
+    },
+    {
+      "page": 123,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p123.ttf",
+      "sha256": "baaa30d5d42f4d4b3b38fa868e3b3b15a2b4abee6c732bb5931bfe2c402e7d10",
+      "bytes": 127300
+    },
+    {
+      "page": 124,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p124.ttf",
+      "sha256": "f6c092a04f9542979bc7ce2166565fbba0060628ea5599b0d2b1d4bc3f4a5b1a",
+      "bytes": 118784
+    },
+    {
+      "page": 125,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p125.ttf",
+      "sha256": "c003a26da49159fd2f04e05b8916d95c7a49b6e97f1d108781237b01a7f7f13c",
+      "bytes": 119780
+    },
+    {
+      "page": 126,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p126.ttf",
+      "sha256": "e405ec2bb8f7afc5f0447750f180f0907c6b6dd28919831bfc32487be20d12ee",
+      "bytes": 112172
+    },
+    {
+      "page": 127,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p127.ttf",
+      "sha256": "f9eb85573a2ef789316fd24ebe6375f507ed8fd981a476a4af0a4f24a160c332",
+      "bytes": 123720
+    },
+    {
+      "page": 128,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p128.ttf",
+      "sha256": "f8c8893e3536c891fc0c0e3f45dded81a4a6373c64650835c099df034bf9e5c1",
+      "bytes": 105372
+    },
+    {
+      "page": 129,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p129.ttf",
+      "sha256": "8de17871aabc2bdaf8a131764681a3767ad79b0d8f11609498ce96324a35ad18",
+      "bytes": 112900
+    },
+    {
+      "page": 130,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p130.ttf",
+      "sha256": "ca19a5d7b615e800b926f4847b7b20e6c8959ec8e5f26e86228bc563e2d67b6f",
+      "bytes": 131912
+    },
+    {
+      "page": 131,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p131.ttf",
+      "sha256": "b3591f38186bd316278d361c90c64b6043e015b5f1afc4ac262e632b21a1465e",
+      "bytes": 122876
+    },
+    {
+      "page": 132,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p132.ttf",
+      "sha256": "2c180756ae3983753df312732e251af553deaab2eda4660d0334c4a6239d3961",
+      "bytes": 123380
+    },
+    {
+      "page": 133,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p133.ttf",
+      "sha256": "22e7b1657ff3e089114455e100059ad96cbc1782db30f2ab692e945fae4fb14a",
+      "bytes": 119500
+    },
+    {
+      "page": 134,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p134.ttf",
+      "sha256": "ca5bed05e440df7a735fd8613abbc63588e4db7fe6a886009b8b4818be755b11",
+      "bytes": 117032
+    },
+    {
+      "page": 135,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p135.ttf",
+      "sha256": "e709f15c205fcca0c99c18dc5c37e3980a53912c538a2901bfbbe953fedbfd4e",
+      "bytes": 125672
+    },
+    {
+      "page": 136,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p136.ttf",
+      "sha256": "f2883ed5d41e39e8bc10d59ad60cfd1bf11e753c6cadf00d8dcca9a756e02a6b",
+      "bytes": 111688
+    },
+    {
+      "page": 137,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p137.ttf",
+      "sha256": "d3bc033c1a1eb4bc4811b1350d55cd8e47344fdcbf64682cc050acb32ba1896c",
+      "bytes": 115456
+    },
+    {
+      "page": 138,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p138.ttf",
+      "sha256": "5a07ac5d5de2e584902de75acbb42a269c827c5fd1ed479470572dbc864e07b5",
+      "bytes": 118284
+    },
+    {
+      "page": 139,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p139.ttf",
+      "sha256": "4f79cd342bad5c36a85cdf5b73a9deca13a6b924bad4f9404e5376cf20bfaf6a",
+      "bytes": 123020
+    },
+    {
+      "page": 140,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p140.ttf",
+      "sha256": "7b4cc75ce57ee76028ccf89495b84281457888b4c5ae1bb5b5e5be7d4d944dfa",
+      "bytes": 123160
+    },
+    {
+      "page": 141,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p141.ttf",
+      "sha256": "beb498fcf735ba3de396c0aaf21ae4e56ddb0b4fcde085f1fc343deba4de66fd",
+      "bytes": 122184
+    },
+    {
+      "page": 142,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p142.ttf",
+      "sha256": "da253c36dad1cdffaf75392e8b2eecde39202efa816a6b0948765fb77bfd5be8",
+      "bytes": 120572
+    },
+    {
+      "page": 143,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p143.ttf",
+      "sha256": "e0e313291eae1194ea71a3b737a765c329e2b5f7c62834bdf8c2b63e2889a3bc",
+      "bytes": 114480
+    },
+    {
+      "page": 144,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p144.ttf",
+      "sha256": "aabaca9d53b459158bb8135848ae837c26c6fadd7c9930b55e94fd6c9a9d1046",
+      "bytes": 118012
+    },
+    {
+      "page": 145,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p145.ttf",
+      "sha256": "d7794e37844faaf05ce3a9b69dc675d94ef2dc534c86857d2d82a1d7b5788cb7",
+      "bytes": 99208
+    },
+    {
+      "page": 146,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p146.ttf",
+      "sha256": "bb199d6e8461eda40e238ee501de18e545688d47d6aee0ec242403e0894958bf",
+      "bytes": 111216
+    },
+    {
+      "page": 147,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p147.ttf",
+      "sha256": "ed5519a7181de5ab662815e150e4052b707888845e4d42f4d95934f01185d2a7",
+      "bytes": 110036
+    },
+    {
+      "page": 148,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p148.ttf",
+      "sha256": "d4f2a292181ddc79a1b7d6f13ae8e98daf8adb078104e826ddc7daca0721f98c",
+      "bytes": 113556
+    },
+    {
+      "page": 149,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p149.ttf",
+      "sha256": "aaeac5acd2808fd2a4a945900217f20e80886bef179d6fcfaaaf887b7bc7cf9c",
+      "bytes": 115300
+    },
+    {
+      "page": 150,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p150.ttf",
+      "sha256": "92c4c3aa223e97f2a82535ca7b3a6110993dba5ec425797de77549e843a5bab1",
+      "bytes": 126464
+    },
+    {
+      "page": 151,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p151.ttf",
+      "sha256": "9470b5885a33bd8c99b16982f000f984581c98b71599d06551c0f348062a1e0a",
+      "bytes": 104352
+    },
+    {
+      "page": 152,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p152.ttf",
+      "sha256": "e434a681da09847ad8515df6cf444642de3bc4a5d2eeecd5225686fee804c2f9",
+      "bytes": 125960
+    },
+    {
+      "page": 153,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p153.ttf",
+      "sha256": "62f462701038f7a70daca948fbed650545ce07605e90f037596af103e0da6681",
+      "bytes": 121476
+    },
+    {
+      "page": 154,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p154.ttf",
+      "sha256": "7daab0edd83830a4b31ccccb21aa8096d8f6a863c56544f7ea72df9af81e4888",
+      "bytes": 129696
+    },
+    {
+      "page": 155,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p155.ttf",
+      "sha256": "b6b4da70fc8e799375ca4e250a697cb4e1c95c2ad5a16e8fd3d672802fae35a5",
+      "bytes": 117192
+    },
+    {
+      "page": 156,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p156.ttf",
+      "sha256": "9bc604b852400f75bf36e5e0ea1ad436194f3838deba76f9af8523f49514eec2",
+      "bytes": 120332
+    },
+    {
+      "page": 157,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p157.ttf",
+      "sha256": "8c2501c41b86da1fd9ee0a2b1baa6c909ac9f6a25c0b82c25421436df21c7ebd",
+      "bytes": 117908
+    },
+    {
+      "page": 158,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p158.ttf",
+      "sha256": "73f71327c6db2096972f803a2ec1fe6cd170374538a13024da35d46f73c3631a",
+      "bytes": 118520
+    },
+    {
+      "page": 159,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p159.ttf",
+      "sha256": "bc19302393541506f8cc0b3c9741f2e07a83037be0714a0b912e8961323d7a8f",
+      "bytes": 109576
+    },
+    {
+      "page": 160,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p160.ttf",
+      "sha256": "96a13e63fdfffbc4cd8a3716c1c9ab4d9954fdf5007379f155333277c9b7227d",
+      "bytes": 109240
+    },
+    {
+      "page": 161,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p161.ttf",
+      "sha256": "f69279e48d918fac3c1d3290c018d5b5a04ef79f6b318202edb5210181b59bd4",
+      "bytes": 109344
+    },
+    {
+      "page": 162,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p162.ttf",
+      "sha256": "050a3b465dd2ffebc58808dc90cc9409e00899647d6092d7503b17f3e00675e0",
+      "bytes": 121088
+    },
+    {
+      "page": 163,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p163.ttf",
+      "sha256": "a18136ea4ee631a80d8a4e28b40a988c65421fd6e94fd938fb61543d4b851dd7",
+      "bytes": 114004
+    },
+    {
+      "page": 164,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p164.ttf",
+      "sha256": "20a7961e15d65618fbf086b420bfd72d3c183fe1e27fa38d8508391f837296e3",
+      "bytes": 119656
+    },
+    {
+      "page": 165,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p165.ttf",
+      "sha256": "c8d5e0a1bd73153dd2df834424eecd03514558a702efb30ef785b5ef8409464a",
+      "bytes": 117152
+    },
+    {
+      "page": 166,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p166.ttf",
+      "sha256": "ad901ef49c1af0f9d0648378f028de17334daf257a3138065e3f0fbc50ba4ed5",
+      "bytes": 114708
+    },
+    {
+      "page": 167,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p167.ttf",
+      "sha256": "ab0efe32f969849c0167d8710041bd0e268b25198c2fe0ec1d5bb946d56aa0e6",
+      "bytes": 110792
+    },
+    {
+      "page": 168,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p168.ttf",
+      "sha256": "fb5ce07c07d6c06871f85be693abdc4ec442948fca1b6676ce83c55c9294ed87",
+      "bytes": 109520
+    },
+    {
+      "page": 169,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p169.ttf",
+      "sha256": "8284baa99bf8b9d57fdfb9eb3944f16f828fceeb2c8f5ec5d1f8abc271235e40",
+      "bytes": 117508
+    },
+    {
+      "page": 170,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p170.ttf",
+      "sha256": "7b002ae8dbba1e3724a31bcbfc7df7a313ed2a424bd6ee01158570628bb8a2e5",
+      "bytes": 110856
+    },
+    {
+      "page": 171,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p171.ttf",
+      "sha256": "27eed4c5cd58e42070620af345edf7f9215ac68d38777de4947630fcb31ff24f",
+      "bytes": 103276
+    },
+    {
+      "page": 172,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p172.ttf",
+      "sha256": "d5f349368db98108dc6c13e8b1e64561cb4af9fee6e0bfcf53a4b30735de22ee",
+      "bytes": 119392
+    },
+    {
+      "page": 173,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p173.ttf",
+      "sha256": "732351820ffc752a46cc523aa2b96977372583ad97805c7c4e3c6753ea1cce9c",
+      "bytes": 120380
+    },
+    {
+      "page": 174,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p174.ttf",
+      "sha256": "3d12a046823577fdc7ed1038371aebb0a0c8627750fb38890a32c614b3e518ca",
+      "bytes": 126364
+    },
+    {
+      "page": 175,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p175.ttf",
+      "sha256": "62b536007d682ad3ea6f3d1a6f0a24577d74cc07cc0af934b4a947dedb1c7a49",
+      "bytes": 118032
+    },
+    {
+      "page": 176,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p176.ttf",
+      "sha256": "7323a652c197d528402ac976759ec8a18e64e266bb3a31a611b0a343971cb81e",
+      "bytes": 120024
+    },
+    {
+      "page": 177,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p177.ttf",
+      "sha256": "9633fa1a7627670781c0fc1cd496b600d040d95a392726cb05d88b09706deb56",
+      "bytes": 104892
+    },
+    {
+      "page": 178,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p178.ttf",
+      "sha256": "f4ea3bf6efb4a358a85fcda58b84abb59a4fcce17069923480c3e20a305a7d5f",
+      "bytes": 115628
+    },
+    {
+      "page": 179,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p179.ttf",
+      "sha256": "df607d4bbf2500d2291ffdf47aa5dc552d899cdc673760a883c6957509e6861c",
+      "bytes": 115016
+    },
+    {
+      "page": 180,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p180.ttf",
+      "sha256": "84f79394ec03bf26ecff9030ecc3ab9c441a79a402225918d88891bbbccfcfa0",
+      "bytes": 115528
+    },
+    {
+      "page": 181,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p181.ttf",
+      "sha256": "9410c561f822f960fe5d0d2de87f2c07fe4060d58a05b6ea35726c7677378759",
+      "bytes": 109928
+    },
+    {
+      "page": 182,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p182.ttf",
+      "sha256": "5d5d1a41b0bafb23670727d82a35234e4ac6318c15940cfb0913add5233eec61",
+      "bytes": 112484
+    },
+    {
+      "page": 183,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p183.ttf",
+      "sha256": "717ebb0cafded2849fa1644b4066f903e498935368d63dd9a23d386441ce9017",
+      "bytes": 112112
+    },
+    {
+      "page": 184,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p184.ttf",
+      "sha256": "a17484bd7d1001b23b30b12171c200dd336c6c68599583e6e18e5b1b2236e01e",
+      "bytes": 116528
+    },
+    {
+      "page": 185,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p185.ttf",
+      "sha256": "a1f632cbfa9fad8ecb6684463c8ac1d29daaa77c731310f70790a2f310dc33fb",
+      "bytes": 120396
+    },
+    {
+      "page": 186,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p186.ttf",
+      "sha256": "f3cfabb1f0161872170dd66edb6c9baf6b303d01aea3ff62e073ec55cfd85175",
+      "bytes": 122024
+    },
+    {
+      "page": 187,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p187.ttf",
+      "sha256": "bbc0d8b12cc06be0bd266e9bd6a82c0c293c2d9188ebb2e152e97783fa78f1e7",
+      "bytes": 115184
+    },
+    {
+      "page": 188,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p188.ttf",
+      "sha256": "eb441e3c9087cd84508bbac710fe3a145c8738f4f2becca0e983aadc462100a0",
+      "bytes": 110732
+    },
+    {
+      "page": 189,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p189.ttf",
+      "sha256": "edbea21bc47cb008a59897a5825743f425e6ee42bb655d4b59401139407bef23",
+      "bytes": 116900
+    },
+    {
+      "page": 190,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p190.ttf",
+      "sha256": "6e8c164b79e5a73bc78f675b517941cebd58baa52b44fc97dacd26dc86723daf",
+      "bytes": 111188
+    },
+    {
+      "page": 191,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p191.ttf",
+      "sha256": "3de104ab76ae1f77a85a587d77ca965ec6d9c71b67cc40348da103995a098fe8",
+      "bytes": 104268
+    },
+    {
+      "page": 192,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p192.ttf",
+      "sha256": "9c0621955e5774fcdb89ca1f3a9b6642a06079f10a22967b1359267610737fd3",
+      "bytes": 109180
+    },
+    {
+      "page": 193,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p193.ttf",
+      "sha256": "58f8c38d0533b5e2ed7e064ea528888212df0f51838806f925d773923a8d6cea",
+      "bytes": 106484
+    },
+    {
+      "page": 194,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p194.ttf",
+      "sha256": "bbc50278a760d2aeebd1324d447e986f3b133e9e2e07d785d16ef227d9e926aa",
+      "bytes": 114268
+    },
+    {
+      "page": 195,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p195.ttf",
+      "sha256": "a0cdde3a9cd5739b15c387dd835bf1f8cf33a854f78a5b3f47c2029c2e469704",
+      "bytes": 107740
+    },
+    {
+      "page": 196,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p196.ttf",
+      "sha256": "4b52659cbf9e2d9138443c30fcadd2d40f1052f41559c66727af2b17036cae19",
+      "bytes": 116480
+    },
+    {
+      "page": 197,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p197.ttf",
+      "sha256": "70aeb7be994cda2474348b7d3bac286e0078209434def2fa83262e67a3700003",
+      "bytes": 112048
+    },
+    {
+      "page": 198,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p198.ttf",
+      "sha256": "7d4f770c7b7b72d61293531b608e6b35e1fa962a0bce3161df74afbbf7871cc1",
+      "bytes": 114424
+    },
+    {
+      "page": 199,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p199.ttf",
+      "sha256": "41df06eb5291fba56eb9c6eee59150e388f130d6577c1f17156268d07ab6fb54",
+      "bytes": 113764
+    },
+    {
+      "page": 200,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p200.ttf",
+      "sha256": "e0c750fe54838e33fe3a5b58b1d2acdf32ef60ef63d49a653d317ae817c83353",
+      "bytes": 120988
+    },
+    {
+      "page": 201,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p201.ttf",
+      "sha256": "7a0a41b2f40dac9d58f6f36a61a5ab9d292807288078c456f708785666e6b5ae",
+      "bytes": 113172
+    },
+    {
+      "page": 202,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p202.ttf",
+      "sha256": "6f0d98be162117c367c9ca2ae290f36a1987b967a6f6a8b40d19f7b50170ba53",
+      "bytes": 113908
+    },
+    {
+      "page": 203,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p203.ttf",
+      "sha256": "70904486f9076b36c161ee1195f468bdf950f12aea5d799b862da9beadd68e82",
+      "bytes": 117660
+    },
+    {
+      "page": 204,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p204.ttf",
+      "sha256": "f3b29fc67c9da33646a6383998bdeecd77deaaef375310e1574a28746cf5c08b",
+      "bytes": 113876
+    },
+    {
+      "page": 205,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p205.ttf",
+      "sha256": "3a72c1bb4457117ebea3e7c864dca70cfbf1666da7fa9614fc2871163bbf2e60",
+      "bytes": 107192
+    },
+    {
+      "page": 206,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p206.ttf",
+      "sha256": "1600c758da41c4ad27a08b50cc74157baca8305d6b7bf7e7f166b10444091c50",
+      "bytes": 114016
+    },
+    {
+      "page": 207,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p207.ttf",
+      "sha256": "55686064af8aafb1d8d75cfc03bcfe6b3af140d4868064d188ab0b9383a3ae7f",
+      "bytes": 103900
+    },
+    {
+      "page": 208,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p208.ttf",
+      "sha256": "6ffae93bcd0465e905a5a8f26c5f202f818ea8758e70a79c4b99e8737c091907",
+      "bytes": 106980
+    },
+    {
+      "page": 209,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p209.ttf",
+      "sha256": "0cbf2c9de5d8b56aef6ceef595dc88dbb62b10b171cafb4c0b2facaa3468ec18",
+      "bytes": 115216
+    },
+    {
+      "page": 210,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p210.ttf",
+      "sha256": "e6fb016eed17f2943d9083bbaf9b6606aef133af8884d78bb6f1a81cbbc0e768",
+      "bytes": 111748
+    },
+    {
+      "page": 211,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p211.ttf",
+      "sha256": "0ecebb8b5bf9c1b8a898632052514f9e9b18d075a8cd2af64ce01ca92fd75135",
+      "bytes": 120236
+    },
+    {
+      "page": 212,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p212.ttf",
+      "sha256": "e44a1aa06433ffa84b22a0fa120a65765db512972c51e5a7e4d8506a7ca031e1",
+      "bytes": 126416
+    },
+    {
+      "page": 213,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p213.ttf",
+      "sha256": "9ec78b8727cc586a134315809b746ec0c80486a39e0d783a6f425ff163df364c",
+      "bytes": 128224
+    },
+    {
+      "page": 214,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p214.ttf",
+      "sha256": "f3d63b68470f280a22fdcfcb57aed8d157274326860239652f9e7580e2d95f02",
+      "bytes": 125200
+    },
+    {
+      "page": 215,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p215.ttf",
+      "sha256": "4fb3f175cb8e09f57e5b8f600d79b793de1313dbcffd8edfbccb61bfb7662903",
+      "bytes": 119044
+    },
+    {
+      "page": 216,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p216.ttf",
+      "sha256": "7fde777bbdcaba02763f96a2bf468f365c86fdfaf13dd5baa54c056b562d0c1f",
+      "bytes": 109268
+    },
+    {
+      "page": 217,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p217.ttf",
+      "sha256": "17b5144373f10cc04e8e74f177c4cb0823d47a1971f4ba0938c2ef4066c92b02",
+      "bytes": 121988
+    },
+    {
+      "page": 218,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p218.ttf",
+      "sha256": "6c7dc4ee01c76901a251f5a15992f1791a973232accee9b5d4f8edb5ddde73f4",
+      "bytes": 120088
+    },
+    {
+      "page": 219,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p219.ttf",
+      "sha256": "63f725fd8acf33045ed68da36b37383769ab927764f5b21d479ffb5d737b31b6",
+      "bytes": 116360
+    },
+    {
+      "page": 220,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p220.ttf",
+      "sha256": "a286468045507ac6531817a9a9c61ef83ab9e8f5216de4fc1d5f0f6073c8edf4",
+      "bytes": 118904
+    },
+    {
+      "page": 221,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p221.ttf",
+      "sha256": "f288ea8c5901937c7d25a8274bcd5e691111d9851a9a7d5277cdc390e6eed6ed",
+      "bytes": 108744
+    },
+    {
+      "page": 222,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p222.ttf",
+      "sha256": "7e3650fff49dacb29872e103bfbb0b70cd827494256745baa8fa4a9a79e4c631",
+      "bytes": 115796
+    },
+    {
+      "page": 223,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p223.ttf",
+      "sha256": "17a099658e1c3703843f1f309998bc844f95e63b45990469e070c52cb39a2fa9",
+      "bytes": 117772
+    },
+    {
+      "page": 224,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p224.ttf",
+      "sha256": "78b2ce0f90c3b50f85223ce1b63ecff78076eb7244f8c5121382ba203e11156b",
+      "bytes": 116452
+    },
+    {
+      "page": 225,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p225.ttf",
+      "sha256": "5863ac4bbe798be5779f07fbf145ceafd52e7525cd501b954047ad93f2cc4985",
+      "bytes": 120404
+    },
+    {
+      "page": 226,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p226.ttf",
+      "sha256": "f26592f28ebf995307de0bc7a0e5ed9223b311241103dd3d285881c802f5721a",
+      "bytes": 114656
+    },
+    {
+      "page": 227,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p227.ttf",
+      "sha256": "a843a7815eeb825af86f864185e0b5ffdcc6d2b32f9d4fb59e7b78c3bac92694",
+      "bytes": 115212
+    },
+    {
+      "page": 228,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p228.ttf",
+      "sha256": "0d8c05bad3e9b9bd5366e7f37bd19c15c9d6419cdcd30d76c71a48ea0d72bef8",
+      "bytes": 128584
+    },
+    {
+      "page": 229,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p229.ttf",
+      "sha256": "d01b02b01bce79ce188e75c5e16a696d60ce5bb426660d5c823b0f52edfabf1d",
+      "bytes": 113008
+    },
+    {
+      "page": 230,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p230.ttf",
+      "sha256": "2bb46684c592c46b120c7969ddb75e90f2ea0068d1ef66f0bcd1a69266cc10d4",
+      "bytes": 124340
+    },
+    {
+      "page": 231,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p231.ttf",
+      "sha256": "dd0c352d9c7c91db07b0ebe27d8d1b275738b1db6509981654709cbefc85a608",
+      "bytes": 110052
+    },
+    {
+      "page": 232,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p232.ttf",
+      "sha256": "ec6c6c923c2e6828f8e4d1ce4c4b87c2f07b38b098392e1c137eea063db8eadb",
+      "bytes": 114044
+    },
+    {
+      "page": 233,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p233.ttf",
+      "sha256": "71bf42cced4d739b33981249e1b7f9fcd900f5a64574a7cfcdf3eac356ec2281",
+      "bytes": 120784
+    },
+    {
+      "page": 234,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p234.ttf",
+      "sha256": "d48e50f2baccac17cfaa232e9ca2718f0275310c37af2db31d8182855f676418",
+      "bytes": 116828
+    },
+    {
+      "page": 235,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p235.ttf",
+      "sha256": "20bfb7034bc7f88879fab82bea0188c981ca27b44aa4245218b142afb41893fc",
+      "bytes": 105012
+    },
+    {
+      "page": 236,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p236.ttf",
+      "sha256": "c2691718c90da441dc8c365cc032ea1c2bd8bf515e6fa76ba7bfcc3cea999b1a",
+      "bytes": 118856
+    },
+    {
+      "page": 237,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p237.ttf",
+      "sha256": "e9b5d7d49b4a7f78678bb9e34010514bc355a9ec59c3e6d1ac5046d8d902598d",
+      "bytes": 113208
+    },
+    {
+      "page": 238,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p238.ttf",
+      "sha256": "3b0db14144dfd5dc52ac5cb77938514138639fcf4410348d898cac3a61aba18d",
+      "bytes": 112200
+    },
+    {
+      "page": 239,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p239.ttf",
+      "sha256": "81bd2eebcb20e6287c50cb0d4878edb78921b7cf1fb8a11cfca754a16bbedf5d",
+      "bytes": 125540
+    },
+    {
+      "page": 240,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p240.ttf",
+      "sha256": "5e0ade825d4552b77d5edd15fc5100dec25e863a4f4a2595da18d9534fb738e1",
+      "bytes": 114508
+    },
+    {
+      "page": 241,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p241.ttf",
+      "sha256": "d52b16e51bd6ee733be8a6a6ef26d13f1ca7708133de23d722093a67ecf54b18",
+      "bytes": 121260
+    },
+    {
+      "page": 242,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p242.ttf",
+      "sha256": "58c740971d469d319f2c275b5fbcdcdd2fd3651091a2c39f39c1be462014941f",
+      "bytes": 122264
+    },
+    {
+      "page": 243,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p243.ttf",
+      "sha256": "5f58c1ff47dacd91f59652c3d5c4611315722af8de94f6b8eb1ec5de56765879",
+      "bytes": 115032
+    },
+    {
+      "page": 244,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p244.ttf",
+      "sha256": "be24327f8faa6f44f4b902f73751bf0f927ed6067373e3c0a353796bde6081da",
+      "bytes": 116064
+    },
+    {
+      "page": 245,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p245.ttf",
+      "sha256": "c4183a97526e4cac95e5e39280118508408964bf0e2414dd0ba26cfc7e6f5b77",
+      "bytes": 112776
+    },
+    {
+      "page": 246,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p246.ttf",
+      "sha256": "24f87521011011a8d2b15341c3b6e8172fb4145c1917b494121d752cdef490d9",
+      "bytes": 112276
+    },
+    {
+      "page": 247,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p247.ttf",
+      "sha256": "9259dc139f75674b90711510848ee598c14740d66a3ee4d4dae445664c561cb1",
+      "bytes": 117836
+    },
+    {
+      "page": 248,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p248.ttf",
+      "sha256": "8e057ed28f47344dfebf0b5dd5f109fbed3507e33ee3028b59f24e8d706784c0",
+      "bytes": 117648
+    },
+    {
+      "page": 249,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p249.ttf",
+      "sha256": "871f21af932ac2968a730aea7f341f58ae08591ee15123b5aeb8cc4d02e26758",
+      "bytes": 107508
+    },
+    {
+      "page": 250,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p250.ttf",
+      "sha256": "9ed8bf4f43848424e49d1fdca72f6b0c746af9fd4ce0f23dc13176ce4f79fb04",
+      "bytes": 115260
+    },
+    {
+      "page": 251,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p251.ttf",
+      "sha256": "0152c1115c8b4f280ab9166d5e4154138c765bbfcde2f43d78c94b6e4ce12498",
+      "bytes": 129916
+    },
+    {
+      "page": 252,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p252.ttf",
+      "sha256": "71d4ec31c7cc8c0433ea98a63f7cd7ffee34c5a4be8c03603bd8f1974068c255",
+      "bytes": 131400
+    },
+    {
+      "page": 253,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p253.ttf",
+      "sha256": "1f3d321c2d6730d823e4c3704013163570dc1ea3b44f84c5e972c88a39319434",
+      "bytes": 123836
+    },
+    {
+      "page": 254,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p254.ttf",
+      "sha256": "0d91f503f11be321aec4c635feb26a874782f26ccbb1543ba009ac9076bca3ef",
+      "bytes": 124008
+    },
+    {
+      "page": 255,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p255.ttf",
+      "sha256": "75fc982a1adccd181635f58f6790bba967bb0752889a60164e1b6c336e0a1ee9",
+      "bytes": 94068
+    },
+    {
+      "page": 256,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p256.ttf",
+      "sha256": "69fad15bb7be4f8f3f997be58c7bb0ff0f446cefbbf4e06bd0f34d58d2687b89",
+      "bytes": 113772
+    },
+    {
+      "page": 257,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p257.ttf",
+      "sha256": "f0de62b71dff98a04721beb6e3efb9abce2f157a79618e6aa5e85fe5db5f7876",
+      "bytes": 111056
+    },
+    {
+      "page": 258,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p258.ttf",
+      "sha256": "5d3bcdb6dbec49628a86de7c51b4e2128c055506c5f1206eef2e4c040c697f7a",
+      "bytes": 113624
+    },
+    {
+      "page": 259,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p259.ttf",
+      "sha256": "37c193881da5f2c69c8305f3234467e68b1d0425d1238762d298fbbda4428f8d",
+      "bytes": 117932
+    },
+    {
+      "page": 260,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p260.ttf",
+      "sha256": "23ba149bb4d29e6426b40f8913d4381a3bed2b60728deececebfcd33eef70ab1",
+      "bytes": 115424
+    },
+    {
+      "page": 261,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p261.ttf",
+      "sha256": "2163ff91614f06139ea2106a99266e91417198c49787587249a9bcb0ec351f3c",
+      "bytes": 115348
+    },
+    {
+      "page": 262,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p262.ttf",
+      "sha256": "57a63fb051d37bc26e07bb7f795c802212e1f6b28b896d4f60f1a6f5c96cc1e9",
+      "bytes": 107180
+    },
+    {
+      "page": 263,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p263.ttf",
+      "sha256": "4461924c4665e47c206dd022c665df3831fd7207955754ec5b20ecd75fe1996f",
+      "bytes": 122580
+    },
+    {
+      "page": 264,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p264.ttf",
+      "sha256": "7a6770e582e63347f99d90f7a9fee1da9a6a8d0992922c6927c899b37417e88d",
+      "bytes": 120588
+    },
+    {
+      "page": 265,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p265.ttf",
+      "sha256": "e08d831fdc64ae600fd4464828f7bab5f846030eda7e2c8178f979526f5cd06c",
+      "bytes": 121804
+    },
+    {
+      "page": 266,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p266.ttf",
+      "sha256": "d98afa72907d8dfb53271f243730dfd1b13ae555fff58a8043be82ce8debe40a",
+      "bytes": 124420
+    },
+    {
+      "page": 267,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p267.ttf",
+      "sha256": "a54991b25226048331b089b27907334f276afa6bb3c0af092d5398cc75dd3be3",
+      "bytes": 106696
+    },
+    {
+      "page": 268,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p268.ttf",
+      "sha256": "5714420974572921ad2a27a1e61a62705f0d012b513919a6a73b33a3661254e4",
+      "bytes": 111084
+    },
+    {
+      "page": 269,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p269.ttf",
+      "sha256": "681cd2d7abdb3dc3c74c5d7fded05177992a8e41c8e23140618daaeb91a6e171",
+      "bytes": 117024
+    },
+    {
+      "page": 270,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p270.ttf",
+      "sha256": "24a56784493cc4d48d56fe7a248bfbd278bf2b4f25425937dcc296b09663a898",
+      "bytes": 119092
+    },
+    {
+      "page": 271,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p271.ttf",
+      "sha256": "8c44fa126bdd358dba94a1dc76f66ced7ed1f5dcf861de937791420eaadac00c",
+      "bytes": 116196
+    },
+    {
+      "page": 272,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p272.ttf",
+      "sha256": "b99cae4d1dc8bbb2dda30c1d430290c582b713fbecb88f06472a6a9cbcef201e",
+      "bytes": 128268
+    },
+    {
+      "page": 273,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p273.ttf",
+      "sha256": "270bc27f1a669e4117456b0927dd0b4b50036b73454217891d9c45c2d24dda85",
+      "bytes": 125168
+    },
+    {
+      "page": 274,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p274.ttf",
+      "sha256": "4b8f66589ffd8e31390b508d7add2a2179e21255084b5f2456feaadff8f57dab",
+      "bytes": 123128
+    },
+    {
+      "page": 275,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p275.ttf",
+      "sha256": "9ffe7371fb56ea3d63ccc1773157d243c3dca135e6f13d2ddbd732d4265a9f1e",
+      "bytes": 115764
+    },
+    {
+      "page": 276,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p276.ttf",
+      "sha256": "50bc3b91a93eb285ae660879333f6d3e4d7dee51e92613277cbcbdc30319e6ce",
+      "bytes": 114556
+    },
+    {
+      "page": 277,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p277.ttf",
+      "sha256": "a4edbbf43ece4569cd7bc9f84bc310728e3990edbb0a38bf50d4861aeb32b402",
+      "bytes": 110540
+    },
+    {
+      "page": 278,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p278.ttf",
+      "sha256": "b726ff94e4a1046359fcc2c2e05b0ccc6958633245283de6f66e819c3b4099bc",
+      "bytes": 112580
+    },
+    {
+      "page": 279,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p279.ttf",
+      "sha256": "f886b700b7f19dff8b2108b4163b52ad459d0d3acc09be85cd9c6a0c9a0c2c40",
+      "bytes": 108244
+    },
+    {
+      "page": 280,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p280.ttf",
+      "sha256": "ccff5edddb8e1416452bab0184ee61228abb7ee172316fa66284131d4e6d0cbb",
+      "bytes": 113880
+    },
+    {
+      "page": 281,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p281.ttf",
+      "sha256": "94fa1fab2b5d4d19b055f3a821b5b403d05116c4dba711445e96bab0ca669994",
+      "bytes": 115232
+    },
+    {
+      "page": 282,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p282.ttf",
+      "sha256": "9f750842df440a56b0e816884f61182e2fc520dfe6b1733e2ba19a5aa80b74d0",
+      "bytes": 98552
+    },
+    {
+      "page": 283,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p283.ttf",
+      "sha256": "5bfebc293d536b0b52c43b5e8e5198f2811622850db62893a81adea2a0441c1a",
+      "bytes": 123428
+    },
+    {
+      "page": 284,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p284.ttf",
+      "sha256": "cee913abb12a7a9cdb03a3509ffc80082c85b7e607db8bdba26f5cf91f922fd0",
+      "bytes": 119872
+    },
+    {
+      "page": 285,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p285.ttf",
+      "sha256": "e342b100b7bfb4d8a6e3d2e26ddfc5ac817e6f7172d8e602cc0f7bb58ba4c0fe",
+      "bytes": 125984
+    },
+    {
+      "page": 286,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p286.ttf",
+      "sha256": "875cff5f1ae2606c297d69acc9d30aa2eaa95c77053cb0f9d7251f2bd01991a8",
+      "bytes": 128780
+    },
+    {
+      "page": 287,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p287.ttf",
+      "sha256": "651cab4e081224c632c6bba098eb110e3924d8ea0882c4c81f393bb60320006a",
+      "bytes": 122112
+    },
+    {
+      "page": 288,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p288.ttf",
+      "sha256": "035f3ec8b2cd59f45c33be710c3e9039fe9b6f31f77be3aab7e27293a154c2df",
+      "bytes": 116604
+    },
+    {
+      "page": 289,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p289.ttf",
+      "sha256": "138a0f99185e88c251178ee9e3bbf7286bc8b5d01b602c1eeb0a5130dd7babce",
+      "bytes": 114744
+    },
+    {
+      "page": 290,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p290.ttf",
+      "sha256": "62e02b1937f7b2b79caf7398e696081a8545fd3c55fb84309f80c6b179388f78",
+      "bytes": 116012
+    },
+    {
+      "page": 291,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p291.ttf",
+      "sha256": "6634581c6dabaf1318523d032311470c4fa17c1b705a8e9a190dacfec8923641",
+      "bytes": 116572
+    },
+    {
+      "page": 292,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p292.ttf",
+      "sha256": "c7f3f912f2965b1923ba533ba3bf14778dd9410912777ac67f8c4492c9bd70b2",
+      "bytes": 122548
+    },
+    {
+      "page": 293,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p293.ttf",
+      "sha256": "3633b986eb45162d7271ca8b3c2851f929783ada1c5c0e73016d1564204f0be7",
+      "bytes": 112264
+    },
+    {
+      "page": 294,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p294.ttf",
+      "sha256": "43026c0f2c8b1d663ecd0f424c3a5b41b1dbe14c6a9fea349455938d9ab27298",
+      "bytes": 114712
+    },
+    {
+      "page": 295,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p295.ttf",
+      "sha256": "60a344a7dca9c91eb51ec954ade9d66748e78c66e505c20273b6cdc403656805",
+      "bytes": 113048
+    },
+    {
+      "page": 296,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p296.ttf",
+      "sha256": "97639bbae28baf3abd7a3dc67e97b6a9d4fb0a9827e35696dc67c048d7f3fca7",
+      "bytes": 113972
+    },
+    {
+      "page": 297,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p297.ttf",
+      "sha256": "ffaaeb592137c4c4827e7ce69412ac3798da792549d2f2ea345842d7eb91d5af",
+      "bytes": 119776
+    },
+    {
+      "page": 298,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p298.ttf",
+      "sha256": "232446dc1df98b945782fc8aea1e6f7ee291e20a058b49c8a50d59102122def7",
+      "bytes": 123548
+    },
+    {
+      "page": 299,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p299.ttf",
+      "sha256": "51c8c56bd3a3cb0c4bd8c5acc1ab5d46e08c4e012f6dd3e7b855cd9bc49742d6",
+      "bytes": 118432
+    },
+    {
+      "page": 300,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p300.ttf",
+      "sha256": "a1ad04ff6b3537e7701664f87a22dcb829c5cd6f61a97e95d48243b0e100efa7",
+      "bytes": 116584
+    },
+    {
+      "page": 301,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p301.ttf",
+      "sha256": "38824489bcc33d5c56fad1af232522e3b0df3941ad8bf9f1ae6bc8470814c269",
+      "bytes": 113900
+    },
+    {
+      "page": 302,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p302.ttf",
+      "sha256": "b06367f3f1838b38ded28269bca1d3384d2e6c39ad1286ca46289b4761482add",
+      "bytes": 116484
+    },
+    {
+      "page": 303,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p303.ttf",
+      "sha256": "5b0e586132a1d5ae5fbcc10df62aba781cbc61c004afab71b5efb5e3693ee561",
+      "bytes": 121808
+    },
+    {
+      "page": 304,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p304.ttf",
+      "sha256": "dded204096851d84a7ad86b01a35a8b245e0f149aec2f14cb773e75c77a699ef",
+      "bytes": 124808
+    },
+    {
+      "page": 305,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p305.ttf",
+      "sha256": "eb76ed02511befa9f168516204dd6b12fde4c151b62048b1756786182fcb6f4f",
+      "bytes": 90808
+    },
+    {
+      "page": 306,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p306.ttf",
+      "sha256": "192e4d4f3227669139623e97a847e4be8268678de8a7f089a425486b42c5a9d1",
+      "bytes": 108376
+    },
+    {
+      "page": 307,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p307.ttf",
+      "sha256": "fe32c91062e9c9959c4de5b1090dfd050b952f65b45a1c3e5327697585d23613",
+      "bytes": 113872
+    },
+    {
+      "page": 308,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p308.ttf",
+      "sha256": "3f23aebc42068e7555984fbd13bc07400a85274b78bc230d7c4b1e03458c03c0",
+      "bytes": 116104
+    },
+    {
+      "page": 309,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p309.ttf",
+      "sha256": "d6face1e1d76d1cfccedec26afe2852bd338422b207147fe20810e24ed0ff267",
+      "bytes": 119896
+    },
+    {
+      "page": 310,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p310.ttf",
+      "sha256": "4584a001d8bb43d6a4dcdd50c510bb1fde81ddf375c79be685cffa71bf2f0514",
+      "bytes": 115356
+    },
+    {
+      "page": 311,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p311.ttf",
+      "sha256": "3c968b15a9e90efd065b390c10d025c2e5751563a9530e140e2b5e9830eeb356",
+      "bytes": 114348
+    },
+    {
+      "page": 312,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p312.ttf",
+      "sha256": "7e934e6e5533af66699bc609e0b3ed9d831596dbc40a4683693ba32290959b2e",
+      "bytes": 100376
+    },
+    {
+      "page": 313,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p313.ttf",
+      "sha256": "09f5ef5d0ea7a60e3c75c8826a26c187c8eeca8acd2ea0dda12aea53211e1ef8",
+      "bytes": 118116
+    },
+    {
+      "page": 314,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p314.ttf",
+      "sha256": "1be0db8da5bc34c8c59855d1811bf8e19a5a595c12d14c6800a1226316e9a1cc",
+      "bytes": 122352
+    },
+    {
+      "page": 315,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p315.ttf",
+      "sha256": "cc486631e89a682b81318c6f1acc56bfe79f7196cb07e58516c44c3c6ac2a49c",
+      "bytes": 115996
+    },
+    {
+      "page": 316,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p316.ttf",
+      "sha256": "ae92e789341f23ad130479f5534e5adf3e69ed6a6a53305b6528c3afcb103f06",
+      "bytes": 120468
+    },
+    {
+      "page": 317,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p317.ttf",
+      "sha256": "8da82707e7997c227f5669bb466bec9408c35232eb6bd5fe01cc2c04c8ac9988",
+      "bytes": 117216
+    },
+    {
+      "page": 318,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p318.ttf",
+      "sha256": "aa4fc18482177a9440de7b34a20852fab15ab6998a0febfb94c099ea16ea2dea",
+      "bytes": 116476
+    },
+    {
+      "page": 319,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p319.ttf",
+      "sha256": "5d7bedaacd18b4c28ca1bc2dfdc64777f3be53e24a03299a98f5ce903258c7e0",
+      "bytes": 123548
+    },
+    {
+      "page": 320,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p320.ttf",
+      "sha256": "361605f67ae628a8ebdc48a399b1df327b7423e68dc6d1c64f6330925cc28559",
+      "bytes": 116544
+    },
+    {
+      "page": 321,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p321.ttf",
+      "sha256": "a6c39c908d09864dd3fb4b2f9218a1229cab8a0023ecc952b885fc8a602bb28a",
+      "bytes": 123552
+    },
+    {
+      "page": 322,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p322.ttf",
+      "sha256": "4a89654c56ae35e42b6ad231e6a34b7d3c57510011c473b758c83f2fb78c0cd9",
+      "bytes": 100712
+    },
+    {
+      "page": 323,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p323.ttf",
+      "sha256": "60fdb5decdf222dbf307caa3a121382bfc109905399fbbee755d42b050a3001b",
+      "bytes": 122340
+    },
+    {
+      "page": 324,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p324.ttf",
+      "sha256": "34d1d9a9c6e2c7d6106753a829480c397dca1a1b4bc073a9e10356031a784acf",
+      "bytes": 117748
+    },
+    {
+      "page": 325,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p325.ttf",
+      "sha256": "491d4bfc4c2303d5c425002b90c717197020020a71c0fef75d91a57e95da6283",
+      "bytes": 107980
+    },
+    {
+      "page": 326,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p326.ttf",
+      "sha256": "4f938ab29ea456dee0e001a762dd79c152008901cf4e3287e8cb9269d6790325",
+      "bytes": 118436
+    },
+    {
+      "page": 327,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p327.ttf",
+      "sha256": "89cc9b5835b3347f56e5550c3f85d408c95bb8d1e5aec0f527c8ec61343adc87",
+      "bytes": 117072
+    },
+    {
+      "page": 328,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p328.ttf",
+      "sha256": "d0597893047ead42f1abda2d4901ac9edc6ca309c41efe29d9b5bdbec5c2c741",
+      "bytes": 113020
+    },
+    {
+      "page": 329,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p329.ttf",
+      "sha256": "66fbd5c1d4b829e31a8485eaa386ff5cef914b70bef020e5a56ff6a73454bd74",
+      "bytes": 106472
+    },
+    {
+      "page": 330,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p330.ttf",
+      "sha256": "b46101043d2c61f05553db5a43534b3511f9fbef72feebc5541af5606bace635",
+      "bytes": 104996
+    },
+    {
+      "page": 331,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p331.ttf",
+      "sha256": "71f28879b61e695fe745c1f104df4097ebad0bfaed1f32fdcbc412d10e3a79e7",
+      "bytes": 105004
+    },
+    {
+      "page": 332,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p332.ttf",
+      "sha256": "b103c807a9ffadab24d4e05ca33dcfd1a0d60375de2e02ddd6fbfbaf270b3260",
+      "bytes": 106768
+    },
+    {
+      "page": 333,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p333.ttf",
+      "sha256": "84f6225d0badeb5d142d560811429039e3c4fe605271aff83c379b60f4e69720",
+      "bytes": 121116
+    },
+    {
+      "page": 334,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p334.ttf",
+      "sha256": "0ebe2aeab030b65e4473eb770340c4f313e198c1db77e26a9fac6af88f7cfca3",
+      "bytes": 115820
+    },
+    {
+      "page": 335,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p335.ttf",
+      "sha256": "bb1ed5214395525693c611a72e2e628a40eca6c47566653ab8f2565cb8bc24c5",
+      "bytes": 110264
+    },
+    {
+      "page": 336,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p336.ttf",
+      "sha256": "6fa7cd5ac0840a35d5794d919aa2617465fac8996511af2961f5fe712f85e8d6",
+      "bytes": 123328
+    },
+    {
+      "page": 337,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p337.ttf",
+      "sha256": "fdd555bb1693ac288ee6fa0072a8db7cfeefb204c4db9d863298ce65989d3625",
+      "bytes": 117000
+    },
+    {
+      "page": 338,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p338.ttf",
+      "sha256": "4297064c6c0ebce296992e2f1132b5d9e5cb1d4785a5026ddbab84435291c3e8",
+      "bytes": 120312
+    },
+    {
+      "page": 339,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p339.ttf",
+      "sha256": "9917575ae6ffa79a639e3011ac1b56462131f67215c69e3120de8782c234f07b",
+      "bytes": 111128
+    },
+    {
+      "page": 340,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p340.ttf",
+      "sha256": "a43ec0f7ebf910a4aacb2dca85e5d104c253c150bb064593a3746b02a2ec5d50",
+      "bytes": 115972
+    },
+    {
+      "page": 341,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p341.ttf",
+      "sha256": "35887f7f5d5e851ac4341baed19536968cae0658ab92443249887f3cfb976f0d",
+      "bytes": 108364
+    },
+    {
+      "page": 342,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p342.ttf",
+      "sha256": "c17a5649210f44836beb37c4359502d1c27332d176594b2e03e015171de07deb",
+      "bytes": 113104
+    },
+    {
+      "page": 343,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p343.ttf",
+      "sha256": "2133da3d04109948df7110cb29280c9b335063ce6880e5f7991d3cb57c3d26a4",
+      "bytes": 123732
+    },
+    {
+      "page": 344,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p344.ttf",
+      "sha256": "b48018cfc9dcd18c7c85db062f5bf875862cb11721c0ed06d44ca9f0e573c721",
+      "bytes": 128912
+    },
+    {
+      "page": 345,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p345.ttf",
+      "sha256": "ce53fb2c9332e6ce3f80cc83f714c3e9135035c06bf26e587e1725a67e6f99be",
+      "bytes": 127816
+    },
+    {
+      "page": 346,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p346.ttf",
+      "sha256": "5f8424799997ae5ceaec78e587cf9105a945a5b4f7f5ad2c1a2cc1cf3ba8085d",
+      "bytes": 127940
+    },
+    {
+      "page": 347,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p347.ttf",
+      "sha256": "1972dd4ae44922c498d0c76f95ebcd328927eb91a8d93b6363b7f55d8470c794",
+      "bytes": 119144
+    },
+    {
+      "page": 348,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p348.ttf",
+      "sha256": "8e7584c9d5dff85bd85dc128be4a6ced91519c1fb35a4a2ff1939aa74e68b602",
+      "bytes": 119604
+    },
+    {
+      "page": 349,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p349.ttf",
+      "sha256": "cb9653ba4f97617b0765e964dc5f2542b664402a67dfb2039d29553c28199f6e",
+      "bytes": 115172
+    },
+    {
+      "page": 350,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p350.ttf",
+      "sha256": "043c9148c3e17ba3acebf0016c05023e6401b214ba7840315104f0aee37f7976",
+      "bytes": 123528
+    },
+    {
+      "page": 351,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p351.ttf",
+      "sha256": "024c93a1c0f0daf043555ab44dda86ed60d70ec905efa3eb26303348871d9d0c",
+      "bytes": 127592
+    },
+    {
+      "page": 352,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p352.ttf",
+      "sha256": "42d292b67c909fa1de4da6ea67f30ccf736ecb03ec34f9d1ac837fcc50c544d9",
+      "bytes": 127604
+    },
+    {
+      "page": 353,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p353.ttf",
+      "sha256": "6b92e56bca8929bba8a05c8d86312eee065ee79f7e54bf29d05ba298c9937546",
+      "bytes": 118776
+    },
+    {
+      "page": 354,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p354.ttf",
+      "sha256": "5590a024086fe56502bf8d5c1ad91d8d9a11276c6d022a306b866680db6337b9",
+      "bytes": 125404
+    },
+    {
+      "page": 355,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p355.ttf",
+      "sha256": "4a3c7823f5dc715363d993ea0fc72741dd7092bf2c94e5dc06b4c2dd859e69be",
+      "bytes": 126212
+    },
+    {
+      "page": 356,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p356.ttf",
+      "sha256": "675b0ee40de6af110a6ddabe77587b0702ad013cc34080bce658635b2e125566",
+      "bytes": 132368
+    },
+    {
+      "page": 357,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p357.ttf",
+      "sha256": "818d4c3893f7a99a810b41f3b018b54baa31c45b7e6bdde71f72784a67b75aaa",
+      "bytes": 121264
+    },
+    {
+      "page": 358,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p358.ttf",
+      "sha256": "9089c048b9e33274cb8b402b4d00d6435705c9c4e5ad3b272ef435aa62c816f6",
+      "bytes": 108708
+    },
+    {
+      "page": 359,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p359.ttf",
+      "sha256": "2ccb48b166fb68e4f0a2a28157c59ed57a8dc43114ec97ecf9165914618c1110",
+      "bytes": 104752
+    },
+    {
+      "page": 360,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p360.ttf",
+      "sha256": "1f6ecf1a4995d3af36ab49451bd22b2fac09338f4fb1bb48c6cc82ebde8552a6",
+      "bytes": 113684
+    },
+    {
+      "page": 361,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p361.ttf",
+      "sha256": "a0965898015c3c30c78e80c8a633b50e30d973cb766c88cde6ca40b1acd4e4fa",
+      "bytes": 110244
+    },
+    {
+      "page": 362,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p362.ttf",
+      "sha256": "8334188ba3e8e7bc09c9ee7f1ffa4442683c917b10386d8cacb9615c7968f725",
+      "bytes": 120544
+    },
+    {
+      "page": 363,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p363.ttf",
+      "sha256": "3e6bfccc0e54a33d025207ea522a267432c22a8844ffab3baba6bdbd0a734f05",
+      "bytes": 115580
+    },
+    {
+      "page": 364,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p364.ttf",
+      "sha256": "db857e7faa5bddb4e7d6d6d44792cf41cd70ecb97d8c6cb1b2c91c17f4206b7d",
+      "bytes": 119500
+    },
+    {
+      "page": 365,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p365.ttf",
+      "sha256": "ed503043c1c3569f3a6d1158a88add2fcec6006880dac561005edbed0a297e74",
+      "bytes": 115536
+    },
+    {
+      "page": 366,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p366.ttf",
+      "sha256": "90ad6b020bab18bc59a473e24062d9e01d28f7097ce2a56426befa84f07d4cc6",
+      "bytes": 103480
+    },
+    {
+      "page": 367,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p367.ttf",
+      "sha256": "00141aa863e450a20f98eac85e38c3792320e8215526cfbdd87b00e43171f69b",
+      "bytes": 117108
+    },
+    {
+      "page": 368,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p368.ttf",
+      "sha256": "b413a068a9a86270028ab29b81bd347dd6d3b0a0e53fcdf21e7a3da6f95ab0a9",
+      "bytes": 123780
+    },
+    {
+      "page": 369,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p369.ttf",
+      "sha256": "038e18beaefcdf87c99cb971b72ac3f3a78e2f96b611a33ef66137324b29b6d0",
+      "bytes": 130748
+    },
+    {
+      "page": 370,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p370.ttf",
+      "sha256": "b1435a5d50136dbe1459ae2924a8d489f526a1f2490b805633f17614fd7239ef",
+      "bytes": 124180
+    },
+    {
+      "page": 371,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p371.ttf",
+      "sha256": "d47ea79553bc53c683532df739b573f84c24ca944744d248f35a25d883d592e9",
+      "bytes": 132776
+    },
+    {
+      "page": 372,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p372.ttf",
+      "sha256": "19fc0360d26495e385db63bed3a0ef94b965fd6f2b943ed29507856c182dc268",
+      "bytes": 130816
+    },
+    {
+      "page": 373,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p373.ttf",
+      "sha256": "ad317f18341d280522a5da9ed5265da43f6a64c3d11e27a1ea04ed55d1e92d2b",
+      "bytes": 128048
+    },
+    {
+      "page": 374,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p374.ttf",
+      "sha256": "cfd088f5f2ee292f58a143fe4fcb2c0d1681682b8efbdbae5290ed1c2d754ecc",
+      "bytes": 134776
+    },
+    {
+      "page": 375,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p375.ttf",
+      "sha256": "300ff7bf0fa101bdf2fdfb650558e35d9d3c5ed500cb5e3f8349959a30452929",
+      "bytes": 127356
+    },
+    {
+      "page": 376,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p376.ttf",
+      "sha256": "52fd639a44fd63bf5159ca09fbbd5c86728e10d7d8ea52c36fb28eb260866111",
+      "bytes": 117792
+    },
+    {
+      "page": 377,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p377.ttf",
+      "sha256": "7568a4dba1b68c795128d51e8b3160673f96ab015b403143373cc56e74fe302e",
+      "bytes": 121060
+    },
+    {
+      "page": 378,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p378.ttf",
+      "sha256": "652e05d55d02566609dc53b844e60434dd2a31c86aaec0c81036e3745eeb9400",
+      "bytes": 117008
+    },
+    {
+      "page": 379,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p379.ttf",
+      "sha256": "6f8549dd640d77005e8d20288b3e64d63bb62b0147f8afbb3ed42839242c5c6d",
+      "bytes": 125024
+    },
+    {
+      "page": 380,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p380.ttf",
+      "sha256": "b9a2a8ed6d7864606a08d5fd28819ffc02bfa4fbfbb30a62ff569569522f4723",
+      "bytes": 126668
+    },
+    {
+      "page": 381,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p381.ttf",
+      "sha256": "bb00e17e4126d68bac07331ae0a007184b99aae52733dd6d52e2ce0b988b7946",
+      "bytes": 112500
+    },
+    {
+      "page": 382,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p382.ttf",
+      "sha256": "cde1c04b2c2141dd13d1a94d7e751c31f201eaca55dcdf8493c0051d28b0ceb1",
+      "bytes": 111800
+    },
+    {
+      "page": 383,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p383.ttf",
+      "sha256": "26dab99a10b2bf68be4c6a55ffee2282442f7070dfdedd62838d06dd22dae6dd",
+      "bytes": 120840
+    },
+    {
+      "page": 384,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p384.ttf",
+      "sha256": "368fe121e54c79ed8b7c2d645f5861fd3a213097eefe42119b71caa6814d5de8",
+      "bytes": 123396
+    },
+    {
+      "page": 385,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p385.ttf",
+      "sha256": "9bb667e3e2093d86b3330abefc693927518dbd83b5c5dc004aa24e68bffde18a",
+      "bytes": 103564
+    },
+    {
+      "page": 386,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p386.ttf",
+      "sha256": "cf48f2cdb7fe80b64ed234e19454f70a6a165c6daa3c0595c08bf00e1173b33d",
+      "bytes": 110644
+    },
+    {
+      "page": 387,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p387.ttf",
+      "sha256": "a560a7d5c0c25ed6d8ab3f709385bfdaa603174d2e5a1bc83018f37987516d84",
+      "bytes": 122468
+    },
+    {
+      "page": 388,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p388.ttf",
+      "sha256": "a91f0be6c917c3863f2f7eeb7912fd559310d7d5f51201a16aeb0f0684cd9d4e",
+      "bytes": 111676
+    },
+    {
+      "page": 389,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p389.ttf",
+      "sha256": "db7f32348fef20b927bd30d9d4fe8bc6f118b78ecf15b643cfbb4968fa92577a",
+      "bytes": 111716
+    },
+    {
+      "page": 390,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p390.ttf",
+      "sha256": "05f0d4fd8ae534d577d0763feea4b61d2a01fdcb7a083146093286a1a8ada198",
+      "bytes": 111464
+    },
+    {
+      "page": 391,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p391.ttf",
+      "sha256": "66a44032c1a9f2edf19e1b7a5b27cc346c9da3cc821387d6fba49c7bdff103f0",
+      "bytes": 112884
+    },
+    {
+      "page": 392,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p392.ttf",
+      "sha256": "af3409fd00bb3e8fe54ed154e0ba3b1712bc619a4bd11a740e672d5014e116bd",
+      "bytes": 117052
+    },
+    {
+      "page": 393,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p393.ttf",
+      "sha256": "70540335559c1758af0ee23264a4e2bb388b219dc10078a175bcdd77a2c3e3c2",
+      "bytes": 120704
+    },
+    {
+      "page": 394,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p394.ttf",
+      "sha256": "bb03edd8c2dd712d4388605ac9cf0734d60c4053dc2defeb92ec2db6c64b2f97",
+      "bytes": 112760
+    },
+    {
+      "page": 395,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p395.ttf",
+      "sha256": "15a6ac91a95e71da65879dd41dd01e0de1db676e6e12abe335052f3f910aa920",
+      "bytes": 114972
+    },
+    {
+      "page": 396,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p396.ttf",
+      "sha256": "32e45c320499a8b02d9b74703b381e3fadc97f0d948568dbf0fdb9e0da81b07e",
+      "bytes": 103140
+    },
+    {
+      "page": 397,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p397.ttf",
+      "sha256": "d69b596c75f910b0815f685ac9bae4d2855830b9d7833b0b2403a6678d8d6bce",
+      "bytes": 114340
+    },
+    {
+      "page": 398,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p398.ttf",
+      "sha256": "e399a37d7696959e47392baddf2f1065b541af43d3aa29e47d0decbe99b34bbd",
+      "bytes": 114088
+    },
+    {
+      "page": 399,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p399.ttf",
+      "sha256": "f88a6a57547648ac45fe36a1e99057461e1df50a24c0ad50d17b95d9c70a5ee8",
+      "bytes": 108036
+    },
+    {
+      "page": 400,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p400.ttf",
+      "sha256": "9567d628d48bdaf04034d57d0189bf8f6fae2223ff96880d7774709b77424eb5",
+      "bytes": 105804
+    },
+    {
+      "page": 401,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p401.ttf",
+      "sha256": "43029b0f5bab7ef1aead005eb2534230f5409c82368d8245fe9a035e756f5918",
+      "bytes": 106252
+    },
+    {
+      "page": 402,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p402.ttf",
+      "sha256": "084ab64947398743cf05de04244b92423e12e77622cff3c053069006f851d433",
+      "bytes": 110144
+    },
+    {
+      "page": 403,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p403.ttf",
+      "sha256": "88bf32ffb38f7127073f2b0d2853db3295acf87065e06b7071f92b541d819f81",
+      "bytes": 123988
+    },
+    {
+      "page": 404,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p404.ttf",
+      "sha256": "c25bbd08f29de8667b9acc2f8bed756eae1063a75131a57717bd36f972ef2531",
+      "bytes": 101808
+    },
+    {
+      "page": 405,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p405.ttf",
+      "sha256": "7bd65b1a10ba3c1de661f6e2278f029db543fd0eb3fae2e5349a709162e3898c",
+      "bytes": 118336
+    },
+    {
+      "page": 406,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p406.ttf",
+      "sha256": "bc2e2ccf9831bccffafc5b2c6d07bc267dd7eb6ac3c4348e719be053ee021c5c",
+      "bytes": 111872
+    },
+    {
+      "page": 407,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p407.ttf",
+      "sha256": "85489ba8fa661d3c20d068b6e9cddb0d58c107aeadd67ff65ab4778f6b3b6306",
+      "bytes": 114004
+    },
+    {
+      "page": 408,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p408.ttf",
+      "sha256": "3f994cec7fc8fdee5c94c6210fad3380c8cfb90860ed1bddeabeb409c10dcf46",
+      "bytes": 123844
+    },
+    {
+      "page": 409,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p409.ttf",
+      "sha256": "02666a672def7cb291a3d36ff82152a5e76413de58733165a5e0089bfdee9f55",
+      "bytes": 120288
+    },
+    {
+      "page": 410,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p410.ttf",
+      "sha256": "d3224d50fabe5ed390f8be02b92003527d158954f4ebf49fbd766fa03175abb8",
+      "bytes": 118992
+    },
+    {
+      "page": 411,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p411.ttf",
+      "sha256": "f45f093604f7f60863e1e189d4307e420a7cf4124a922acf9a3390e5b273c926",
+      "bytes": 104336
+    },
+    {
+      "page": 412,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p412.ttf",
+      "sha256": "37ba13679f0f1ea417a46dc14e6e8cc8e1d908efa05a87a0c28ebc7bdfd44705",
+      "bytes": 119324
+    },
+    {
+      "page": 413,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p413.ttf",
+      "sha256": "7740a396d08c4be4a06fe10b4bd7ddfd1c1507609b30a622d315ac6ae3abd3ba",
+      "bytes": 121028
+    },
+    {
+      "page": 414,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p414.ttf",
+      "sha256": "36a1edca6fecfe0741f1e0fed53ccbacb10ed1a0877cb8b7dc0470e377000e84",
+      "bytes": 112908
+    },
+    {
+      "page": 415,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p415.ttf",
+      "sha256": "f6dd64ca9954711e64adaf349117ee67f5de9a5f0f6a532bceb2374c8866274a",
+      "bytes": 112060
+    },
+    {
+      "page": 416,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p416.ttf",
+      "sha256": "fdd61b6e6743b8fe44a26c197b4329e138c1f146e99aa1363c6b2c592c9fdb3f",
+      "bytes": 116124
+    },
+    {
+      "page": 417,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p417.ttf",
+      "sha256": "e31e75a524bcc8d77814f3d5c9b047c1c900707bf36975501aa26615047fe0e7",
+      "bytes": 110060
+    },
+    {
+      "page": 418,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p418.ttf",
+      "sha256": "e3020ba96c9429a8e53ea3d5101f8864b21a13358acea7be46bde208effcc021",
+      "bytes": 109492
+    },
+    {
+      "page": 419,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p419.ttf",
+      "sha256": "5af42b3aca59d2a8c32df685ab9843f03add6dd95944be54e0862cf975af03d4",
+      "bytes": 122708
+    },
+    {
+      "page": 420,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p420.ttf",
+      "sha256": "2fe6a514d76982f4f90903c26f073aad8f4f775375fc8966ced30a899fca4d14",
+      "bytes": 124700
+    },
+    {
+      "page": 421,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p421.ttf",
+      "sha256": "68235a11ea862c8860c1a5e9ea51096d80fb6d11cf6ffbef69673de51ddd4366",
+      "bytes": 119300
+    },
+    {
+      "page": 422,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p422.ttf",
+      "sha256": "7362fd85dc960c77156cd2caa1fdef18b93d81dd920e009de55b9f4c6d23ce89",
+      "bytes": 113436
+    },
+    {
+      "page": 423,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p423.ttf",
+      "sha256": "1a76ddc94421d32682b1731e5c3249f92de9a01a6327c4b721c5435841eedc2f",
+      "bytes": 123272
+    },
+    {
+      "page": 424,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p424.ttf",
+      "sha256": "6520e5c008ee2c0a8c786add0593ad044a66216d7fe35374c48046b32f0cb3e7",
+      "bytes": 117016
+    },
+    {
+      "page": 425,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p425.ttf",
+      "sha256": "1f07b4ab6a91bbffe4b0cb1664fe812324a44681bdf8a84005d0aef2d94737b3",
+      "bytes": 115712
+    },
+    {
+      "page": 426,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p426.ttf",
+      "sha256": "82da161d638bae23b7f020e1ec1e6379d94017579f4e3947cd9de8bc5075d4a4",
+      "bytes": 120852
+    },
+    {
+      "page": 427,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p427.ttf",
+      "sha256": "75eb518f22ac1de95e9300a6384e481ae5496bbf40b61d8fdf4ae9a0dc69c0c7",
+      "bytes": 122964
+    },
+    {
+      "page": 428,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p428.ttf",
+      "sha256": "1f279d1ab05dbd83399e0cd0f364ae937eb14384a4444b7dd0971b9daceee3e9",
+      "bytes": 102008
+    },
+    {
+      "page": 429,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p429.ttf",
+      "sha256": "a4e19a79d781b7e92783c463e855ba4aba9a4b851637d14ba132f1c457c18840",
+      "bytes": 119596
+    },
+    {
+      "page": 430,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p430.ttf",
+      "sha256": "6c166c3a3edf2957af290733fd78587c3a35d6174dffa0e47a766478db48e646",
+      "bytes": 116564
+    },
+    {
+      "page": 431,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p431.ttf",
+      "sha256": "a4b73fab07e22706cec69e1438353e6dc5b7d4e138d6ed5e059c28092e4e8e9f",
+      "bytes": 116020
+    },
+    {
+      "page": 432,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p432.ttf",
+      "sha256": "6269542898ccf889bafba3e773751880c48758afbaee783cda0a089306b8e934",
+      "bytes": 120288
+    },
+    {
+      "page": 433,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p433.ttf",
+      "sha256": "65c1367bb8bed906b139e9ad07aa5d14454a32b01732ed1e903562527da19438",
+      "bytes": 124360
+    },
+    {
+      "page": 434,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p434.ttf",
+      "sha256": "7ed286d383ce765a4914c7eae8d8e52d50103eecbe6e7436dacf0297b6f496d0",
+      "bytes": 107372
+    },
+    {
+      "page": 435,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p435.ttf",
+      "sha256": "aac7e5ab80e895cda57edb8623e4b1f60bbb4f6ba9fe1c51957dcb21e9bf119a",
+      "bytes": 130096
+    },
+    {
+      "page": 436,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p436.ttf",
+      "sha256": "e6e690a6154410cc3744d394bccd491e87b01f145be09d5f13d049510a6ea8e8",
+      "bytes": 115772
+    },
+    {
+      "page": 437,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p437.ttf",
+      "sha256": "a4f77ca6d10594e99d5a519eb5b89a5ad022c27ef421769f50d30e7138c56162",
+      "bytes": 118760
+    },
+    {
+      "page": 438,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p438.ttf",
+      "sha256": "476439c19db01f5ebd0fdc32543095b57a44d0b6fd46d3340254d9745c61681d",
+      "bytes": 113444
+    },
+    {
+      "page": 439,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p439.ttf",
+      "sha256": "5c8d81250d556b8e63d8acc3ed43572713e891017a928441758a5e50cfdd02d4",
+      "bytes": 123884
+    },
+    {
+      "page": 440,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p440.ttf",
+      "sha256": "0c01a79a7e800cd3d20cc28c34f7efefa7271904604b7373bc3d6ab5774a9b76",
+      "bytes": 102268
+    },
+    {
+      "page": 441,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p441.ttf",
+      "sha256": "d74efc35cecd89257858557f0de017e542e85644d515a96689946ec7a7ba1234",
+      "bytes": 119612
+    },
+    {
+      "page": 442,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p442.ttf",
+      "sha256": "f07723dd6f53b9324179e4849a8ba961c400809cd9bb872972af9b165d466ede",
+      "bytes": 118136
+    },
+    {
+      "page": 443,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p443.ttf",
+      "sha256": "d211df7f52f04a52031098f1e61583c3af860a3d01fe0ec40749c7d2f89444d4",
+      "bytes": 122340
+    },
+    {
+      "page": 444,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p444.ttf",
+      "sha256": "8f4eb7cd5ffed60030ab4778f09710220083495e7dabb222b483a493ed22b674",
+      "bytes": 118268
+    },
+    {
+      "page": 445,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p445.ttf",
+      "sha256": "1bf2ac5fc16590891ce760e409a7265fe89c681433d3a3b36fcf3f85263dcb86",
+      "bytes": 109444
+    },
+    {
+      "page": 446,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p446.ttf",
+      "sha256": "bea7ae14b24d4bd36f3384d9e240fff9bbe5b9a097ead6acfa7a625f27c66add",
+      "bytes": 124640
+    },
+    {
+      "page": 447,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p447.ttf",
+      "sha256": "dabdab131b983aa63c3e9a39f5f432225d0616407d7406b18320adac4c42d8b1",
+      "bytes": 131604
+    },
+    {
+      "page": 448,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p448.ttf",
+      "sha256": "423358003facc19d3b565d71bad2ab4d9d271f3f806693b194251581620cbb61",
+      "bytes": 126356
+    },
+    {
+      "page": 449,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p449.ttf",
+      "sha256": "3efa63eff255b07fe6054e8052d60b4d2e6d5af6c88c12bf01fdc11d223329b6",
+      "bytes": 128812
+    },
+    {
+      "page": 450,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p450.ttf",
+      "sha256": "2d053714935c0727cf3ee08651546dbad978f44900cc64d90705fd9352979fc6",
+      "bytes": 119424
+    },
+    {
+      "page": 451,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p451.ttf",
+      "sha256": "37bd9f53d1cf56e1db237e2e77a0eae5ae7630e17a65a872727f7439a6499581",
+      "bytes": 128512
+    },
+    {
+      "page": 452,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p452.ttf",
+      "sha256": "47ab6d9b8f937310e770c164ed308e1fed9f2c9453de970fb535cb92a65e8b94",
+      "bytes": 126364
+    },
+    {
+      "page": 453,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p453.ttf",
+      "sha256": "be694408a7e1aa8b248914547573037922873c7842182e7df8271c2b1a0e7ccc",
+      "bytes": 118956
+    },
+    {
+      "page": 454,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p454.ttf",
+      "sha256": "a6beedab258a3e919023c446b68ab3ed23a998f9c5f00982c8da367a2b69f0cd",
+      "bytes": 124732
+    },
+    {
+      "page": 455,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p455.ttf",
+      "sha256": "627d093e505627c956398992cb1943f65e2bbe8f11ad68964fe350ad49ff29c1",
+      "bytes": 127448
+    },
+    {
+      "page": 456,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p456.ttf",
+      "sha256": "69298b3a21f76772a71cd1c76404747982d88b65c49a6f44c6f1c98713e2218f",
+      "bytes": 126428
+    },
+    {
+      "page": 457,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p457.ttf",
+      "sha256": "536383a92b8aa7b298493dc71701dbbdf78921ccccd3fa6c008471563a6eabd6",
+      "bytes": 132692
+    },
+    {
+      "page": 458,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p458.ttf",
+      "sha256": "7c9fb954b127510b694c7d4ed97851a51e306bcbb9f3fe66f47acd4934a17fd7",
+      "bytes": 104300
+    },
+    {
+      "page": 459,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p459.ttf",
+      "sha256": "1038ef40fc9ec156e445033d2338fd6a53c8f4f7b7f812e7cbc9d438ebd7f7b5",
+      "bytes": 122468
+    },
+    {
+      "page": 460,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p460.ttf",
+      "sha256": "f88840ee98ae05f6e5d5c9b57b4e917a937f8c36e342bd268d358d8b79c3e261",
+      "bytes": 128428
+    },
+    {
+      "page": 461,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p461.ttf",
+      "sha256": "bd8fd30cc5b88a1e817913a52cce964f50fded9121c42a2c8cb1a065dbd9343e",
+      "bytes": 120448
+    },
+    {
+      "page": 462,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p462.ttf",
+      "sha256": "810b7ae18fd996e0175bfade390052c0118edac41e4ffe7b1baa051d006e9b50",
+      "bytes": 112344
+    },
+    {
+      "page": 463,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p463.ttf",
+      "sha256": "f0e2837f6999e7e8d7b4b85d21cc22a3286184cf28bfde9ca73364bd53160119",
+      "bytes": 112212
+    },
+    {
+      "page": 464,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p464.ttf",
+      "sha256": "9eef310ef039c7582b24de29b8c2a3a195f6fc2736ee80a02865601fb798b28d",
+      "bytes": 116264
+    },
+    {
+      "page": 465,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p465.ttf",
+      "sha256": "8cd10d54b4507c7fce8b59623c7a934f430bb105a72e0a86bc9b19de218368bb",
+      "bytes": 113012
+    },
+    {
+      "page": 466,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p466.ttf",
+      "sha256": "62bcf4a86038ba09df8b21633f193a9be833cca5b3270c76c3d659f61015d19c",
+      "bytes": 114240
+    },
+    {
+      "page": 467,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p467.ttf",
+      "sha256": "2e513ea001651812d799c59cf23d6c1093865cf1090294a152e97013983e7771",
+      "bytes": 103348
+    },
+    {
+      "page": 468,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p468.ttf",
+      "sha256": "377a298b217437d7f935ebf2f8c95c264b9c12a04e386cadc088917b1dead6e8",
+      "bytes": 114212
+    },
+    {
+      "page": 469,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p469.ttf",
+      "sha256": "dde1ee621095ff65f03a52a2d89bf6a0c9acce4fe9a771d07c535f0f9d90844a",
+      "bytes": 115056
+    },
+    {
+      "page": 470,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p470.ttf",
+      "sha256": "d3048646dc18794d04d496538d516e204e3c7c73495b2aae9b1d426f5ad31288",
+      "bytes": 116284
+    },
+    {
+      "page": 471,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p471.ttf",
+      "sha256": "9020dfc89f8f3cc04847a316cfcb51706d24a75b9902d25e6743f31673d734eb",
+      "bytes": 109772
+    },
+    {
+      "page": 472,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p472.ttf",
+      "sha256": "fc5d525d7ba5528f1e6f61dc597b69fdbc5a4f1d41e83d8f6c79933e56beb4f8",
+      "bytes": 114336
+    },
+    {
+      "page": 473,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p473.ttf",
+      "sha256": "6f6afb34feacfaa140b4933ff8cff1b93564357ac3f6b20d432c6e0dc0df229b",
+      "bytes": 108040
+    },
+    {
+      "page": 474,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p474.ttf",
+      "sha256": "98daa1fca84a7b4a95919272a4df92dddbf97ad40df99c4633bb055c992f9a7f",
+      "bytes": 107648
+    },
+    {
+      "page": 475,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p475.ttf",
+      "sha256": "b5b8f24836f71bca1d9e73e0c5b668b77d5f85e416e223da158c1f35ab5ed7e7",
+      "bytes": 118180
+    },
+    {
+      "page": 476,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p476.ttf",
+      "sha256": "07498505f479aea911816c4ba982fd9d9edf3d8b365000cf1410ae549c74bc68",
+      "bytes": 111960
+    },
+    {
+      "page": 477,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p477.ttf",
+      "sha256": "f188a4de933001583ae9217b37ec83b91f73faca213e0233cc7ee02b9c7c44fe",
+      "bytes": 109312
+    },
+    {
+      "page": 478,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p478.ttf",
+      "sha256": "a1702c1859e980b0dc156e95ea07620ec51bfaf6aea9d6979fde745132345a3a",
+      "bytes": 123416
+    },
+    {
+      "page": 479,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p479.ttf",
+      "sha256": "709b3c8a619ead5f763bd4bca51ff4464594244a527c817f6d5144fa7dbeee52",
+      "bytes": 122396
+    },
+    {
+      "page": 480,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p480.ttf",
+      "sha256": "1f48f4738480bc5e1369efda0ff9b1639c97a97536688017c2a142a8f84bec00",
+      "bytes": 115564
+    },
+    {
+      "page": 481,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p481.ttf",
+      "sha256": "b8e4a84004bec69d371f74410b264d249edccb840701d3db33696f925afdec6d",
+      "bytes": 120996
+    },
+    {
+      "page": 482,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p482.ttf",
+      "sha256": "2d6fd0c594e67631d1ec58a5b75ebc0a79f743c449336fba7909b43fb23d7f48",
+      "bytes": 116864
+    },
+    {
+      "page": 483,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p483.ttf",
+      "sha256": "3673b29f67894b37e3647eaf67f44c2a4d4a846c628b4c0068b91d2d57f7b82e",
+      "bytes": 108208
+    },
+    {
+      "page": 484,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p484.ttf",
+      "sha256": "6063dab343d45b36b96863d8a67e7f006bbbb0fada695393278b2eb2e8c91b9c",
+      "bytes": 118560
+    },
+    {
+      "page": 485,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p485.ttf",
+      "sha256": "413171d458b61e6c3e34898cfe5a311aa9e47bd45fee692191ae1a1851319f96",
+      "bytes": 111976
+    },
+    {
+      "page": 486,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p486.ttf",
+      "sha256": "bc57d9ba80179ab20c80a26c5315b0b21ac5e75756a7b462ebf4ec0d3258b45c",
+      "bytes": 123768
+    },
+    {
+      "page": 487,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p487.ttf",
+      "sha256": "2e281d891454005dfc2536da5a2fb130d6a3275e3c3c81bd51e085728fa0c7c5",
+      "bytes": 129048
+    },
+    {
+      "page": 488,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p488.ttf",
+      "sha256": "ed050a3f822558e922cc12770513856fa0b76bd5cb690966b78fb74a45c97047",
+      "bytes": 118972
+    },
+    {
+      "page": 489,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p489.ttf",
+      "sha256": "984294fc06a9e40e523bfe9b533e2383a0ca2e0da0fbb731074d5d6f3b26314f",
+      "bytes": 99356
+    },
+    {
+      "page": 490,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p490.ttf",
+      "sha256": "2c62b9b5e6cc5178275c77544c21e4db793bbc426c3eb148d6a3191a67aef1b8",
+      "bytes": 119288
+    },
+    {
+      "page": 491,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p491.ttf",
+      "sha256": "d86fe9d9a14ae358d94eb26741b2e0453d4869bc6e0c48674588cf1c9891cde9",
+      "bytes": 124524
+    },
+    {
+      "page": 492,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p492.ttf",
+      "sha256": "900f076a5ec9cdf2a30427da502992d41553ca28cdf3a2fb5ebf7b11190fea17",
+      "bytes": 121296
+    },
+    {
+      "page": 493,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p493.ttf",
+      "sha256": "71c92d4b6517e4d388933c3208431ce5244d9ac0f40eeb52252c04497920fa32",
+      "bytes": 118020
+    },
+    {
+      "page": 494,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p494.ttf",
+      "sha256": "cbf6fe2f55ec606e4811318b434491e6d194f64463f8fc788e33151496eeed51",
+      "bytes": 119768
+    },
+    {
+      "page": 495,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p495.ttf",
+      "sha256": "64819edcc95adcfbc15176154a5277a33db66175479ce86fda5967e710ea439c",
+      "bytes": 125016
+    },
+    {
+      "page": 496,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p496.ttf",
+      "sha256": "7c990fa00c34b7302fc18b904b0efacef269489f091b20cd07305cab9d823793",
+      "bytes": 109016
+    },
+    {
+      "page": 497,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p497.ttf",
+      "sha256": "a557565b980cbb89b83bbcae04dc994189c389184e6da73431326cc19ad56a06",
+      "bytes": 127784
+    },
+    {
+      "page": 498,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p498.ttf",
+      "sha256": "869040883ba961c30902a3e444059be3aa257fdec8098f414ec8fe0bbe8d68bd",
+      "bytes": 107156
+    },
+    {
+      "page": 499,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p499.ttf",
+      "sha256": "e4f42edea4a302fba3622587f4c1ef3247e6e6bb1784fc285050f029bf15b105",
+      "bytes": 121840
+    },
+    {
+      "page": 500,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p500.ttf",
+      "sha256": "5cf009d4ca9e6ec3ade26e54cc9baf6cdbe3a5ec062691129ce10b4f949d83b0",
+      "bytes": 117552
+    },
+    {
+      "page": 501,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p501.ttf",
+      "sha256": "7592e6801114787b29b3f005a2949bdc804bb12f3564d8dbc8b703b84db42e70",
+      "bytes": 132392
+    },
+    {
+      "page": 502,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p502.ttf",
+      "sha256": "04abfb442b0fc5dba10c5f5cce12144e8360201439ff6591766f22af74faefc7",
+      "bytes": 107212
+    },
+    {
+      "page": 503,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p503.ttf",
+      "sha256": "e9ea1749fea3b312a7568b3bb5302558956c256eba68ba71ad04a95f603dfc9c",
+      "bytes": 124296
+    },
+    {
+      "page": 504,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p504.ttf",
+      "sha256": "5233103000a32fadd2c6680e55bb0506a5c039cdf5c65cf764d3d2885ae74df1",
+      "bytes": 125380
+    },
+    {
+      "page": 505,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p505.ttf",
+      "sha256": "480f1a70c7b513c7ae5cbed22d73ad6565ee9366f78bd836ef0e2df0748bd73b",
+      "bytes": 120300
+    },
+    {
+      "page": 506,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p506.ttf",
+      "sha256": "7c50636117181fb6912dc08ff179702cc6e695e8e256d74e354a3b2cca39737a",
+      "bytes": 112980
+    },
+    {
+      "page": 507,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p507.ttf",
+      "sha256": "3fc4a2b1ceb8622d3cecdc92118854ac1b4f1729eb1400078f77ebaa15abb99e",
+      "bytes": 125296
+    },
+    {
+      "page": 508,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p508.ttf",
+      "sha256": "5df6802beacfb4602e87b5233351b40ac348350194f0a56680c56d28ab68a5c3",
+      "bytes": 131564
+    },
+    {
+      "page": 509,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p509.ttf",
+      "sha256": "7cc0613f60b1302a50257d4fa22a020c1fc60a014e00e917a6f548317212af8c",
+      "bytes": 118184
+    },
+    {
+      "page": 510,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p510.ttf",
+      "sha256": "cbea554f01d0b8d7f80b080cea3a9a67f8c85e9da741332ee965ff9ba233c727",
+      "bytes": 124428
+    },
+    {
+      "page": 511,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p511.ttf",
+      "sha256": "79b5ff5304a62863e11404fb13d9730c32aab3e2f85f9b3745dfb65c53f7d3c8",
+      "bytes": 105072
+    },
+    {
+      "page": 512,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p512.ttf",
+      "sha256": "4ea0d3abfb01c7a0eaf387deb2cafaf13b18db8f03a26de817e4bf2a7937a454",
+      "bytes": 117856
+    },
+    {
+      "page": 513,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p513.ttf",
+      "sha256": "47d48756f3bb8b5240577d7aad0c581df3de306bb67cdc4e1b759eaede2496f0",
+      "bytes": 119724
+    },
+    {
+      "page": 514,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p514.ttf",
+      "sha256": "f0805a5baf3c09203be9bc6d2b4ac0e2e90cceff29c92ed65c8d81d4026fda57",
+      "bytes": 115348
+    },
+    {
+      "page": 515,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p515.ttf",
+      "sha256": "535516ae4e4072570c0d96a2994fb7e86baa58ad45e9a414993cddf56650d033",
+      "bytes": 109772
+    },
+    {
+      "page": 516,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p516.ttf",
+      "sha256": "6d268186a063173bd90d4a4a4b2aa23eca2708b75b7bfbea6d996cfd5aab92ce",
+      "bytes": 128772
+    },
+    {
+      "page": 517,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p517.ttf",
+      "sha256": "303276565d457e9a08f1a74af5cd690ce356289cc39fcc145c1eb6458ff02089",
+      "bytes": 124528
+    },
+    {
+      "page": 518,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p518.ttf",
+      "sha256": "da495d3b443079e366c1220425834c34bacd7f9144a5603f1bb3661adad9631f",
+      "bytes": 111324
+    },
+    {
+      "page": 519,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p519.ttf",
+      "sha256": "694ede07e90f3034340ef55eeac5fc76aa82f39d3acaa9294740ee824f2e6e2f",
+      "bytes": 131936
+    },
+    {
+      "page": 520,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p520.ttf",
+      "sha256": "2bbb5b90a851ca76a42b553f68b943270c20eefbbf140bf0a3b6b57740e87b33",
+      "bytes": 106376
+    },
+    {
+      "page": 521,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p521.ttf",
+      "sha256": "89514a3401eaee435ae5f30a34af123089bdad2ee6305c4855c527743e425b75",
+      "bytes": 132776
+    },
+    {
+      "page": 522,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p522.ttf",
+      "sha256": "cb3930c3a29b4ddf8b35ce439bd8f41430682bdbe8b2737cc462149129ae4758",
+      "bytes": 131180
+    },
+    {
+      "page": 523,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p523.ttf",
+      "sha256": "873a99da69bfc895a8bfa6751d10f62316d321c4dc9a7a438f0cbe1b970b1c78",
+      "bytes": 111700
+    },
+    {
+      "page": 524,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p524.ttf",
+      "sha256": "e2501e12cf8802ecfa586ca357c94bc939745fbf29c0acb0db8a2fb4b6f30c41",
+      "bytes": 125796
+    },
+    {
+      "page": 525,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p525.ttf",
+      "sha256": "c802e1bbf031e63aba0155dbdf98cb935329a33669f8ddb554697e37fd49c72d",
+      "bytes": 123708
+    },
+    {
+      "page": 526,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p526.ttf",
+      "sha256": "76f1e39a89d05bdf66aa98c8d7fc9628a6e264834eec321a0fdd83c10bd76078",
+      "bytes": 123092
+    },
+    {
+      "page": 527,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p527.ttf",
+      "sha256": "ee1192c43c0b2f45627f8b33c3aeb0d3025f68a69bf4d67c138f4c48f8afc5a2",
+      "bytes": 131312
+    },
+    {
+      "page": 528,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p528.ttf",
+      "sha256": "affb6d129b01c669e26c3956c5f184dcd1095a6af149ca62da5ac9462bc05d7a",
+      "bytes": 116040
+    },
+    {
+      "page": 529,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p529.ttf",
+      "sha256": "0958dce945983821a504af71e7b8c575619d512d0025686d5354f5be875e525c",
+      "bytes": 127704
+    },
+    {
+      "page": 530,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p530.ttf",
+      "sha256": "bf335169b0c14e720c63e5363cec6661dfdc1327e3be40f402e9a73d48f8388a",
+      "bytes": 131808
+    },
+    {
+      "page": 531,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p531.ttf",
+      "sha256": "c9f1d94c299941b884a4675ce10017ec4d08e6fc4bfbb01f183e6dffda61b801",
+      "bytes": 103468
+    },
+    {
+      "page": 532,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p532.ttf",
+      "sha256": "95eb76196dbe21be4aaa0c1faf84607330cabc20be612bdf348a522605bf4460",
+      "bytes": 132384
+    },
+    {
+      "page": 533,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p533.ttf",
+      "sha256": "8e08d335f2a2b50eef2724408da59d1597fd46024e3178fd8258c9f68a0b1b2a",
+      "bytes": 129660
+    },
+    {
+      "page": 534,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p534.ttf",
+      "sha256": "7a2dba79f2f28b6f52f3c392b2a171af3ef01c535ef942beedf8e1fcbc0935c7",
+      "bytes": 115736
+    },
+    {
+      "page": 535,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p535.ttf",
+      "sha256": "c5b9d7ec8e786357f6b4f332cb64b563b93e77df17b61278139ae8d56a5a2faa",
+      "bytes": 134296
+    },
+    {
+      "page": 536,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p536.ttf",
+      "sha256": "765ffbd2dc90845b58115c73daa1eff53899f263b5d7bbd0c86f24cc593fa5d8",
+      "bytes": 134272
+    },
+    {
+      "page": 537,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p537.ttf",
+      "sha256": "a86401ddf9e0b56a11e738758b6fa7d7ae7dcbfd61d13723e44fa4c485b57d0f",
+      "bytes": 113724
+    },
+    {
+      "page": 538,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p538.ttf",
+      "sha256": "3e8908ae5daecd168533a160bb96f3ab1acc329ebca077d13e03ba6115831e1e",
+      "bytes": 123884
+    },
+    {
+      "page": 539,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p539.ttf",
+      "sha256": "6cabb032f8100190aab6eae35c5c27cbe524585cf44dceb28b38eb2171befd3d",
+      "bytes": 128204
+    },
+    {
+      "page": 540,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p540.ttf",
+      "sha256": "98d96d8dd7c496e659abe1f856f13f19881d13f61a58fac84c81aa3642399971",
+      "bytes": 121400
+    },
+    {
+      "page": 541,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p541.ttf",
+      "sha256": "ddd82c8720af693c7372b4f6d4317fbf076e668d7aeac96142ecfbd9e04eb3d5",
+      "bytes": 116496
+    },
+    {
+      "page": 542,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p542.ttf",
+      "sha256": "c3c118082091b66c05318aa7516669d290d24c54b75bb609ea60acd42009df2b",
+      "bytes": 106976
+    },
+    {
+      "page": 543,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p543.ttf",
+      "sha256": "0dffb4e61cbae0ddbb0bf6964ce25a30402250aa14af3f883750cde978831bfc",
+      "bytes": 124940
+    },
+    {
+      "page": 544,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p544.ttf",
+      "sha256": "292727960cf383e18f955b13169a269e53cc9ea80efb67feb5c41a1bf4578da5",
+      "bytes": 132652
+    },
+    {
+      "page": 545,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p545.ttf",
+      "sha256": "219838caaa45310dccf957bf6ffeb0b39453b597fb963ea1c4a4f24d0313b5f1",
+      "bytes": 103520
+    },
+    {
+      "page": 546,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p546.ttf",
+      "sha256": "2969734616365e46dcd8ffc8b9ce24192f6de4c4039049ac46973ff3fcf46625",
+      "bytes": 120640
+    },
+    {
+      "page": 547,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p547.ttf",
+      "sha256": "3a55d60a2fd362ca3c27eb290bc670316de09e5a7fb663f187724689593b14b9",
+      "bytes": 117752
+    },
+    {
+      "page": 548,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p548.ttf",
+      "sha256": "b254755a68c8030571db9aad77bd4ff0ebf11d0992448f354b2d6ff436a212be",
+      "bytes": 110756
+    },
+    {
+      "page": 549,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p549.ttf",
+      "sha256": "9f6868ffb7c593b0c0f42ad9309a4f2b646ab3a471fc67db49b6c71d0ae00c7b",
+      "bytes": 120232
+    },
+    {
+      "page": 550,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p550.ttf",
+      "sha256": "643222518b422f738a5e43b3ec3b53a718779eaf0a07b4e1f967deda26a06397",
+      "bytes": 133672
+    },
+    {
+      "page": 551,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p551.ttf",
+      "sha256": "a511d87154cc3ba84a2efc7b3aa110a7d63293a8619d41b703f64fae5f034ded",
+      "bytes": 106224
+    },
+    {
+      "page": 552,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p552.ttf",
+      "sha256": "d8d4b47ffc7fa0e7a544127920287683f35cf870bc33d1959caeec553206d0c1",
+      "bytes": 137400
+    },
+    {
+      "page": 553,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p553.ttf",
+      "sha256": "88462ca95864cc6ac3c9e6013fc3be4aab99d6a5a50bac8e5cf0d065f7c20b54",
+      "bytes": 105880
+    },
+    {
+      "page": 554,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p554.ttf",
+      "sha256": "1a347bb21048c366a9f5c8ad965dc0aaa23de04a5f1ef35e19bcd173ae868e12",
+      "bytes": 109320
+    },
+    {
+      "page": 555,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p555.ttf",
+      "sha256": "f2120f63fbb5ef0b266db84158febe15daddfd052ddda7a0a30cfc14f917e9b4",
+      "bytes": 111212
+    },
+    {
+      "page": 556,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p556.ttf",
+      "sha256": "4ed953dc94d678bb591000ec178a23047c53bf518c862ae634b10518234bccd5",
+      "bytes": 122528
+    },
+    {
+      "page": 557,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p557.ttf",
+      "sha256": "7583808a6b58d05b2185dd713da8e64e42a422813eaf30855c36af5c6edc8e57",
+      "bytes": 108048
+    },
+    {
+      "page": 558,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p558.ttf",
+      "sha256": "d3bd9828701b80219cc0178bd5b27fb86d76d3d5ecbef205511fd5d8f94a3313",
+      "bytes": 116912
+    },
+    {
+      "page": 559,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p559.ttf",
+      "sha256": "c034aa1c326ac14b31f8cbdf39fdbdb96eea219fda18dd86860dec297692dbd6",
+      "bytes": 130640
+    },
+    {
+      "page": 560,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p560.ttf",
+      "sha256": "39a926381ac9fa452f49a2bfae0e71679fd36fc9c2591506c3e029a04e0a0e07",
+      "bytes": 106828
+    },
+    {
+      "page": 561,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p561.ttf",
+      "sha256": "cc2215bc4797e3791bf1bedf6b4cc0475a612ef86c2205436c050478578a650a",
+      "bytes": 106172
+    },
+    {
+      "page": 562,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p562.ttf",
+      "sha256": "1ba4be97fc8f4115842928abd6110b3a38d982bc928f32787944652fb0493c46",
+      "bytes": 110748
+    },
+    {
+      "page": 563,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p563.ttf",
+      "sha256": "84a14abc5ae16dd1b3ca261381795079cf9f653ecaddecc80d20fb56730177b2",
+      "bytes": 124172
+    },
+    {
+      "page": 564,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p564.ttf",
+      "sha256": "a1d1eab44f844892e5e05c65fcf85261dcc62bb94888efd0702dbab2eb113abc",
+      "bytes": 102836
+    },
+    {
+      "page": 565,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p565.ttf",
+      "sha256": "38a9ea2943f0a8a426abface64a6860a2168a56910a63096f810e5e153d80991",
+      "bytes": 135848
+    },
+    {
+      "page": 566,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p566.ttf",
+      "sha256": "667e2db912ecacd150582636d7b4f4799f4ec513b2c2d961f9551bde99058e5c",
+      "bytes": 114464
+    },
+    {
+      "page": 567,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p567.ttf",
+      "sha256": "50fbb253f08cae376b2381fe41096da2cbae3131ba13b9f76c48b8e149492144",
+      "bytes": 128352
+    },
+    {
+      "page": 568,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p568.ttf",
+      "sha256": "4b2fffb27ab83962cc313ac40177a2515bee47d0fd4a8239b5a710ccbcb57d9f",
+      "bytes": 114644
+    },
+    {
+      "page": 569,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p569.ttf",
+      "sha256": "43b382637a8f6e7df31167a84ee494858500d8208e8573c46a9d2bd50dba7444",
+      "bytes": 132428
+    },
+    {
+      "page": 570,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p570.ttf",
+      "sha256": "faab94f4d87512db6e68920ca929bc7720d22eefc7421ba7e1bdd35bfab773c5",
+      "bytes": 112284
+    },
+    {
+      "page": 571,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p571.ttf",
+      "sha256": "2de4056529e2ae00a846262e2b38d47f67db60f71168207beb5ff6a707395f31",
+      "bytes": 121268
+    },
+    {
+      "page": 572,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p572.ttf",
+      "sha256": "7434749811d2584ed5849142d1ea1aec058c50538377fcf3a519495a45fcef70",
+      "bytes": 106000
+    },
+    {
+      "page": 573,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p573.ttf",
+      "sha256": "8b0be86870c15c7833ffe0263c0ca18c1b2a258c35f810785842d75eec32a7c0",
+      "bytes": 117980
+    },
+    {
+      "page": 574,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p574.ttf",
+      "sha256": "89985f8afd967ca321d3a0269959b61603177ff6bec1839ba94257832b3f1f4e",
+      "bytes": 110652
+    },
+    {
+      "page": 575,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p575.ttf",
+      "sha256": "526d9c7244da437dbc4519b6a8d24c88085f52939d6e8867ad54992d8e95d9a8",
+      "bytes": 116916
+    },
+    {
+      "page": 576,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p576.ttf",
+      "sha256": "1f582a9339560ef677d8ad315cc9ce61cb241cc98f7e757109399fffeb3244f0",
+      "bytes": 135856
+    },
+    {
+      "page": 577,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p577.ttf",
+      "sha256": "6f22a4284cb005ed8ffaa1b1239b5e330bced55517f91c36ac8a76b9e8209a41",
+      "bytes": 117940
+    },
+    {
+      "page": 578,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p578.ttf",
+      "sha256": "f32646362b89d0509ccabaec4828086dd00ad641c4f9ae85ee7e56795510a10a",
+      "bytes": 115148
+    },
+    {
+      "page": 579,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p579.ttf",
+      "sha256": "5e60eeeb0bf4d389336cb7c59bcc0a33d2aa2f579e83ea2839559f6cb51ac5f7",
+      "bytes": 131140
+    },
+    {
+      "page": 580,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p580.ttf",
+      "sha256": "d1f32854a4e67216046e0fb26fa917368f9341ca1b2e36ea4154e143981debde",
+      "bytes": 109844
+    },
+    {
+      "page": 581,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p581.ttf",
+      "sha256": "284deaf1b971f1abd3e8407502a626445d69d23e834fac4573f541d3ccecd93e",
+      "bytes": 131240
+    },
+    {
+      "page": 582,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p582.ttf",
+      "sha256": "b2bcb19fc0bfcab3081b33048323662fef5fe327501d106f72e2c9d665a1c115",
+      "bytes": 107188
+    },
+    {
+      "page": 583,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p583.ttf",
+      "sha256": "f344682a8831f9c3336c406d04add4b2d2e784e82ab9d63446bb12242c198e9b",
+      "bytes": 111800
+    },
+    {
+      "page": 584,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p584.ttf",
+      "sha256": "78e06c852783e0a81e19b8068f5ff8fb1c6f882cb4d36df4bbfdee73684b8d7b",
+      "bytes": 127608
+    },
+    {
+      "page": 585,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p585.ttf",
+      "sha256": "af724b970fb3ddd2a5577756a5291dfeccc15b3fa4e4417b400dd1f5bc71bda4",
+      "bytes": 135148
+    },
+    {
+      "page": 586,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p586.ttf",
+      "sha256": "3ceb5c949710ce103936d9ec154c248ebe6a408ee28b1a892cef7018972553d5",
+      "bytes": 104104
+    },
+    {
+      "page": 587,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p587.ttf",
+      "sha256": "8742158bb87176b6cffe650d4a5317336d3fe423c675eef45286d2b8cc52aa28",
+      "bytes": 103732
+    },
+    {
+      "page": 588,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p588.ttf",
+      "sha256": "c6dc247ffa0820e823a22406c404e3b59e09223dafde99f00e5411ae1e9135ec",
+      "bytes": 130080
+    },
+    {
+      "page": 589,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p589.ttf",
+      "sha256": "59f7771fe2c3fcc37037a074089a2f42470b68a0f6eb19b4f8b9a4a59704f71a",
+      "bytes": 111360
+    },
+    {
+      "page": 590,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p590.ttf",
+      "sha256": "1696260f6696cd24ac8198cc309f3ef6c114e1bab8273e2e88561a660f5d3563",
+      "bytes": 103084
+    },
+    {
+      "page": 591,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p591.ttf",
+      "sha256": "a0c3fa2854bd3cc66ccb3e2cb3af318b5b54cae23469748c3f4d796390bfc0fd",
+      "bytes": 113148
+    },
+    {
+      "page": 592,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p592.ttf",
+      "sha256": "925e049566205be7698f3dfcf7cb4904344f6033eaedce299779fda895870e9e",
+      "bytes": 112448
+    },
+    {
+      "page": 593,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p593.ttf",
+      "sha256": "6359e44dc317005e5a18ae40c1f297bfcf74d06990150ca0e515699af7f5e8af",
+      "bytes": 103852
+    },
+    {
+      "page": 594,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p594.ttf",
+      "sha256": "7cff31b5a4212e01daaa5bd70c36a9bec9ae83ab232a06265f5154eb9334e33e",
+      "bytes": 104972
+    },
+    {
+      "page": 595,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p595.ttf",
+      "sha256": "98348ccf8143a3ffa194e38c2068803ba6f421c64fc71d53293cb2921e617819",
+      "bytes": 103820
+    },
+    {
+      "page": 596,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p596.ttf",
+      "sha256": "3255a4d11e894e3e996faf2676521c43dab53704da10dc603fc847abf7757699",
+      "bytes": 93332
+    },
+    {
+      "page": 597,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p597.ttf",
+      "sha256": "de65235cf7bde22b1479a0f51d50f65386053c800d08af473c013812a54e2de7",
+      "bytes": 100288
+    },
+    {
+      "page": 598,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p598.ttf",
+      "sha256": "8c324e31161be1cec93b7803c11804870d1b17f2120cb93a4b901ec88c954715",
+      "bytes": 92112
+    },
+    {
+      "page": 599,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p599.ttf",
+      "sha256": "afa928cb2c07f97d3d977c85c2f6d4e3931a0d369b218d129b1240251fcf4166",
+      "bytes": 88184
+    },
+    {
+      "page": 600,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p600.ttf",
+      "sha256": "b258140754bbaf698029eee94f9e2b5c459ad580530f09ac308835d3d928ec3e",
+      "bytes": 82604
+    },
+    {
+      "page": 601,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p601.ttf",
+      "sha256": "71b914c57d22a449ac3e8052bf25478f53679430b30ca05ea2972fd9fd62cb16",
+      "bytes": 74544
+    },
+    {
+      "page": 602,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p602.ttf",
+      "sha256": "761419d09f545462fb4e4e0ea7df4b3a897b3d97e7ab868efeca1d076171df61",
+      "bytes": 64204
+    },
+    {
+      "page": 603,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p603.ttf",
+      "sha256": "93b0ed099b4eacd8b60fd7c41736980509b51f1cc8f67e7da0f6410a4081dc4b",
+      "bytes": 66488
+    },
+    {
+      "page": 604,
+      "url": "https://static-cdn.tarteel.ai/qul/fonts/quran_fonts/v1-optimized/ttf/p604.ttf",
+      "sha256": "5208619a3c4083df4af73d1ef937a8afbfce3fc21c7a1266ee2e9e12f072451b",
+      "bytes": 58928
+    }
+  ]
+}

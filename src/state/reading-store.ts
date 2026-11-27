@@ -11,6 +11,12 @@ export interface PreferenceStorage {
   getItem(key: string): string | null;
   setItem(key: string, value: string): void;
 }
+export class PreferenceStorageUnavailableError extends Error {
+  constructor() {
+    super('Reading preference storage is unavailable in this app runtime.');
+    this.name = 'PreferenceStorageUnavailableError';
+  }
+}
 export const PREFERENCES_KEY = 'quran.reading.v1';
 const defaults = (): ReadingPreferences => ({ version: 1, appearance: 'beige', lastPage: null, bookmarks: [] });
 const validPage = (value: unknown): value is number => typeof value === 'number'
@@ -31,7 +37,7 @@ export function decodePreferences(raw: string | null): ReadingPreferences {
   } catch { return defaults(); }
 }
 
-interface Snapshot { preferences: ReadingPreferences; error: 'load' | 'save' | null }
+interface Snapshot { preferences: ReadingPreferences; error: 'load' | 'save' | 'unavailable' | null }
 
 // A small, synchronous local write completes before an action returns. This prevents
 // an older page save racing a newer bookmark/theme change or a normal app close.
@@ -48,11 +54,13 @@ export class ReadingStore {
   private load() {
     try {
       this.emit({ preferences: decodePreferences(this.storage.getItem(PREFERENCES_KEY)), error: null });
-    } catch { this.emit({ ...this.snapshot, error: 'load' }); }
+    } catch (error) {
+      this.emit({ ...this.snapshot, error: error instanceof PreferenceStorageUnavailableError ? 'unavailable' : 'load' });
+    }
   }
   private save(preferences: ReadingPreferences) {
     // A failed read must not be followed by an overwrite of unseen saved data.
-    if (this.snapshot.error === 'load') return;
+    if (this.snapshot.error === 'load' || this.snapshot.error === 'unavailable') return;
     try {
       this.storage.setItem(PREFERENCES_KEY, JSON.stringify(preferences));
       this.emit({ preferences, error: null });
@@ -73,5 +81,6 @@ export class ReadingStore {
       : [...this.snapshot.preferences.bookmarks, page].sort((a, b) => a - b);
     this.save({ ...this.snapshot.preferences, bookmarks });
   };
-  retry = () => this.snapshot.error === 'load' ? this.load() : this.save(this.snapshot.preferences);
+  retry = () => this.snapshot.error === 'load' || this.snapshot.error === 'unavailable'
+    ? this.load() : this.save(this.snapshot.preferences);
 }

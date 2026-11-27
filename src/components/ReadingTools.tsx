@@ -6,6 +6,7 @@ import { useReadingPreferences } from '../state/ReadingPreferences';
 import { appearances, ReaderTheme, readerThemes, useReaderTheme } from '../theme/reader';
 import navigation from '../constants/navigation.json';
 import { toArabicDigits as digits } from '../utils/digits';
+import { useReducedMotion } from '../utils/useReducedMotion';
 
 export function BookmarkIcon({ color, filled = false }: { color: string; filled?: boolean }) {
   return <Svg width={22} height={24} viewBox="0 0 24 24" fill="none">
@@ -25,8 +26,9 @@ export function StorageNotice() {
   const styles = useMemo(() => createStyles(theme), [theme]);
   if (!error) return null;
   return <View style={styles.notice}>
-    <Text accessibilityRole="alert" style={styles.error}>{error === 'load'
-      ? 'تعذر تحميل بيانات القراءة المحفوظة' : 'تعذر حفظ التغييرات على الجهاز'}</Text>
+    <Text accessibilityRole="alert" style={styles.error}>{error === 'unavailable'
+      ? 'يمكنك القراءة، لكن حفظ الموضع والعلامات غير متاح في هذه النسخة. افتح نسخة متوافقة لتفعيل الحفظ.'
+      : error === 'load' ? 'تعذر تحميل بيانات القراءة المحفوظة' : 'تعذر حفظ التغييرات على الجهاز'}</Text>
     <Pressable accessibilityRole="button" accessibilityLabel="Retry saving or loading reading preferences"
       onPress={store.retry} style={styles.smallButton}><Text style={styles.action}>إعادة المحاولة</Text></Pressable>
   </View>;
@@ -37,7 +39,8 @@ function Sheet({ visible, onClose, title, children }: {
 }) {
   const { theme } = useReaderTheme();
   const styles = useMemo(() => createStyles(theme), [theme]);
-  return <Modal visible={visible} transparent animationType="none" onRequestClose={onClose}>
+  const reduced = useReducedMotion();
+  return <Modal visible={visible} transparent animationType={reduced === false ? 'fade' : 'none'} onRequestClose={onClose}>
     <View style={styles.modal}>
       <Pressable style={StyleSheet.absoluteFill} onPress={onClose} accessibilityRole="button" accessibilityLabel="Close panel" />
       <SafeAreaView edges={['bottom']} style={styles.sheet} accessibilityViewIsModal>
@@ -68,7 +71,7 @@ export function AppearancePicker({ visible, onClose }: { visible: boolean; onClo
         <View style={[styles.swatch, { backgroundColor: readerThemes[option.id].background }]} />
       </Pressable>)}
     </View>
-    <Text style={styles.caption}>يتغير لون الواجهة والخلفية، وتبقى صفحات المصحف بألوانها الأصلية.</Text>
+    <Text style={styles.caption}>ألوان مريحة للورق والحبر مع بقاء الحروف وأرقام الآيات كما في المصدر.</Text>
     <StorageNotice />
   </Sheet>;
 }
@@ -90,7 +93,7 @@ export function BookmarksPanel({ visible, onClose, onOpenPage }: {
         </Pressable>
         <Pressable accessibilityRole="button" accessibilityLabel={`Open bookmarked page ${page}`}
           onPress={() => { onClose(); onOpenPage(page); }} style={styles.bookmarkOpen}>
-          <Text style={styles.optionLabel}>{navigation.surahs[navigation.pages[page - 1].surah - 1].nameAr}</Text>
+          <Text style={[styles.optionLabel, { fontFamily: theme.surahArabic }]}>{navigation.surahs[navigation.pages[page - 1].surah - 1].nameAr}</Text>
           <Text style={styles.caption}>الصفحة {digits(page)}</Text>
         </Pressable>
         <BookmarkIcon filled color={theme.green} />
